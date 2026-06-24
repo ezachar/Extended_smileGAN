@@ -1,0 +1,5626 @@
+[
+  {
+    "epoch": 5,
+    "Discriminator_loss": 0.689887277541622,
+    "Mapping_loss": 0.6945016557170499,
+    "loss_change": 0.03132973238825798,
+    "loss_cluster": 1.3899908642615042,
+    "G_loss": 13.361068110312186
+  },
+  {
+    "epoch": 10,
+    "Discriminator_loss": 0.6938254756312217,
+    "Mapping_loss": 0.6906500862490746,
+    "loss_change": 0.01337397684373202,
+    "loss_cluster": 1.3868399589292464,
+    "G_loss": 13.239079629221271
+  },
+  {
+    "epoch": 15,
+    "Discriminator_loss": 0.6939996865487867,
+    "Mapping_loss": 0.6892321321272081,
+    "loss_change": 0.006073349606125585,
+    "loss_cluster": 1.3840662087163618,
+    "G_loss": 13.17619489854382
+  },
+  {
+    "epoch": 20,
+    "Discriminator_loss": 0.6938021048422782,
+    "Mapping_loss": 0.6886825926842228,
+    "loss_change": 0.003961681914065153,
+    "loss_cluster": 1.3870182652627268,
+    "G_loss": 13.191655466633458
+  },
+  {
+    "epoch": 25,
+    "Discriminator_loss": 0.6945734254775509,
+    "Mapping_loss": 0.6887871969130731,
+    "loss_change": 0.0030859036506303856,
+    "loss_cluster": 1.3865660275182417,
+    "G_loss": 13.183310847128592
+  },
+  {
+    "epoch": 30,
+    "Discriminator_loss": 0.6938304593486171,
+    "Mapping_loss": 0.6888871192932129,
+    "loss_change": 0.0029255909800168967,
+    "loss_cluster": 1.3871378052619197,
+    "G_loss": 13.187755277079921
+  },
+  {
+    "epoch": 35,
+    "Discriminator_loss": 0.6954102400810488,
+    "Mapping_loss": 0.6863331410192675,
+    "loss_change": 0.007109671230277707,
+    "loss_cluster": 1.3716835937192362,
+    "G_loss": 13.06703382922757
+  },
+  {
+    "epoch": 40,
+    "Discriminator_loss": 0.7306510940674813,
+    "Mapping_loss": 0.6544497282274307,
+    "loss_change": 0.13990172791865566,
+    "loss_cluster": 0.7010116923239923,
+    "G_loss": 7.663063541535409
+  },
+  {
+    "epoch": 45,
+    "Discriminator_loss": 0.691202994315855,
+    "Mapping_loss": 0.702752528652068,
+    "loss_change": 0.19728698461286484,
+    "loss_cluster": 0.1741546743339108,
+    "G_loss": 3.256579545236403
+  },
+  {
+    "epoch": 50,
+    "Discriminator_loss": 0.6713538285224668,
+    "Mapping_loss": 0.7243251339081795,
+    "loss_change": 0.17875386005447758,
+    "loss_cluster": 0.03803633550001729,
+    "G_loss": 1.9604214583673785
+  },
+  {
+    "epoch": 55,
+    "Discriminator_loss": 0.6662908754041118,
+    "Mapping_loss": 0.7288235349039878,
+    "loss_change": 0.13792900620929657,
+    "loss_cluster": 0.02189766393313485,
+    "G_loss": 1.61554753780365
+  },
+  {
+    "epoch": 60,
+    "Discriminator_loss": 0.6630118989175365,
+    "Mapping_loss": 0.7293804230228547,
+    "loss_change": 0.1049425063594695,
+    "loss_cluster": 0.014875623607827772,
+    "G_loss": 1.3879735777454991
+  },
+  {
+    "epoch": 65,
+    "Discriminator_loss": 0.6633997521092815,
+    "Mapping_loss": 0.7226383109246531,
+    "loss_change": 0.08147530365855463,
+    "loss_cluster": 0.012168205343186855,
+    "G_loss": 1.239528679078625
+  },
+  {
+    "epoch": 70,
+    "Discriminator_loss": 0.6607235535498588,
+    "Mapping_loss": 0.7267369935589452,
+    "loss_change": 0.0682708345834286,
+    "loss_cluster": 0.010240439250464401,
+    "G_loss": 1.1602551091101863
+  },
+  {
+    "epoch": 75,
+    "Discriminator_loss": 0.6629167929772408,
+    "Mapping_loss": 0.7234176878006228,
+    "loss_change": 0.05329194484699157,
+    "loss_cluster": 0.00930440200552825,
+    "G_loss": 1.0736170334200705
+  },
+  {
+    "epoch": 80,
+    "Discriminator_loss": 0.6591655169763873,
+    "Mapping_loss": 0.7277885560066469,
+    "loss_change": 0.045781815604817484,
+    "loss_cluster": 0.007867000621533202,
+    "G_loss": 1.0275006371159707
+  },
+  {
+    "epoch": 85,
+    "Discriminator_loss": 0.6560888463451017,
+    "Mapping_loss": 0.7307187549529537,
+    "loss_change": 0.039016698096548355,
+    "loss_cluster": 0.008052471506920072,
+    "G_loss": 0.9982744916792838
+  },
+  {
+    "epoch": 90,
+    "Discriminator_loss": 0.6587278419925321,
+    "Mapping_loss": 0.7291685785016706,
+    "loss_change": 0.0358285594491228,
+    "loss_cluster": 0.00572535963053064,
+    "G_loss": 0.9598396112841945
+  },
+  {
+    "epoch": 95,
+    "Discriminator_loss": 0.6449365923481603,
+    "Mapping_loss": 0.7470190486600322,
+    "loss_change": 0.033639957166967854,
+    "loss_cluster": 0.006890663313829611,
+    "G_loss": 0.9772348000157264
+  },
+  {
+    "epoch": 100,
+    "Discriminator_loss": 0.6413183539144455,
+    "Mapping_loss": 0.7472025771294871,
+    "loss_change": 0.03186223133196754,
+    "loss_cluster": 0.006858845241367817,
+    "G_loss": 0.9682433412921044
+  },
+  {
+    "epoch": 105,
+    "Discriminator_loss": 0.6358753173582016,
+    "Mapping_loss": 0.7565719619874032,
+    "loss_change": 0.030843122051127495,
+    "loss_cluster": 0.008190067777890832,
+    "G_loss": 0.984498179727985
+  },
+  {
+    "epoch": 110,
+    "Discriminator_loss": 0.628087007230328,
+    "Mapping_loss": 0.768774768998546,
+    "loss_change": 0.031034287245523547,
+    "loss_cluster": 0.00805011119753603,
+    "G_loss": 0.9963972068602039
+  },
+  {
+    "epoch": 115,
+    "Discriminator_loss": 0.6282243055682029,
+    "Mapping_loss": 0.7699621569725775,
+    "loss_change": 0.030264218127535235,
+    "loss_cluster": 0.009792805198700197,
+    "G_loss": 1.0094184933170196
+  },
+  {
+    "epoch": 120,
+    "Discriminator_loss": 0.628121014564268,
+    "Mapping_loss": 0.7701173020947364,
+    "loss_change": 0.031220905843280976,
+    "loss_cluster": 0.0068001420417379945,
+    "G_loss": 0.9874231142382468
+  },
+  {
+    "epoch": 125,
+    "Discriminator_loss": 0.6276294012223521,
+    "Mapping_loss": 0.7726257501109954,
+    "loss_change": 0.031580684285971425,
+    "loss_cluster": 0.007495592859002852,
+    "G_loss": 0.9979895064907689
+  },
+  {
+    "epoch": 130,
+    "Discriminator_loss": 0.6328244209289551,
+    "Mapping_loss": 0.763209137224382,
+    "loss_change": 0.03216915211129573,
+    "loss_cluster": 0.006929558100959947,
+    "G_loss": 0.9864209217409934
+  },
+  {
+    "epoch": 135,
+    "Discriminator_loss": 0.6341696150841252,
+    "Mapping_loss": 0.7621973118474407,
+    "loss_change": 0.03228466320903071,
+    "loss_cluster": 0.007379291759383294,
+    "G_loss": 0.9900342533665318
+  },
+  {
+    "epoch": 140,
+    "Discriminator_loss": 0.6426482450577521,
+    "Mapping_loss": 0.753605596480831,
+    "loss_change": 0.03316576911076423,
+    "loss_cluster": 0.007688451490755524,
+    "G_loss": 0.9886305043774266
+  },
+  {
+    "epoch": 145,
+    "Discriminator_loss": 0.6433543274479527,
+    "Mapping_loss": 0.7492116574318178,
+    "loss_change": 0.03401054069399834,
+    "loss_cluster": 0.007247446953589397,
+    "G_loss": 0.984491390566672
+  },
+  {
+    "epoch": 150,
+    "Discriminator_loss": 0.640088842761132,
+    "Mapping_loss": 0.7543346728048017,
+    "loss_change": 0.038714046019219586,
+    "loss_cluster": 0.028370713950285027,
+    "G_loss": 1.2032413251938359
+  },
+  {
+    "epoch": 155,
+    "Discriminator_loss": 0.645505799401191,
+    "Mapping_loss": 0.7481979785426971,
+    "loss_change": 0.03844504436898616,
+    "loss_cluster": 0.008641591340663933,
+    "G_loss": 1.018197517241201
+  },
+  {
+    "epoch": 160,
+    "Discriminator_loss": 0.6400456889983146,
+    "Mapping_loss": 0.7556076165168516,
+    "loss_change": 0.03953731684915481,
+    "loss_cluster": 0.008983498168808798,
+    "G_loss": 1.0341456955479038
+  },
+  {
+    "epoch": 165,
+    "Discriminator_loss": 0.6342325672026603,
+    "Mapping_loss": 0.7624216733440277,
+    "loss_change": 0.038235920932023756,
+    "loss_cluster": 0.007627114578480682,
+    "G_loss": 1.0222453128906988
+  },
+  {
+    "epoch": 170,
+    "Discriminator_loss": 0.6280509002747074,
+    "Mapping_loss": 0.7724812646065989,
+    "loss_change": 0.03714613892859028,
+    "loss_cluster": 0.008651061404135919,
+    "G_loss": 1.036071498547831
+  },
+  {
+    "epoch": 175,
+    "Discriminator_loss": 0.6239507928971322,
+    "Mapping_loss": 0.7783437159753614,
+    "loss_change": 0.03455012886514587,
+    "loss_cluster": 0.011722215045724184,
+    "G_loss": 1.056594306422818
+  },
+  {
+    "epoch": 180,
+    "Discriminator_loss": 0.6196376873600867,
+    "Mapping_loss": 0.7875449811258624,
+    "loss_change": 0.033360073883687294,
+    "loss_cluster": 0.0128550611796879,
+    "G_loss": 1.0700409047065242
+  },
+  {
+    "epoch": 185,
+    "Discriminator_loss": 0.6225462921204106,
+    "Mapping_loss": 0.7811170489557328,
+    "loss_change": 0.03259889018391409,
+    "loss_cluster": 0.009123993061122394,
+    "G_loss": 1.026227428067115
+  },
+  {
+    "epoch": 190,
+    "Discriminator_loss": 0.6076641063536367,
+    "Mapping_loss": 0.8001077982687181,
+    "loss_change": 0.035517471211571845,
+    "loss_cluster": 0.007436753025338534,
+    "G_loss": 1.0446259225568464
+  },
+  {
+    "epoch": 195,
+    "Discriminator_loss": 0.607877988969126,
+    "Mapping_loss": 0.8031439262051736,
+    "loss_change": 0.03280978571743735,
+    "loss_cluster": 0.01111284754569492,
+    "G_loss": 1.067208472759493
+  },
+  {
+    "epoch": 200,
+    "Discriminator_loss": 0.6030016156934923,
+    "Mapping_loss": 0.8096687986004737,
+    "loss_change": 0.032488336245859825,
+    "loss_cluster": 0.014977484227969282,
+    "G_loss": 1.1069078272388828
+  },
+  {
+    "epoch": 205,
+    "Discriminator_loss": 0.5929050907011955,
+    "Mapping_loss": 0.8271037936210632,
+    "loss_change": 0.03267134317467289,
+    "loss_cluster": 0.01090402446026283,
+    "G_loss": 1.0885967323856969
+  },
+  {
+    "epoch": 210,
+    "Discriminator_loss": 0.6002718690902956,
+    "Mapping_loss": 0.8205428469565607,
+    "loss_change": 0.02917751537696008,
+    "loss_cluster": 0.013902808088929422,
+    "G_loss": 1.0915557088390473
+  },
+  {
+    "epoch": 215,
+    "Discriminator_loss": 0.5905072131464558,
+    "Mapping_loss": 0.8340837417110321,
+    "loss_change": 0.02874440074928345,
+    "loss_cluster": 0.01062104107451535,
+    "G_loss": 1.0733951080229975
+  },
+  {
+    "epoch": 220,
+    "Discriminator_loss": 0.5884609530048985,
+    "Mapping_loss": 0.8331583642190502,
+    "loss_change": 0.026959403267791195,
+    "loss_cluster": 0.01476489910255036,
+    "G_loss": 1.1008394745088392
+  },
+  {
+    "epoch": 225,
+    "Discriminator_loss": 0.5880970839531191,
+    "Mapping_loss": 0.8376760444333476,
+    "loss_change": 0.026924925105225657,
+    "loss_cluster": 0.009852673467849531,
+    "G_loss": 1.0609747305993111
+  },
+  {
+    "epoch": 230,
+    "Discriminator_loss": 0.5880222128283593,
+    "Mapping_loss": 0.8345977587084616,
+    "loss_change": 0.02754885535086355,
+    "loss_cluster": 0.011074283355546574,
+    "G_loss": 1.0720105863386584
+  },
+  {
+    "epoch": 235,
+    "Discriminator_loss": 0.5932464349654413,
+    "Mapping_loss": 0.8281385629407821,
+    "loss_change": 0.0300133129762065,
+    "loss_cluster": 0.013905486707846004,
+    "G_loss": 1.1033545155679025
+  },
+  {
+    "epoch": 240,
+    "Discriminator_loss": 0.5908562906326786,
+    "Mapping_loss": 0.8313317221979941,
+    "loss_change": 0.028586607186063644,
+    "loss_cluster": 0.017567950466106975,
+    "G_loss": 1.1323763170549948
+  },
+  {
+    "epoch": 245,
+    "Discriminator_loss": 0.5871613121801807,
+    "Mapping_loss": 0.8340634915136522,
+    "loss_change": 0.02853547901876511,
+    "loss_cluster": 0.009640719756604202,
+    "G_loss": 1.063507358874044
+  },
+  {
+    "epoch": 250,
+    "Discriminator_loss": 0.5922387588408685,
+    "Mapping_loss": 0.8292165629325374,
+    "loss_change": 0.025918953180793795,
+    "loss_cluster": 0.010821278822878677,
+    "G_loss": 1.0562028423432381
+  },
+  {
+    "epoch": 255,
+    "Discriminator_loss": 0.591153706273725,
+    "Mapping_loss": 0.8272492654861943,
+    "loss_change": 0.026264903105555043,
+    "loss_cluster": 0.012149529141043463,
+    "G_loss": 1.0679195523262024
+  },
+  {
+    "epoch": 260,
+    "Discriminator_loss": 0.5879247899978391,
+    "Mapping_loss": 0.83408534719098,
+    "loss_change": 0.025543423790124156,
+    "loss_cluster": 0.011182111507702258,
+    "G_loss": 1.0624414720842916
+  },
+  {
+    "epoch": 265,
+    "Discriminator_loss": 0.5829712575481784,
+    "Mapping_loss": 0.8422860580105935,
+    "loss_change": 0.026025665022673145,
+    "loss_cluster": 0.009958254023184699,
+    "G_loss": 1.0620386696630908
+  },
+  {
+    "epoch": 270,
+    "Discriminator_loss": 0.5900145249982034,
+    "Mapping_loss": 0.8392812571217937,
+    "loss_change": 0.025676558755578532,
+    "loss_cluster": 0.010929698485039895,
+    "G_loss": 1.0660313387070932
+  },
+  {
+    "epoch": 275,
+    "Discriminator_loss": 0.5864985873622279,
+    "Mapping_loss": 0.8385607715575926,
+    "loss_change": 0.02430151793504915,
+    "loss_cluster": 0.010578457431326951,
+    "G_loss": 1.055274475005365
+  },
+  {
+    "epoch": 280,
+    "Discriminator_loss": 0.5859234390720245,
+    "Mapping_loss": 0.8378974814568797,
+    "loss_change": 0.024535285969895702,
+    "loss_cluster": 0.011049533097614203,
+    "G_loss": 1.0600197084488407
+  },
+  {
+    "epoch": 285,
+    "Discriminator_loss": 0.5852208695104045,
+    "Mapping_loss": 0.8413878890775865,
+    "loss_change": 0.02427454166595013,
+    "loss_cluster": 0.014001676512341346,
+    "G_loss": 1.0887756866793479
+  },
+  {
+    "epoch": 290,
+    "Discriminator_loss": 0.5835743046575977,
+    "Mapping_loss": 0.8440727745333025,
+    "loss_change": 0.025993745173177412,
+    "loss_cluster": 0.012197248607633574,
+    "G_loss": 1.0838167398206648
+  },
+  {
+    "epoch": 295,
+    "Discriminator_loss": 0.5919072012747487,
+    "Mapping_loss": 0.834520778348369,
+    "loss_change": 0.023371180038779013,
+    "loss_cluster": 0.013920634684543456,
+    "G_loss": 1.0766623943082747
+  },
+  {
+    "epoch": 300,
+    "Discriminator_loss": 0.5877778760848507,
+    "Mapping_loss": 0.8327542331910902,
+    "loss_change": 0.024367962393068498,
+    "loss_cluster": 0.010800732615133446,
+    "G_loss": 1.0518006528577497
+  },
+  {
+    "epoch": 305,
+    "Discriminator_loss": 0.5871592356312659,
+    "Mapping_loss": 0.8356539376320378,
+    "loss_change": 0.02429841176396416,
+    "loss_cluster": 0.011479193675181559,
+    "G_loss": 1.060458746648604
+  },
+  {
+    "epoch": 310,
+    "Discriminator_loss": 0.5909084908423885,
+    "Mapping_loss": 0.825068356529359,
+    "loss_change": 0.02413449550588285,
+    "loss_cluster": 0.012524201714944455,
+    "G_loss": 1.0584586358839465
+  },
+  {
+    "epoch": 315,
+    "Discriminator_loss": 0.5968785035994745,
+    "Mapping_loss": 0.8230419716527385,
+    "loss_change": 0.025479616236782843,
+    "loss_cluster": 0.00944813337898062,
+    "G_loss": 1.0354732505736812
+  },
+  {
+    "epoch": 320,
+    "Discriminator_loss": 0.5917009768947479,
+    "Mapping_loss": 0.8390216385164568,
+    "loss_change": 0.025081348815752615,
+    "loss_cluster": 0.012973856661588914,
+    "G_loss": 1.0811930990988208
+  },
+  {
+    "epoch": 325,
+    "Discriminator_loss": 0.5968789016046832,
+    "Mapping_loss": 0.8185509001055071,
+    "loss_change": 0.0250406377017498,
+    "loss_cluster": 0.00985040404503384,
+    "G_loss": 1.0324077163973162
+  },
+  {
+    "epoch": 330,
+    "Discriminator_loss": 0.6050479373624248,
+    "Mapping_loss": 0.807963861573127,
+    "loss_change": 0.025124080659401034,
+    "loss_cluster": 0.00957242645803959,
+    "G_loss": 1.0197361207777453
+  },
+  {
+    "epoch": 335,
+    "Discriminator_loss": 0.6060803340327355,
+    "Mapping_loss": 0.8118191995928364,
+    "loss_change": 0.0267986535665489,
+    "loss_cluster": 0.010314351143015007,
+    "G_loss": 1.0386416085304753
+  },
+  {
+    "epoch": 340,
+    "Discriminator_loss": 0.6115097018980211,
+    "Mapping_loss": 0.7975439756147323,
+    "loss_change": 0.02689886105156714,
+    "loss_cluster": 0.011464851412681802,
+    "G_loss": 1.0352219458549254
+  },
+  {
+    "epoch": 345,
+    "Discriminator_loss": 0.6096721599178929,
+    "Mapping_loss": 0.8040312163291439,
+    "loss_change": 0.028731968253850937,
+    "loss_cluster": 0.011471440489854543,
+    "G_loss": 1.0509340205500204
+  },
+  {
+    "epoch": 350,
+    "Discriminator_loss": 0.6107631383403656,
+    "Mapping_loss": 0.7998103864731327,
+    "loss_change": 0.02942137131767888,
+    "loss_cluster": 0.009561232606609982,
+    "G_loss": 1.0329683326905774
+  },
+  {
+    "epoch": 355,
+    "Discriminator_loss": 0.605912116266066,
+    "Mapping_loss": 0.8088079287159827,
+    "loss_change": 0.02683416141137,
+    "loss_cluster": 0.013722928864280544,
+    "G_loss": 1.0664851030995768
+  },
+  {
+    "epoch": 360,
+    "Discriminator_loss": 0.6139440709544767,
+    "Mapping_loss": 0.7947233819192455,
+    "loss_change": 0.025521144391067566,
+    "loss_cluster": 0.012954907431717842,
+    "G_loss": 1.038923277008918
+  },
+  {
+    "epoch": 365,
+    "Discriminator_loss": 0.6095354191718563,
+    "Mapping_loss": 0.8072467330963381,
+    "loss_change": 0.026857480887443788,
+    "loss_cluster": 0.012457260035819585,
+    "G_loss": 1.0536494754975843
+  },
+  {
+    "epoch": 370,
+    "Discriminator_loss": 0.6159809250985423,
+    "Mapping_loss": 0.7998558263624868,
+    "loss_change": 0.025889519662145647,
+    "loss_cluster": 0.012930896463653734,
+    "G_loss": 1.0456814919748614
+  },
+  {
+    "epoch": 375,
+    "Discriminator_loss": 0.5991247296333313,
+    "Mapping_loss": 0.8275437201223066,
+    "loss_change": 0.028471426437458685,
+    "loss_cluster": 0.013338736799215116,
+    "G_loss": 1.0899494847943705
+  },
+  {
+    "epoch": 380,
+    "Discriminator_loss": 0.6107085827858217,
+    "Mapping_loss": 0.7987946291123668,
+    "loss_change": 0.02931783432441373,
+    "loss_cluster": 0.009653505073079178,
+    "G_loss": 1.0322653362827916
+  },
+  {
+    "epoch": 385,
+    "Discriminator_loss": 0.6202593080459102,
+    "Mapping_loss": 0.7896055233094,
+    "loss_change": 0.027789539567405177,
+    "loss_cluster": 0.013661099755535684,
+    "G_loss": 1.0515031141619529
+  },
+  {
+    "epoch": 390,
+    "Discriminator_loss": 0.6132580041885376,
+    "Mapping_loss": 0.8010189417869814,
+    "loss_change": 0.030195825943543066,
+    "loss_cluster": 0.008404163335780463,
+    "G_loss": 1.0276355454998631
+  },
+  {
+    "epoch": 395,
+    "Discriminator_loss": 0.6232410515508344,
+    "Mapping_loss": 0.7839361179259515,
+    "loss_change": 0.029716822769372694,
+    "loss_cluster": 0.01140682719227287,
+    "G_loss": 1.035181676187823
+  },
+  {
+    "epoch": 400,
+    "Discriminator_loss": 0.627173081521065,
+    "Mapping_loss": 0.7739945188645394,
+    "loss_change": 0.028799647705689553,
+    "loss_cluster": 0.008092793673577328,
+    "G_loss": 0.9908279065162905
+  },
+  {
+    "epoch": 405,
+    "Discriminator_loss": 0.6351030565077259,
+    "Mapping_loss": 0.769892027301173,
+    "loss_change": 0.029463668263727618,
+    "loss_cluster": 0.016157567486046784,
+    "G_loss": 1.062628473004987
+  },
+  {
+    "epoch": 410,
+    "Discriminator_loss": 0.6315700565615008,
+    "Mapping_loss": 0.7725499503074154,
+    "loss_change": 0.02980654794842966,
+    "loss_cluster": 0.011252036671184244,
+    "G_loss": 1.0228510152909063
+  },
+  {
+    "epoch": 415,
+    "Discriminator_loss": 0.6298494685080743,
+    "Mapping_loss": 0.7754209656869212,
+    "loss_change": 0.03100492931421726,
+    "loss_cluster": 0.01148443446765023,
+    "G_loss": 1.0338055260719792
+  },
+  {
+    "epoch": 420,
+    "Discriminator_loss": 0.633213339313384,
+    "Mapping_loss": 0.7754750424815763,
+    "loss_change": 0.03057303730278246,
+    "loss_cluster": 0.01636510593215785,
+    "G_loss": 1.0756261867861594
+  },
+  {
+    "epoch": 425,
+    "Discriminator_loss": 0.6290983788428768,
+    "Mapping_loss": 0.7750672794157459,
+    "loss_change": 0.0307147410968619,
+    "loss_cluster": 0.012760227163051885,
+    "G_loss": 1.0434830342569659
+  },
+  {
+    "epoch": 430,
+    "Discriminator_loss": 0.6351895736109826,
+    "Mapping_loss": 0.7729799766694346,
+    "loss_change": 0.02999553000254016,
+    "loss_cluster": 0.017968022820329475,
+    "G_loss": 1.084669836105839
+  },
+  {
+    "epoch": 435,
+    "Discriminator_loss": 0.6364640266664566,
+    "Mapping_loss": 0.7638441497279752,
+    "loss_change": 0.03041949183229477,
+    "loss_cluster": 0.01162132356436022,
+    "G_loss": 1.020533521329203
+  },
+  {
+    "epoch": 440,
+    "Discriminator_loss": 0.6281121988450328,
+    "Mapping_loss": 0.78001045796179,
+    "loss_change": 0.03198396823098583,
+    "loss_cluster": 0.010761343183056,
+    "G_loss": 1.0367823896869537
+  },
+  {
+    "epoch": 445,
+    "Discriminator_loss": 0.6110589658060381,
+    "Mapping_loss": 0.8217190254119134,
+    "loss_change": 0.03464573657801075,
+    "loss_cluster": 0.014192173527854105,
+    "G_loss": 1.1226772665977478
+  },
+  {
+    "epoch": 450,
+    "Discriminator_loss": 0.6406244597127361,
+    "Mapping_loss": 0.7648260804914659,
+    "loss_change": 0.03085103913420631,
+    "loss_cluster": 0.011615660206805314,
+    "G_loss": 1.0236222167168894
+  },
+  {
+    "epoch": 455,
+    "Discriminator_loss": 0.6355575265422944,
+    "Mapping_loss": 0.7672429623142365,
+    "loss_change": 0.03359906459527631,
+    "loss_cluster": 0.011613447594666673,
+    "G_loss": 1.039759309061112
+  },
+  {
+    "epoch": 460,
+    "Discriminator_loss": 0.63774577840682,
+    "Mapping_loss": 0.7701603174209595,
+    "loss_change": 0.033001956199446035,
+    "loss_cluster": 0.011678884481830944,
+    "G_loss": 1.0402800517697488
+  },
+  {
+    "epoch": 465,
+    "Discriminator_loss": 0.6348377696929439,
+    "Mapping_loss": 0.7760825445575099,
+    "loss_change": 0.03299813975970591,
+    "loss_cluster": 0.010271067070143839,
+    "G_loss": 1.0335128441933663
+  },
+  {
+    "epoch": 470,
+    "Discriminator_loss": 0.6298044496966947,
+    "Mapping_loss": 0.7783000046207059,
+    "loss_change": 0.03332857745549371,
+    "loss_cluster": 0.012006443534647264,
+    "G_loss": 1.0530008750577127
+  },
+  {
+    "epoch": 475,
+    "Discriminator_loss": 0.6332451585800417,
+    "Mapping_loss": 0.771003540485136,
+    "loss_change": 0.03123547064681207,
+    "loss_cluster": 0.014865806686782067,
+    "G_loss": 1.0609731520375898
+  },
+  {
+    "epoch": 480,
+    "Discriminator_loss": 0.6333431659206268,
+    "Mapping_loss": 0.7761615860846734,
+    "loss_change": 0.03196993908814846,
+    "loss_cluster": 0.011096629404252576,
+    "G_loss": 1.035880946343945
+  },
+  {
+    "epoch": 485,
+    "Discriminator_loss": 0.6385202369382305,
+    "Mapping_loss": 0.7727854098043134,
+    "loss_change": 0.03082888657527585,
+    "loss_cluster": 0.017692334596968947,
+    "G_loss": 1.0861608635994695
+  },
+  {
+    "epoch": 490,
+    "Discriminator_loss": 0.6425053150423111,
+    "Mapping_loss": 0.7575145844490297,
+    "loss_change": 0.030782733473085588,
+    "loss_cluster": 0.012091821089627282,
+    "G_loss": 1.0202546369644903
+  },
+  {
+    "epoch": 495,
+    "Discriminator_loss": 0.6393876364154201,
+    "Mapping_loss": 0.7605872058099316,
+    "loss_change": 0.03084054733476331,
+    "loss_cluster": 0.00936161388733214,
+    "G_loss": 0.9990444683259533
+  },
+  {
+    "epoch": 500,
+    "Discriminator_loss": 0.639169325751643,
+    "Mapping_loss": 0.7614379063729317,
+    "loss_change": 0.03128794772971061,
+    "loss_cluster": 0.014879896838758741,
+    "G_loss": 1.0517967093375422
+  },
+  {
+    "epoch": 505,
+    "Discriminator_loss": 0.6454274250615027,
+    "Mapping_loss": 0.7575618067095357,
+    "loss_change": 0.03292671891470109,
+    "loss_cluster": 0.011428527834434663,
+    "G_loss": 1.0250521629087386
+  },
+  {
+    "epoch": 510,
+    "Discriminator_loss": 0.6436733372749821,
+    "Mapping_loss": 0.7653256135602151,
+    "loss_change": 0.033901745573647564,
+    "loss_cluster": 0.010385412309739378,
+    "G_loss": 1.0283030617621638
+  },
+  {
+    "epoch": 515,
+    "Discriminator_loss": 0.6450748962740744,
+    "Mapping_loss": 0.7549631076474344,
+    "loss_change": 0.034047252408439116,
+    "loss_cluster": 0.006718498444364917,
+    "G_loss": 0.9856658558691701
+  },
+  {
+    "epoch": 520,
+    "Discriminator_loss": 0.6377170758862649,
+    "Mapping_loss": 0.7739532513003196,
+    "loss_change": 0.0334795716428949,
+    "loss_cluster": 0.01844869640415474,
+    "G_loss": 1.1073893731640232
+  },
+  {
+    "epoch": 525,
+    "Discriminator_loss": 0.6529247799227315,
+    "Mapping_loss": 0.746909741432436,
+    "loss_change": 0.034262587646803545,
+    "loss_cluster": 0.007821463776992695,
+    "G_loss": 0.9886158493257338
+  },
+  {
+    "epoch": 530,
+    "Discriminator_loss": 0.6574012464092623,
+    "Mapping_loss": 0.7463290018420066,
+    "loss_change": 0.03439247962688246,
+    "loss_cluster": 0.007257040319663863,
+    "G_loss": 0.9836047580165248
+  },
+  {
+    "epoch": 535,
+    "Discriminator_loss": 0.644484120030557,
+    "Mapping_loss": 0.762201564927255,
+    "loss_change": 0.034586338987273556,
+    "loss_cluster": 0.009221113654935071,
+    "G_loss": 1.01812328638569
+  },
+  {
+    "epoch": 540,
+    "Discriminator_loss": 0.6528188778508094,
+    "Mapping_loss": 0.7476672164855465,
+    "loss_change": 0.036573717791226604,
+    "loss_cluster": 0.015455421646155657,
+    "G_loss": 1.069634602915856
+  },
+  {
+    "epoch": 545,
+    "Discriminator_loss": 0.6463999152183533,
+    "Mapping_loss": 0.7621379917667758,
+    "loss_change": 0.0390991301786515,
+    "loss_cluster": 0.01587119739833138,
+    "G_loss": 1.1004744287460082
+  },
+  {
+    "epoch": 550,
+    "Discriminator_loss": 0.6433412144261021,
+    "Mapping_loss": 0.7719854712486267,
+    "loss_change": 0.038013173147074635,
+    "loss_cluster": 0.017475529521283124,
+    "G_loss": 1.1193310983719365
+  },
+  {
+    "epoch": 555,
+    "Discriminator_loss": 0.6601963197031329,
+    "Mapping_loss": 0.7450704420766523,
+    "loss_change": 0.03612921561204618,
+    "loss_cluster": 0.007588057989074338,
+    "G_loss": 0.9940090410171016
+  },
+  {
+    "epoch": 560,
+    "Discriminator_loss": 0.6580522291121944,
+    "Mapping_loss": 0.7433923425212983,
+    "loss_change": 0.03627848631191638,
+    "loss_cluster": 0.009922318017831253,
+    "G_loss": 1.014085631216726
+  },
+  {
+    "epoch": 565,
+    "Discriminator_loss": 0.6569865019090714,
+    "Mapping_loss": 0.7477742548911802,
+    "loss_change": 0.042808824729534886,
+    "loss_cluster": 0.014807481934586841,
+    "G_loss": 1.0950857035575374
+  },
+  {
+    "epoch": 570,
+    "Discriminator_loss": 0.6600238027111176,
+    "Mapping_loss": 0.7444428609263513,
+    "loss_change": 0.03773876345686374,
+    "loss_cluster": 0.01642436659594457,
+    "G_loss": 1.0809559841309824
+  },
+  {
+    "epoch": 575,
+    "Discriminator_loss": 0.6532989048188732,
+    "Mapping_loss": 0.7551277491354174,
+    "loss_change": 0.038743057438442786,
+    "loss_cluster": 0.016072639414379673,
+    "G_loss": 1.093496795623533
+  },
+  {
+    "epoch": 580,
+    "Discriminator_loss": 0.6656456147470782,
+    "Mapping_loss": 0.7353537813309701,
+    "loss_change": 0.03659287365453859,
+    "loss_cluster": 0.016135628650625868,
+    "G_loss": 1.0635388051309893
+  },
+  {
+    "epoch": 585,
+    "Discriminator_loss": 0.6605237241714231,
+    "Mapping_loss": 0.7449045392774767,
+    "loss_change": 0.036700009158061396,
+    "loss_cluster": 0.010699923811179976,
+    "G_loss": 1.0247039006602379
+  },
+  {
+    "epoch": 590,
+    "Discriminator_loss": 0.66566869712645,
+    "Mapping_loss": 0.7379027258965277,
+    "loss_change": 0.038528952807668715,
+    "loss_cluster": 0.015131165115763583,
+    "G_loss": 1.0667279785679233
+  },
+  {
+    "epoch": 595,
+    "Discriminator_loss": 0.6666453000037901,
+    "Mapping_loss": 0.7286732158353252,
+    "loss_change": 0.0417829405876898,
+    "loss_cluster": 0.014234426213548548,
+    "G_loss": 1.065697766119434
+  },
+  {
+    "epoch": 600,
+    "Discriminator_loss": 0.6725088877062644,
+    "Mapping_loss": 0.721825611206793,
+    "loss_change": 0.03995514661073685,
+    "loss_cluster": 0.010758117074146867,
+    "G_loss": 1.0184244090510952
+  },
+  {
+    "epoch": 605,
+    "Discriminator_loss": 0.6790440255595792,
+    "Mapping_loss": 0.7165441166970038,
+    "loss_change": 0.037432321437424226,
+    "loss_cluster": 0.006734827961472254,
+    "G_loss": 0.9643191791349842
+  },
+  {
+    "epoch": 610,
+    "Discriminator_loss": 0.6553067199645504,
+    "Mapping_loss": 0.7578726526229612,
+    "loss_change": 0.0423908261882682,
+    "loss_cluster": 0.010156727313334423,
+    "G_loss": 1.0612373236686952
+  },
+  {
+    "epoch": 615,
+    "Discriminator_loss": 0.6837485086533331,
+    "Mapping_loss": 0.7221262051213172,
+    "loss_change": 0.039154473031240124,
+    "loss_cluster": 0.012684939842250558,
+    "G_loss": 1.0320630188911193
+  },
+  {
+    "epoch": 620,
+    "Discriminator_loss": 0.6843531170198994,
+    "Mapping_loss": 0.7169754197520595,
+    "loss_change": 0.040926812036383535,
+    "loss_cluster": 0.016741528971901825,
+    "G_loss": 1.0722832525930097
+  },
+  {
+    "epoch": 625,
+    "Discriminator_loss": 0.6859953999519348,
+    "Mapping_loss": 0.7165015570579036,
+    "loss_change": 0.038874426856637,
+    "loss_cluster": 0.019226204318505143,
+    "G_loss": 1.083909526948006
+  },
+  {
+    "epoch": 630,
+    "Discriminator_loss": 0.6873271119210028,
+    "Mapping_loss": 0.7071893061361005,
+    "loss_change": 0.04085865316371764,
+    "loss_cluster": 0.01083092653613177,
+    "G_loss": 1.0089609180727312
+  },
+  {
+    "epoch": 635,
+    "Discriminator_loss": 0.684254232914217,
+    "Mapping_loss": 0.7143292850063693,
+    "loss_change": 0.03938277396223237,
+    "loss_cluster": 0.015241925529534779,
+    "G_loss": 1.0484204907571115
+  },
+  {
+    "epoch": 640,
+    "Discriminator_loss": 0.6919411440049449,
+    "Mapping_loss": 0.7004025097816221,
+    "loss_change": 0.04039527415748565,
+    "loss_cluster": 0.01510617802400262,
+    "G_loss": 1.0383344907914438
+  },
+  {
+    "epoch": 645,
+    "Discriminator_loss": 0.7015816146327604,
+    "Mapping_loss": 0.6984264081524264,
+    "loss_change": 0.04005861252305969,
+    "loss_cluster": 0.0056641421566206605,
+    "G_loss": 0.949696752332872
+  },
+  {
+    "epoch": 650,
+    "Discriminator_loss": 0.6878598563132747,
+    "Mapping_loss": 0.7134916513196884,
+    "loss_change": 0.04352881795456333,
+    "loss_cluster": 0.02075646999442289,
+    "G_loss": 1.117943984846915
+  },
+  {
+    "epoch": 655,
+    "Discriminator_loss": 0.6952639760509614,
+    "Mapping_loss": 0.6959938003170875,
+    "loss_change": 0.04188296511288612,
+    "loss_cluster": 0.007217928263989668,
+    "G_loss": 0.9703699792585065
+  },
+  {
+    "epoch": 660,
+    "Discriminator_loss": 0.6934811492120067,
+    "Mapping_loss": 0.6973317707738569,
+    "loss_change": 0.0437713470910826,
+    "loss_cluster": 0.01499115176228506,
+    "G_loss": 1.0511088717368342
+  },
+  {
+    "epoch": 665,
+    "Discriminator_loss": 0.7001807785803272,
+    "Mapping_loss": 0.6939114582154059,
+    "loss_change": 0.044160826432128104,
+    "loss_cluster": 0.009929823088309458,
+    "G_loss": 1.0040840025871032
+  },
+  {
+    "epoch": 670,
+    "Discriminator_loss": 0.7031488630079454,
+    "Mapping_loss": 0.6805092019419516,
+    "loss_change": 0.04239475534808251,
+    "loss_cluster": 0.006195616863307453,
+    "G_loss": 0.9482435353340641
+  },
+  {
+    "epoch": 675,
+    "Discriminator_loss": 0.6985560098002034,
+    "Mapping_loss": 0.6988054571613189,
+    "loss_change": 0.04077378299928481,
+    "loss_cluster": 0.005592639437846599,
+    "G_loss": 0.953008117214326
+  },
+  {
+    "epoch": 680,
+    "Discriminator_loss": 0.6727980471426441,
+    "Mapping_loss": 0.7516828756178578,
+    "loss_change": 0.04637613772384582,
+    "loss_cluster": 0.013925104533442326,
+    "G_loss": 1.108889518245574
+  },
+  {
+    "epoch": 685,
+    "Discriminator_loss": 0.6951669858347985,
+    "Mapping_loss": 0.6984430878393112,
+    "loss_change": 0.04321951851729424,
+    "loss_cluster": 0.011553650451523642,
+    "G_loss": 1.0185235392662786
+  },
+  {
+    "epoch": 690,
+    "Discriminator_loss": 0.7002919393201028,
+    "Mapping_loss": 0.6913717004560656,
+    "loss_change": 0.04292933558744769,
+    "loss_cluster": 0.004219288062754898,
+    "G_loss": 0.9439919763995755
+  },
+  {
+    "epoch": 695,
+    "Discriminator_loss": 0.7000618230911994,
+    "Mapping_loss": 0.6879130601882935,
+    "loss_change": 0.04070960562075338,
+    "loss_cluster": 0.009770313345436607,
+    "G_loss": 0.9793939071316873
+  },
+  {
+    "epoch": 700,
+    "Discriminator_loss": 0.6998981737321422,
+    "Mapping_loss": 0.6954589716849788,
+    "loss_change": 0.04098666375202517,
+    "loss_cluster": 0.012233012866589331,
+    "G_loss": 1.0104894080469686
+  },
+  {
+    "epoch": 705,
+    "Discriminator_loss": 0.699070801658015,
+    "Mapping_loss": 0.6930293248545739,
+    "loss_change": 0.04051051078544509,
+    "loss_cluster": 0.005082430659733232,
+    "G_loss": 0.9413237590943614
+  },
+  {
+    "epoch": 710,
+    "Discriminator_loss": 0.6976445009631496,
+    "Mapping_loss": 0.6917974006745123,
+    "loss_change": 0.03866697721663983,
+    "loss_cluster": 0.008260483019835046,
+    "G_loss": 0.9594766382248171
+  },
+  {
+    "epoch": 715,
+    "Discriminator_loss": 0.6995443009561108,
+    "Mapping_loss": 0.6924430093457622,
+    "loss_change": 0.03938371591990994,
+    "loss_cluster": 0.00562126980343413,
+    "G_loss": 0.9399530272330007
+  },
+  {
+    "epoch": 720,
+    "Discriminator_loss": 0.6946489618670556,
+    "Mapping_loss": 0.6936851432246547,
+    "loss_change": 0.039182730860287146,
+    "loss_cluster": 0.005783568429309995,
+    "G_loss": 0.9416509078394982
+  },
+  {
+    "epoch": 725,
+    "Discriminator_loss": 0.6973728172240719,
+    "Mapping_loss": 0.6917562484741211,
+    "loss_change": 0.03824534351306577,
+    "loss_cluster": 0.007849233315115976,
+    "G_loss": 0.9536260616394782
+  },
+  {
+    "epoch": 730,
+    "Discriminator_loss": 0.6965533033494027,
+    "Mapping_loss": 0.6921785992960776,
+    "loss_change": 0.039786827480120045,
+    "loss_cluster": 0.014105666158420424,
+    "G_loss": 1.0180637375000985
+  },
+  {
+    "epoch": 735,
+    "Discriminator_loss": 0.7002494085219598,
+    "Mapping_loss": 0.6923731738521207,
+    "loss_change": 0.03939044571691944,
+    "loss_cluster": 0.013021392642610496,
+    "G_loss": 1.006517925570088
+  },
+  {
+    "epoch": 740,
+    "Discriminator_loss": 0.6961418447955963,
+    "Mapping_loss": 0.6953520101885642,
+    "loss_change": 0.037559219786236366,
+    "loss_cluster": 0.0060922262829638295,
+    "G_loss": 0.9379781484603882
+  },
+  {
+    "epoch": 745,
+    "Discriminator_loss": 0.6982035790720293,
+    "Mapping_loss": 0.6969376514034886,
+    "loss_change": 0.0380153966647002,
+    "loss_cluster": 0.10267843120175624,
+    "G_loss": 1.8111205543241193
+  },
+  {
+    "epoch": 750,
+    "Discriminator_loss": 0.6973599849208709,
+    "Mapping_loss": 0.6906719996083167,
+    "loss_change": 0.03849798747368397,
+    "loss_cluster": 0.005038449991374246,
+    "G_loss": 0.9285079952209226
+  },
+  {
+    "epoch": 755,
+    "Discriminator_loss": 0.6960402861718209,
+    "Mapping_loss": 0.6929392680045097,
+    "loss_change": 0.03746703681686232,
+    "loss_cluster": 0.004398624848334059,
+    "G_loss": 0.9198620761594465
+  },
+  {
+    "epoch": 760,
+    "Discriminator_loss": 0.6920779405101654,
+    "Mapping_loss": 0.7032367125634225,
+    "loss_change": 0.03900126554071903,
+    "loss_cluster": 0.02708230627280089,
+    "G_loss": 1.1419837878596397
+  },
+  {
+    "epoch": 765,
+    "Discriminator_loss": 0.6997819196793341,
+    "Mapping_loss": 0.6913935984334638,
+    "loss_change": 0.036005647131992925,
+    "loss_cluster": 0.004938464401470077,
+    "G_loss": 0.9158680208267704
+  },
+  {
+    "epoch": 770,
+    "Discriminator_loss": 0.6927924252325489,
+    "Mapping_loss": 0.6942205544440977,
+    "loss_change": 0.034811138926494505,
+    "loss_cluster": 0.0036254165235966923,
+    "G_loss": 0.9009049977025678
+  },
+  {
+    "epoch": 775,
+    "Discriminator_loss": 0.6916789854726484,
+    "Mapping_loss": 0.7028961027822187,
+    "loss_change": 0.03752452062983667,
+    "loss_cluster": 0.0032360410400395913,
+    "G_loss": 0.9196430829263502
+  },
+  {
+    "epoch": 780,
+    "Discriminator_loss": 0.69374438447337,
+    "Mapping_loss": 0.6879159788931569,
+    "loss_change": 0.04593276196429806,
+    "loss_cluster": 0.011506909196595512,
+    "G_loss": 1.0211419616976092
+  },
+  {
+    "epoch": 785,
+    "Discriminator_loss": 0.7026655923935675,
+    "Mapping_loss": 0.6871688788936984,
+    "loss_change": 0.03708333504055777,
+    "loss_cluster": 0.010028683234967532,
+    "G_loss": 0.9628436988399874
+  },
+  {
+    "epoch": 790,
+    "Discriminator_loss": 0.6930367254441784,
+    "Mapping_loss": 0.6980411448786336,
+    "loss_change": 0.03718924246007396,
+    "loss_cluster": 0.011880035808820638,
+    "G_loss": 0.9909076748355743
+  },
+  {
+    "epoch": 795,
+    "Discriminator_loss": 0.6931532256064876,
+    "Mapping_loss": 0.6927340799762357,
+    "loss_change": 0.035776889852939114,
+    "loss_cluster": 0.008356274169449123,
+    "G_loss": 0.9468249890112108
+  },
+  {
+    "epoch": 800,
+    "Discriminator_loss": 0.696752255962741,
+    "Mapping_loss": 0.6935841748791356,
+    "loss_change": 0.03452252308207174,
+    "loss_cluster": 0.005402949747569379,
+    "G_loss": 0.9148233302177922
+  },
+  {
+    "epoch": 805,
+    "Discriminator_loss": 0.6907248593145802,
+    "Mapping_loss": 0.6953603413797194,
+    "loss_change": 0.03450293778892486,
+    "loss_cluster": 0.011888586093611535,
+    "G_loss": 0.9748723026244871
+  },
+  {
+    "epoch": 810,
+    "Discriminator_loss": 0.6927885220896813,
+    "Mapping_loss": 0.6979641702867323,
+    "loss_change": 0.0339096613949345,
+    "loss_cluster": 0.006069832008271929,
+    "G_loss": 0.9221409636159097
+  },
+  {
+    "epoch": 815,
+    "Discriminator_loss": 0.6912801746399172,
+    "Mapping_loss": 0.6945157666360179,
+    "loss_change": 0.03520498256529531,
+    "loss_cluster": 0.004938925999487119,
+    "G_loss": 0.9149910134653891
+  },
+  {
+    "epoch": 820,
+    "Discriminator_loss": 0.6921691990667774,
+    "Mapping_loss": 0.6949912867238445,
+    "loss_change": 0.034463846635433934,
+    "loss_cluster": 0.006889660568577388,
+    "G_loss": 0.9293174666743125
+  },
+  {
+    "epoch": 825,
+    "Discriminator_loss": 0.6976829517272211,
+    "Mapping_loss": 0.6921975305003505,
+    "loss_change": 0.03511705123368771,
+    "loss_cluster": 0.00369951683246801,
+    "G_loss": 0.9010784395279423
+  },
+  {
+    "epoch": 830,
+    "Discriminator_loss": 0.695031758277647,
+    "Mapping_loss": 0.6957020067399547,
+    "loss_change": 0.034779300793044025,
+    "loss_cluster": 0.025185185627290798,
+    "G_loss": 1.096265185263849
+  },
+  {
+    "epoch": 835,
+    "Discriminator_loss": 0.6942913320756727,
+    "Mapping_loss": 0.6966753198254493,
+    "loss_change": 0.035604492130298766,
+    "loss_cluster": 0.004937064432118448,
+    "G_loss": 0.9191313616691097
+  },
+  {
+    "epoch": 840,
+    "Discriminator_loss": 0.6924843653555839,
+    "Mapping_loss": 0.6983272298689811,
+    "loss_change": 0.0349395731764455,
+    "loss_cluster": 0.006635875561304631,
+    "G_loss": 0.9327479735497506
+  },
+  {
+    "epoch": 845,
+    "Discriminator_loss": 0.6876642281009305,
+    "Mapping_loss": 0.6963775081019248,
+    "loss_change": 0.03597157754965367,
+    "loss_cluster": 0.009152224602838677,
+    "G_loss": 0.95860541635944
+  },
+  {
+    "epoch": 850,
+    "Discriminator_loss": 0.6936662274022256,
+    "Mapping_loss": 0.6996052034439579,
+    "loss_change": 0.03663156572128496,
+    "loss_cluster": 0.014234173922769485,
+    "G_loss": 1.0108706009003423
+  },
+  {
+    "epoch": 855,
+    "Discriminator_loss": 0.6932763438070974,
+    "Mapping_loss": 0.7018797243795087,
+    "loss_change": 0.036711657479886084,
+    "loss_cluster": 0.0625762152673316,
+    "G_loss": 1.448623978322552
+  },
+  {
+    "epoch": 860,
+    "Discriminator_loss": 0.68705798925892,
+    "Mapping_loss": 0.7032306271214639,
+    "loss_change": 0.03702276782883752,
+    "loss_cluster": 0.0029433576367615213,
+    "G_loss": 0.9148346858639871
+  },
+  {
+    "epoch": 865,
+    "Discriminator_loss": 0.6922582830152204,
+    "Mapping_loss": 0.6970453493056759,
+    "loss_change": 0.03534779204956947,
+    "loss_cluster": 0.003105195010110976,
+    "G_loss": 0.9017310642427013
+  },
+  {
+    "epoch": 870,
+    "Discriminator_loss": 0.6879326566573112,
+    "Mapping_loss": 0.7068119068299571,
+    "loss_change": 0.036623819941474546,
+    "loss_cluster": 0.011036000935541045,
+    "G_loss": 0.9892550226180784
+  },
+  {
+    "epoch": 875,
+    "Discriminator_loss": 0.6887620610575522,
+    "Mapping_loss": 0.7020465770075398,
+    "loss_change": 0.03710923283811538,
+    "loss_cluster": 0.4584701714038308,
+    "G_loss": 5.013824251390273
+  },
+  {
+    "epoch": 880,
+    "Discriminator_loss": 0.6883095483626088,
+    "Mapping_loss": 0.6996311679963143,
+    "loss_change": 0.03676632419228554,
+    "loss_cluster": 0.00926411772642525,
+    "G_loss": 0.9668398441806916
+  },
+  {
+    "epoch": 885,
+    "Discriminator_loss": 0.6905656130083145,
+    "Mapping_loss": 0.699828649720838,
+    "loss_change": 0.035057190385076306,
+    "loss_cluster": 0.010868684737943113,
+    "G_loss": 0.9729327617153045
+  },
+  {
+    "epoch": 890,
+    "Discriminator_loss": 0.6871544199605142,
+    "Mapping_loss": 0.7017333603674366,
+    "loss_change": 0.03648211410449397,
+    "loss_cluster": 0.012811634340323508,
+    "G_loss": 0.9994486397312533
+  },
+  {
+    "epoch": 895,
+    "Discriminator_loss": 0.6880437943243212,
+    "Mapping_loss": 0.7030944401218046,
+    "loss_change": 0.035010974253377604,
+    "loss_cluster": 0.01197895715989533,
+    "G_loss": 0.9859599355728396
+  },
+  {
+    "epoch": 900,
+    "Discriminator_loss": 0.6866201123883647,
+    "Mapping_loss": 0.7087252293863604,
+    "loss_change": 0.03436728278475423,
+    "loss_cluster": 0.0077270480556293365,
+    "G_loss": 0.9501050710678101
+  },
+  {
+    "epoch": 905,
+    "Discriminator_loss": 0.6925975795715086,
+    "Mapping_loss": 0.6957645127850194,
+    "loss_change": 0.03140116711297343,
+    "loss_cluster": 0.004751330433082917,
+    "G_loss": 0.8955323234681161
+  },
+  {
+    "epoch": 910,
+    "Discriminator_loss": 0.6904808744307487,
+    "Mapping_loss": 0.6996315083196086,
+    "loss_change": 0.03179514071633739,
+    "loss_cluster": 0.003540999087084445,
+    "G_loss": 0.8904762056566053
+  },
+  {
+    "epoch": 915,
+    "Discriminator_loss": 0.6908960323179921,
+    "Mapping_loss": 0.6891881112129458,
+    "loss_change": 0.03240223319059418,
+    "loss_cluster": 0.2720723711705256,
+    "G_loss": 3.2998504850172226
+  },
+  {
+    "epoch": 920,
+    "Discriminator_loss": 0.6904271456503099,
+    "Mapping_loss": 0.701571726029919,
+    "loss_change": 0.032879087413030285,
+    "loss_cluster": 0.005578371001437547,
+    "G_loss": 0.9161725025023183
+  },
+  {
+    "epoch": 925,
+    "Discriminator_loss": 0.6886183696408426,
+    "Mapping_loss": 0.6976211205605538,
+    "loss_change": 0.03291392692875478,
+    "loss_cluster": 0.007545487568413298,
+    "G_loss": 0.9301001448785106
+  },
+  {
+    "epoch": 930,
+    "Discriminator_loss": 0.6889620750181137,
+    "Mapping_loss": 0.6987391921781725,
+    "loss_change": 0.03211022216466165,
+    "loss_cluster": 0.010456145879992794,
+    "G_loss": 0.9533956108554718
+  },
+  {
+    "epoch": 935,
+    "Discriminator_loss": 0.6918616506361193,
+    "Mapping_loss": 0.6908772837731146,
+    "loss_change": 0.03351758762953743,
+    "loss_cluster": 0.007755594125257865,
+    "G_loss": 0.9282655735169688
+  },
+  {
+    "epoch": 940,
+    "Discriminator_loss": 0.6843014647883754,
+    "Mapping_loss": 0.7099798783179252,
+    "loss_change": 0.035178841902844364,
+    "loss_cluster": 0.9606760819968316,
+    "G_loss": 9.531958726144605
+  },
+  {
+    "epoch": 945,
+    "Discriminator_loss": 0.6929872209025968,
+    "Mapping_loss": 0.6971429182637122,
+    "loss_change": 0.03270704136981118,
+    "loss_cluster": 0.006669513167693249,
+    "G_loss": 0.9207037456573979
+  },
+  {
+    "epoch": 950,
+    "Discriminator_loss": 0.6974201644620588,
+    "Mapping_loss": 0.6980728353223493,
+    "loss_change": 0.03501460490928542,
+    "loss_cluster": 0.006033648143432314,
+    "G_loss": 0.927448699551244
+  },
+  {
+    "epoch": 955,
+    "Discriminator_loss": 0.6875193503595167,
+    "Mapping_loss": 0.7015457249456837,
+    "loss_change": 0.03352300089693839,
+    "loss_cluster": 0.006572608610675219,
+    "G_loss": 0.9283142070616445
+  },
+  {
+    "epoch": 960,
+    "Discriminator_loss": 0.6851275101784737,
+    "Mapping_loss": 0.7028983177677277,
+    "loss_change": 0.03389569468075229,
+    "loss_cluster": 0.008633793590800656,
+    "G_loss": 0.9500809388775979
+  },
+  {
+    "epoch": 965,
+    "Discriminator_loss": 0.6880848465427276,
+    "Mapping_loss": 0.7014221356761071,
+    "loss_change": 0.034171005230276816,
+    "loss_cluster": 0.009544479859722477,
+    "G_loss": 0.9581774819281793
+  },
+  {
+    "epoch": 970,
+    "Discriminator_loss": 0.6875397697571786,
+    "Mapping_loss": 0.6981506097701288,
+    "loss_change": 0.03236047587087078,
+    "loss_cluster": 0.003967050496759193,
+    "G_loss": 0.8956564491794955
+  },
+  {
+    "epoch": 975,
+    "Discriminator_loss": 0.6920345579424212,
+    "Mapping_loss": 0.6971063210118201,
+    "loss_change": 0.0319514469874482,
+    "loss_cluster": 0.004307889533529599,
+    "G_loss": 0.8956345608157497
+  },
+  {
+    "epoch": 980,
+    "Discriminator_loss": 0.6830682639152773,
+    "Mapping_loss": 0.7181537843519642,
+    "loss_change": 0.0334063058178271,
+    "loss_cluster": 1.1903274534720807,
+    "G_loss": 11.598132652621116
+  },
+  {
+    "epoch": 985,
+    "Discriminator_loss": 0.6892373677222959,
+    "Mapping_loss": 0.6972311427516322,
+    "loss_change": 0.0346298442492562,
+    "loss_cluster": 0.006055845931592968,
+    "G_loss": 0.9248829772395473
+  },
+  {
+    "epoch": 990,
+    "Discriminator_loss": 0.6914229335323456,
+    "Mapping_loss": 0.697946971462619,
+    "loss_change": 0.033889100075729435,
+    "loss_cluster": 0.004450386859506609,
+    "G_loss": 0.9074459479701135
+  },
+  {
+    "epoch": 995,
+    "Discriminator_loss": 0.6891372030781161,
+    "Mapping_loss": 0.6946466161358741,
+    "loss_change": 0.03267985870761256,
+    "loss_cluster": 0.007215166216595999,
+    "G_loss": 0.9229824081543954
+  },
+  {
+    "epoch": 1000,
+    "Discriminator_loss": 0.6860146176430487,
+    "Mapping_loss": 0.7038261640456415,
+    "loss_change": 0.03351088613271713,
+    "loss_cluster": 0.006272852304391563,
+    "G_loss": 0.9278362643334174
+  },
+  {
+    "epoch": 1005,
+    "Discriminator_loss": 0.6899233556562855,
+    "Mapping_loss": 0.6985501743132069,
+    "loss_change": 0.032487391644427856,
+    "loss_cluster": 0.005244417585462572,
+    "G_loss": 0.9081868875411249
+  },
+  {
+    "epoch": 1010,
+    "Discriminator_loss": 0.6841512706971937,
+    "Mapping_loss": 0.7069973772571932,
+    "loss_change": 0.032853359897290504,
+    "loss_cluster": 0.010029677035016638,
+    "G_loss": 0.9615312660894086
+  },
+  {
+    "epoch": 1015,
+    "Discriminator_loss": 0.6864149743510831,
+    "Mapping_loss": 0.7021110480831515,
+    "loss_change": 0.03254675204234739,
+    "loss_cluster": 0.005450387714400647,
+    "G_loss": 0.9138983026627572
+  },
+  {
+    "epoch": 1020,
+    "Discriminator_loss": 0.6811226337186752,
+    "Mapping_loss": 0.7043865592248978,
+    "loss_change": 0.03355802643683649,
+    "loss_cluster": 0.010566801095621721,
+    "G_loss": 0.9672779017879117
+  },
+  {
+    "epoch": 1025,
+    "Discriminator_loss": 0.6850572170749787,
+    "Mapping_loss": 0.7020682673300466,
+    "loss_change": 0.03372312108835866,
+    "loss_cluster": 0.00517317516383745,
+    "G_loss": 0.9172424443306462
+  },
+  {
+    "epoch": 1030,
+    "Discriminator_loss": 0.688953859190787,
+    "Mapping_loss": 0.7014229143819501,
+    "loss_change": 0.03250119312395973,
+    "loss_cluster": 0.0031907035773920435,
+    "G_loss": 0.8926452129117904
+  },
+  {
+    "epoch": 1035,
+    "Discriminator_loss": 0.6845446613527113,
+    "Mapping_loss": 0.7062695833944506,
+    "loss_change": 0.03247198546605726,
+    "loss_cluster": 0.009615059964539062,
+    "G_loss": 0.9551650574130397
+  },
+  {
+    "epoch": 1040,
+    "Discriminator_loss": 0.6937401275480947,
+    "Mapping_loss": 0.6922601403728608,
+    "loss_change": 0.03316411105615477,
+    "loss_cluster": 0.005671631529807083,
+    "G_loss": 0.9091253780549572
+  },
+  {
+    "epoch": 1045,
+    "Discriminator_loss": 0.690968511566039,
+    "Mapping_loss": 0.6980132287548434,
+    "loss_change": 0.03220452356242364,
+    "loss_cluster": 0.0035356017873592435,
+    "G_loss": 0.8908562583308066
+  },
+  {
+    "epoch": 1050,
+    "Discriminator_loss": 0.6892787871822235,
+    "Mapping_loss": 0.7000286156131376,
+    "loss_change": 0.03164695047082439,
+    "loss_cluster": 0.0041147298066906875,
+    "G_loss": 0.8952959352923978
+  },
+  {
+    "epoch": 1055,
+    "Discriminator_loss": 0.6874001218426612,
+    "Mapping_loss": 0.7042045054897186,
+    "loss_change": 0.02998725595253129,
+    "loss_cluster": 0.012033505139932517,
+    "G_loss": 0.9624423365439138
+  },
+  {
+    "epoch": 1060,
+    "Discriminator_loss": 0.6882287840689382,
+    "Mapping_loss": 0.7074591748176082,
+    "loss_change": 0.03230388744944526,
+    "loss_cluster": 0.7521421852101001,
+    "G_loss": 7.638258634075042
+  },
+  {
+    "epoch": 1065,
+    "Discriminator_loss": 0.6879610246227633,
+    "Mapping_loss": 0.7006584578944791,
+    "loss_change": 0.03777735872614768,
+    "loss_cluster": 0.006116682588453254,
+    "G_loss": 0.9445954003641682
+  },
+  {
+    "epoch": 1070,
+    "Discriminator_loss": 0.6881210227166453,
+    "Mapping_loss": 0.7028843991218074,
+    "loss_change": 0.03363874103994139,
+    "loss_cluster": 0.006273258533779412,
+    "G_loss": 0.9275374220263574
+  },
+  {
+    "epoch": 1075,
+    "Discriminator_loss": 0.6912818627972757,
+    "Mapping_loss": 0.7005197328905906,
+    "loss_change": 0.03344287549055392,
+    "loss_cluster": 0.005964082688273442,
+    "G_loss": 0.9214108547856731
+  },
+  {
+    "epoch": 1080,
+    "Discriminator_loss": 0.687621912648601,
+    "Mapping_loss": 0.7033729187903865,
+    "loss_change": 0.03276932071293554,
+    "loss_cluster": 0.011418334122056202,
+    "G_loss": 0.969984523711666
+  },
+  {
+    "epoch": 1085,
+    "Discriminator_loss": 0.6897297982246645,
+    "Mapping_loss": 0.6993302856722186,
+    "loss_change": 0.03392703422615605,
+    "loss_cluster": 0.003056627014772065,
+    "G_loss": 0.8964750978254503
+  },
+  {
+    "epoch": 1090,
+    "Discriminator_loss": 0.6882666484002145,
+    "Mapping_loss": 0.7007048110808095,
+    "loss_change": 0.032814145628963745,
+    "loss_cluster": 0.006443530234748558,
+    "G_loss": 0.9227673065277838
+  },
+  {
+    "epoch": 1095,
+    "Discriminator_loss": 0.6875847943367497,
+    "Mapping_loss": 0.6997984282432064,
+    "loss_change": 0.03234104758068439,
+    "loss_cluster": 0.009533836053789503,
+    "G_loss": 0.9473081904072915
+  },
+  {
+    "epoch": 1100,
+    "Discriminator_loss": 0.6860825592471708,
+    "Mapping_loss": 0.7098565716897288,
+    "loss_change": 0.033137597684418,
+    "loss_cluster": 0.012815975794388403,
+    "G_loss": 0.9908883456260927
+  },
+  {
+    "epoch": 1105,
+    "Discriminator_loss": 0.6892884162164503,
+    "Mapping_loss": 0.7000658550570088,
+    "loss_change": 0.03325678600418952,
+    "loss_cluster": 0.005313662579283118,
+    "G_loss": 0.914172758979182
+  },
+  {
+    "epoch": 1110,
+    "Discriminator_loss": 0.6880392605258573,
+    "Mapping_loss": 0.698822307971216,
+    "loss_change": 0.033162078549785,
+    "loss_cluster": 0.002877616259690014,
+    "G_loss": 0.8905312476619598
+  },
+  {
+    "epoch": 1115,
+    "Discriminator_loss": 0.6887186707988862,
+    "Mapping_loss": 0.7018167664927821,
+    "loss_change": 0.033667270334497575,
+    "loss_cluster": 0.004498225899653569,
+    "G_loss": 0.9106371556558917
+  },
+  {
+    "epoch": 1120,
+    "Discriminator_loss": 0.6888389952721135,
+    "Mapping_loss": 0.6984874067767974,
+    "loss_change": 0.03293306716988163,
+    "loss_cluster": 0.00459775168283452,
+    "G_loss": 0.9045325094653714
+  },
+  {
+    "epoch": 1125,
+    "Discriminator_loss": 0.6888358362259404,
+    "Mapping_loss": 0.7005545919941317,
+    "loss_change": 0.033852490085747935,
+    "loss_cluster": 0.006368005775936669,
+    "G_loss": 0.9271291013686888
+  },
+  {
+    "epoch": 1130,
+    "Discriminator_loss": 0.6891210156102334,
+    "Mapping_loss": 0.6999615661559566,
+    "loss_change": 0.03446456477526696,
+    "loss_cluster": 0.0025316858551495017,
+    "G_loss": 0.8950695626197323
+  },
+  {
+    "epoch": 1135,
+    "Discriminator_loss": 0.6904986500740051,
+    "Mapping_loss": 0.693610752782514,
+    "loss_change": 0.03349872414142855,
+    "loss_cluster": 0.004370138995469578,
+    "G_loss": 0.9004356265068054
+  },
+  {
+    "epoch": 1140,
+    "Discriminator_loss": 0.6926721219093569,
+    "Mapping_loss": 0.6965171483255201,
+    "loss_change": 0.033429745224214366,
+    "loss_cluster": 0.005259336591998656,
+    "G_loss": 0.9109999018330728
+  },
+  {
+    "epoch": 1145,
+    "Discriminator_loss": 0.6844042924142653,
+    "Mapping_loss": 0.710947738539788,
+    "loss_change": 0.03812273183176594,
+    "loss_cluster": 0.0043731083222214254,
+    "G_loss": 0.940919372343248
+  },
+  {
+    "epoch": 1150,
+    "Discriminator_loss": 0.6890452408021496,
+    "Mapping_loss": 0.6992493367964222,
+    "loss_change": 0.034492733738114754,
+    "loss_cluster": 0.003946552657702517,
+    "G_loss": 0.9072319749862917
+  },
+  {
+    "epoch": 1155,
+    "Discriminator_loss": 0.6917482922154088,
+    "Mapping_loss": 0.6965624824646981,
+    "loss_change": 0.032243495506625024,
+    "loss_cluster": 0.002932479526216705,
+    "G_loss": 0.8841722722976438
+  },
+  {
+    "epoch": 1160,
+    "Discriminator_loss": 0.694620834242913,
+    "Mapping_loss": 0.6928036270603057,
+    "loss_change": 0.03245359545032824,
+    "loss_cluster": 0.006991544550645256,
+    "G_loss": 0.9179955124855042
+  },
+  {
+    "epoch": 1165,
+    "Discriminator_loss": 0.6904971964897648,
+    "Mapping_loss": 0.7044178901180145,
+    "loss_change": 0.034228704148723234,
+    "loss_cluster": 2.1347493682387135,
+    "G_loss": 20.088306025151283
+  },
+  {
+    "epoch": 1170,
+    "Discriminator_loss": 0.6915818952745006,
+    "Mapping_loss": 0.6988596147106539,
+    "loss_change": 0.035280939552091786,
+    "loss_cluster": 0.003202615080461387,
+    "G_loss": 0.9040878415107727
+  },
+  {
+    "epoch": 1175,
+    "Discriminator_loss": 0.691261560686173,
+    "Mapping_loss": 0.696348653685662,
+    "loss_change": 0.03456031254702999,
+    "loss_cluster": 0.005373274370457136,
+    "G_loss": 0.9175096827168618
+  },
+  {
+    "epoch": 1180,
+    "Discriminator_loss": 0.6888268090063526,
+    "Mapping_loss": 0.7009570790875342,
+    "loss_change": 0.03297406789516249,
+    "loss_cluster": 0.006237031689154044,
+    "G_loss": 0.9219607057109955
+  },
+  {
+    "epoch": 1185,
+    "Discriminator_loss": 0.6894499871038622,
+    "Mapping_loss": 0.6988521295209085,
+    "loss_change": 0.033197694428024754,
+    "loss_cluster": 0.0040168578683909386,
+    "G_loss": 0.9009923204298942
+  },
+  {
+    "epoch": 1190,
+    "Discriminator_loss": 0.6868101666050572,
+    "Mapping_loss": 0.6998964798065924,
+    "loss_change": 0.03266960424521277,
+    "loss_cluster": 0.00735209580706132,
+    "G_loss": 0.9294133609341036
+  },
+  {
+    "epoch": 1195,
+    "Discriminator_loss": 0.6917076033930625,
+    "Mapping_loss": 0.6976208859874357,
+    "loss_change": 0.032532430704562895,
+    "loss_cluster": 0.0030419920390892413,
+    "G_loss": 0.887660962920035
+  },
+  {
+    "epoch": 1200,
+    "Discriminator_loss": 0.6876936631817971,
+    "Mapping_loss": 0.7033128699948711,
+    "loss_change": 0.03373606124472234,
+    "loss_cluster": 0.0048425107473327265,
+    "G_loss": 0.9155757657943233
+  },
+  {
+    "epoch": 1205,
+    "Discriminator_loss": 0.6890227717737998,
+    "Mapping_loss": 0.6951799892610119,
+    "loss_change": 0.035175452910123334,
+    "loss_cluster": 0.00291918994363157,
+    "G_loss": 0.8973299668681237
+  },
+  {
+    "epoch": 1210,
+    "Discriminator_loss": 0.6886562282039274,
+    "Mapping_loss": 0.6984107686627296,
+    "loss_change": 0.03141819343211189,
+    "loss_cluster": 0.002598280549019335,
+    "G_loss": 0.878886261293965
+  },
+  {
+    "epoch": 1215,
+    "Discriminator_loss": 0.6907487511634827,
+    "Mapping_loss": 0.6967287140507852,
+    "loss_change": 0.03301724911697449,
+    "loss_cluster": 0.003144396637986985,
+    "G_loss": 0.8901145362084911
+  },
+  {
+    "epoch": 1220,
+    "Discriminator_loss": 0.6889155949315717,
+    "Mapping_loss": 0.6979230546182201,
+    "loss_change": 0.032694278224822015,
+    "loss_cluster": 0.003554873619108431,
+    "G_loss": 0.8933883117091271
+  },
+  {
+    "epoch": 1225,
+    "Discriminator_loss": 0.6995139506555372,
+    "Mapping_loss": 0.6961454056924389,
+    "loss_change": 0.03165327547298324,
+    "loss_cluster": 0.0036022021292498514,
+    "G_loss": 0.8868316027425951
+  },
+  {
+    "epoch": 1230,
+    "Discriminator_loss": 0.6822344872259325,
+    "Mapping_loss": 0.7124048009995492,
+    "loss_change": 0.03510907640860927,
+    "loss_cluster": 0.0047901606510183025,
+    "G_loss": 0.9310616216351909
+  },
+  {
+    "epoch": 1235,
+    "Discriminator_loss": 0.6898537931903717,
+    "Mapping_loss": 0.7004568807540401,
+    "loss_change": 0.034573037177324295,
+    "loss_cluster": 0.003512337334424017,
+    "G_loss": 0.904933096901063
+  },
+  {
+    "epoch": 1240,
+    "Discriminator_loss": 0.6970648496381698,
+    "Mapping_loss": 0.6958175532279476,
+    "loss_change": 0.03362871850690534,
+    "loss_cluster": 0.002774002334673799,
+    "G_loss": 0.8889271713072254
+  },
+  {
+    "epoch": 1245,
+    "Discriminator_loss": 0.6891638655816356,
+    "Mapping_loss": 0.7015160264507416,
+    "loss_change": 0.03321452534967853,
+    "loss_cluster": 0.003951383927356332,
+    "G_loss": 0.9031511026044046
+  },
+  {
+    "epoch": 1250,
+    "Discriminator_loss": 0.6948077390270848,
+    "Mapping_loss": 0.6992977857589722,
+    "loss_change": 0.032153749117447485,
+    "loss_cluster": 0.003126029206830407,
+    "G_loss": 0.8882007906513829
+  },
+  {
+    "epoch": 1255,
+    "Discriminator_loss": 0.6931770386234406,
+    "Mapping_loss": 0.6943568125847848,
+    "loss_change": 0.03264040980608233,
+    "loss_cluster": 0.0028457990659761334,
+    "G_loss": 0.8831710488565506
+  },
+  {
+    "epoch": 1260,
+    "Discriminator_loss": 0.693723359415608,
+    "Mapping_loss": 0.6997606119801921,
+    "loss_change": 0.03327347542489729,
+    "loss_cluster": 0.007190435681672346,
+    "G_loss": 0.9308419112236269
+  },
+  {
+    "epoch": 1265,
+    "Discriminator_loss": 0.6913168872556379,
+    "Mapping_loss": 0.6980745407842821,
+    "loss_change": 0.031244853811879313,
+    "loss_cluster": 0.0037328460133604466,
+    "G_loss": 0.887894420854507
+  },
+  {
+    "epoch": 1270,
+    "Discriminator_loss": 0.6893526334916392,
+    "Mapping_loss": 0.7018655019421731,
+    "loss_change": 0.03252952119275447,
+    "loss_cluster": 0.011769367070237716,
+    "G_loss": 0.9704374074935913
+  },
+  {
+    "epoch": 1275,
+    "Discriminator_loss": 0.6860069171074898,
+    "Mapping_loss": 0.7063725052341339,
+    "loss_change": 0.03175915200864115,
+    "loss_cluster": 0.17423435851871485,
+    "G_loss": 2.4332775185185094
+  },
+  {
+    "epoch": 1280,
+    "Discriminator_loss": 0.68819700325689,
+    "Mapping_loss": 0.7002759018251973,
+    "loss_change": 0.03160989560907887,
+    "loss_cluster": 0.003316703545410306,
+    "G_loss": 0.8881757067095849
+  },
+  {
+    "epoch": 1285,
+    "Discriminator_loss": 0.6902504947877699,
+    "Mapping_loss": 0.6994882918173267,
+    "loss_change": 0.031679919109709805,
+    "loss_cluster": 0.004795619481874089,
+    "G_loss": 0.9010484641598117
+  },
+  {
+    "epoch": 1290,
+    "Discriminator_loss": 0.6879969085416486,
+    "Mapping_loss": 0.7016697948978793,
+    "loss_change": 0.03157819861606244,
+    "loss_cluster": 0.0027690174043058387,
+    "G_loss": 0.8844819376545567
+  },
+  {
+    "epoch": 1295,
+    "Discriminator_loss": 0.6883147089712082,
+    "Mapping_loss": 0.7007842736859475,
+    "loss_change": 0.03232218048745586,
+    "loss_cluster": 0.006550713690117963,
+    "G_loss": 0.9213516058460358
+  },
+  {
+    "epoch": 1300,
+    "Discriminator_loss": 0.6942215465730236,
+    "Mapping_loss": 0.6921823813069251,
+    "loss_change": 0.03268846448871397,
+    "loss_cluster": 0.005407636174030842,
+    "G_loss": 0.9042934275442555
+  },
+  {
+    "epoch": 1305,
+    "Discriminator_loss": 0.6914760143526139,
+    "Mapping_loss": 0.6979193206756346,
+    "loss_change": 0.030995472905135924,
+    "loss_cluster": 0.004628490604039642,
+    "G_loss": 0.894553094140945
+  },
+  {
+    "epoch": 1310,
+    "Discriminator_loss": 0.6902388718820387,
+    "Mapping_loss": 0.6963019332578105,
+    "loss_change": 0.03225497366680253,
+    "loss_cluster": 0.007595787557112353,
+    "G_loss": 0.9259388889035871
+  },
+  {
+    "epoch": 1315,
+    "Discriminator_loss": 0.6890793135089259,
+    "Mapping_loss": 0.7008039047641139,
+    "loss_change": 0.03294552766507672,
+    "loss_cluster": 0.00254786629680424,
+    "G_loss": 0.8884623435235792
+  },
+  {
+    "epoch": 1320,
+    "Discriminator_loss": 0.6934945544888896,
+    "Mapping_loss": 0.6981575239089227,
+    "loss_change": 0.030919552750645146,
+    "loss_cluster": 0.005836774546262477,
+    "G_loss": 0.9052862659577401
+  },
+  {
+    "epoch": 1325,
+    "Discriminator_loss": 0.6910162568092346,
+    "Mapping_loss": 0.6960806058299157,
+    "loss_change": 0.03473437859887077,
+    "loss_cluster": 0.003011833647296073,
+    "G_loss": 0.8968590017287962
+  },
+  {
+    "epoch": 1330,
+    "Discriminator_loss": 0.6931846372542843,
+    "Mapping_loss": 0.6936564272449862,
+    "loss_change": 0.032925409354990526,
+    "loss_cluster": 0.002594272298137507,
+    "G_loss": 0.8816319223373167
+  },
+  {
+    "epoch": 1335,
+    "Discriminator_loss": 0.6927147257712579,
+    "Mapping_loss": 0.6972915184113287,
+    "loss_change": 0.03222525906899283,
+    "loss_cluster": 0.004377445262376099,
+    "G_loss": 0.8978148237351449
+  },
+  {
+    "epoch": 1340,
+    "Discriminator_loss": 0.689474723031444,
+    "Mapping_loss": 0.6985420334723688,
+    "loss_change": 0.03145320292922758,
+    "loss_cluster": 0.007061738445754012,
+    "G_loss": 0.9193636967289832
+  },
+  {
+    "epoch": 1345,
+    "Discriminator_loss": 0.6911810078928547,
+    "Mapping_loss": 0.7007619277123482,
+    "loss_change": 0.032043813938094724,
+    "loss_cluster": 0.007017026246044665,
+    "G_loss": 0.9241342333055311
+  },
+  {
+    "epoch": 1350,
+    "Discriminator_loss": 0.6884772662193545,
+    "Mapping_loss": 0.7028770965914573,
+    "loss_change": 0.03163126279269495,
+    "loss_cluster": 0.0028613637832383956,
+    "G_loss": 0.8867856975524656
+  },
+  {
+    "epoch": 1355,
+    "Discriminator_loss": 0.6889514903868398,
+    "Mapping_loss": 0.6981489389173446,
+    "loss_change": 0.029984156390832316,
+    "loss_cluster": 0.0031740778508866506,
+    "G_loss": 0.8766364224495427
+  },
+  {
+    "epoch": 1360,
+    "Discriminator_loss": 0.694699631583306,
+    "Mapping_loss": 0.6928574808182255,
+    "loss_change": 0.03288465546023461,
+    "loss_cluster": 0.002564637662632571,
+    "G_loss": 0.8803625010674999
+  },
+  {
+    "epoch": 1365,
+    "Discriminator_loss": 0.6918879420526566,
+    "Mapping_loss": 0.6965321148595502,
+    "loss_change": 0.03228909936883757,
+    "loss_cluster": 0.002387804794125259,
+    "G_loss": 0.8794678584221871
+  },
+  {
+    "epoch": 1370,
+    "Discriminator_loss": 0.6919773490198197,
+    "Mapping_loss": 0.6979480635735297,
+    "loss_change": 0.03246928012419131,
+    "loss_cluster": 0.0024733487441534955,
+    "G_loss": 0.8825546060839007
+  },
+  {
+    "epoch": 1375,
+    "Discriminator_loss": 0.6948226151927825,
+    "Mapping_loss": 0.6937292948845895,
+    "loss_change": 0.03200624120091238,
+    "loss_cluster": 0.0032884570274261697,
+    "G_loss": 0.8833566096521193
+  },
+  {
+    "epoch": 1380,
+    "Discriminator_loss": 0.6933796386564931,
+    "Mapping_loss": 0.6986167950014914,
+    "loss_change": 0.032282438069101305,
+    "loss_cluster": 0.003111439419069117,
+    "G_loss": 0.8880319364609257
+  },
+  {
+    "epoch": 1385,
+    "Discriminator_loss": 0.6868643799135762,
+    "Mapping_loss": 0.6980851061882511,
+    "loss_change": 0.03298842979054297,
+    "loss_cluster": 0.003387742747192181,
+    "G_loss": 0.8935169366098219
+  },
+  {
+    "epoch": 1390,
+    "Discriminator_loss": 0.6946773586734649,
+    "Mapping_loss": 0.69618562921401,
+    "loss_change": 0.03287965702193399,
+    "loss_cluster": 0.0023929367532893537,
+    "G_loss": 0.8821203439466415
+  },
+  {
+    "epoch": 1395,
+    "Discriminator_loss": 0.6947821551753629,
+    "Mapping_loss": 0.6943831328422793,
+    "loss_change": 0.03317127364777749,
+    "loss_cluster": 0.005499547553969727,
+    "G_loss": 0.9097354335169638
+  },
+  {
+    "epoch": 1400,
+    "Discriminator_loss": 0.6906222797209217,
+    "Mapping_loss": 0.6988768558348378,
+    "loss_change": 0.03335687169624913,
+    "loss_cluster": 0.0023864594273149005,
+    "G_loss": 0.8871393492144923
+  },
+  {
+    "epoch": 1405,
+    "Discriminator_loss": 0.6891306484899213,
+    "Mapping_loss": 0.699542889671941,
+    "loss_change": 0.03249418717478552,
+    "loss_cluster": 0.005873744597568387,
+    "G_loss": 0.9148775242990063
+  },
+  {
+    "epoch": 1410,
+    "Discriminator_loss": 0.6896455384069874,
+    "Mapping_loss": 0.7030103898817494,
+    "loss_change": 0.033994695231799155,
+    "loss_cluster": 0.0054132667437736546,
+    "G_loss": 0.9217032559456364
+  },
+  {
+    "epoch": 1415,
+    "Discriminator_loss": 0.6911872990669743,
+    "Mapping_loss": 0.6963302147003912,
+    "loss_change": 0.03248386896185337,
+    "loss_cluster": 0.003049777140991101,
+    "G_loss": 0.8861975554497011
+  },
+  {
+    "epoch": 1420,
+    "Discriminator_loss": 0.686978934272643,
+    "Mapping_loss": 0.7075939524558282,
+    "loss_change": 0.032944682745202895,
+    "loss_cluster": 0.46612880113835053,
+    "G_loss": 5.0674766955837125
+  },
+  {
+    "epoch": 1425,
+    "Discriminator_loss": 0.6907195371966208,
+    "Mapping_loss": 0.7004660637147965,
+    "loss_change": 0.03243310040523929,
+    "loss_cluster": 0.0024772175407457736,
+    "G_loss": 0.884926522931745
+  },
+  {
+    "epoch": 1430,
+    "Discriminator_loss": 0.690461318339071,
+    "Mapping_loss": 0.7001142674876798,
+    "loss_change": 0.033155767667678096,
+    "loss_cluster": 0.0019846935493631227,
+    "G_loss": 0.8837553474210924
+  },
+  {
+    "epoch": 1435,
+    "Discriminator_loss": 0.6958173321139428,
+    "Mapping_loss": 0.6977963851344201,
+    "loss_change": 0.032431652408934405,
+    "loss_cluster": 0.004047522794515375,
+    "G_loss": 0.8963823549209102
+  },
+  {
+    "epoch": 1440,
+    "Discriminator_loss": 0.6982026446250177,
+    "Mapping_loss": 0.6955377709481024,
+    "loss_change": 0.03219680794544758,
+    "loss_cluster": 0.003882579644390893,
+    "G_loss": 0.8914650255633939
+  },
+  {
+    "epoch": 1445,
+    "Discriminator_loss": 0.687312747201612,
+    "Mapping_loss": 0.7014232412461312,
+    "loss_change": 0.0322937642134005,
+    "loss_cluster": 0.0031751016654344576,
+    "G_loss": 0.8914679769546755
+  },
+  {
+    "epoch": 1450,
+    "Discriminator_loss": 0.6894769899306759,
+    "Mapping_loss": 0.6958999691470977,
+    "loss_change": 0.029969699380378568,
+    "loss_cluster": 0.002299898236449207,
+    "G_loss": 0.866447550635184
+  },
+  {
+    "epoch": 1455,
+    "Discriminator_loss": 0.6946715654865387,
+    "Mapping_loss": 0.6922610863562553,
+    "loss_change": 0.03215533897521034,
+    "loss_cluster": 0.002675697395217515,
+    "G_loss": 0.8771190566401328
+  },
+  {
+    "epoch": 1460,
+    "Discriminator_loss": 0.6929339843411599,
+    "Mapping_loss": 0.6950294067782741,
+    "loss_change": 0.031475463822003336,
+    "loss_cluster": 0.0025541086253079194,
+    "G_loss": 0.8753937021378548
+  },
+  {
+    "epoch": 1465,
+    "Discriminator_loss": 0.69128434119686,
+    "Mapping_loss": 0.6987215530487799,
+    "loss_change": 0.03147476653177892,
+    "loss_cluster": 0.0021003221439558173,
+    "G_loss": 0.8749982849244149
+  },
+  {
+    "epoch": 1470,
+    "Discriminator_loss": 0.6893535717841117,
+    "Mapping_loss": 0.6972798032145346,
+    "loss_change": 0.031087107956409454,
+    "loss_cluster": 0.0023188856392798406,
+    "G_loss": 0.8735853106744828
+  },
+  {
+    "epoch": 1475,
+    "Discriminator_loss": 0.689827965151879,
+    "Mapping_loss": 0.6993062476957997,
+    "loss_change": 0.0313437519775283,
+    "loss_cluster": 0.002675290403497075,
+    "G_loss": 0.8801026171253573
+  },
+  {
+    "epoch": 1480,
+    "Discriminator_loss": 0.6890008488009053,
+    "Mapping_loss": 0.7026641638048233,
+    "loss_change": 0.03416678657935512,
+    "loss_cluster": 0.006599134596575412,
+    "G_loss": 0.9328903132869352
+  },
+  {
+    "epoch": 1485,
+    "Discriminator_loss": 0.6899694088966616,
+    "Mapping_loss": 0.7008631652401339,
+    "loss_change": 0.03244753476352461,
+    "loss_cluster": 0.00728023597114389,
+    "G_loss": 0.9286229648897725
+  },
+  {
+    "epoch": 1490,
+    "Discriminator_loss": 0.6897965784995786,
+    "Mapping_loss": 0.6976372330419479,
+    "loss_change": 0.03569318672582027,
+    "loss_cluster": 0.006277258515418056,
+    "G_loss": 0.9325984985597672
+  },
+  {
+    "epoch": 1495,
+    "Discriminator_loss": 0.6930305361747742,
+    "Mapping_loss": 0.6948759171270555,
+    "loss_change": 0.0330165573546002,
+    "loss_cluster": 0.0030391714009906975,
+    "G_loss": 0.8873112547782159
+  },
+  {
+    "epoch": 1500,
+    "Discriminator_loss": 0.694008473427065,
+    "Mapping_loss": 0.69888852296337,
+    "loss_change": 0.03471659208017011,
+    "loss_cluster": 0.004777934804048029,
+    "G_loss": 0.9154728977910934
+  },
+  {
+    "epoch": 1505,
+    "Discriminator_loss": 0.6892921001680435,
+    "Mapping_loss": 0.7005967170961441,
+    "loss_change": 0.03450651214488091,
+    "loss_cluster": 0.004149807538206298,
+    "G_loss": 0.9104775536444879
+  },
+  {
+    "epoch": 1510,
+    "Discriminator_loss": 0.6896369668745226,
+    "Mapping_loss": 0.6996112600449593,
+    "loss_change": 0.03146340253372346,
+    "loss_cluster": 0.0033150569971410497,
+    "G_loss": 0.8867637880386845
+  },
+  {
+    "epoch": 1515,
+    "Discriminator_loss": 0.6912851333618164,
+    "Mapping_loss": 0.7019519017588708,
+    "loss_change": 0.03259249770593259,
+    "loss_cluster": 0.0026118122153885423,
+    "G_loss": 0.8884206971814556
+  },
+  {
+    "epoch": 1520,
+    "Discriminator_loss": 0.692053412237475,
+    "Mapping_loss": 0.6997764014428661,
+    "loss_change": 0.03299998467968356,
+    "loss_cluster": 0.004026431105880727,
+    "G_loss": 0.9010141972572573
+  },
+  {
+    "epoch": 1525,
+    "Discriminator_loss": 0.6929683493029687,
+    "Mapping_loss": 0.6974854796163498,
+    "loss_change": 0.03311191162755413,
+    "loss_cluster": 0.002616203115922549,
+    "G_loss": 0.8865908576596168
+  },
+  {
+    "epoch": 1530,
+    "Discriminator_loss": 0.6871937590260659,
+    "Mapping_loss": 0.7048119575746598,
+    "loss_change": 0.032355091504512296,
+    "loss_cluster": 0.002162996780938439,
+    "G_loss": 0.8860543850929506
+  },
+  {
+    "epoch": 1535,
+    "Discriminator_loss": 0.6920424334464534,
+    "Mapping_loss": 0.6951256778932386,
+    "loss_change": 0.033238484013465144,
+    "loss_cluster": 0.0026336047543032517,
+    "G_loss": 0.885020540606591
+  },
+  {
+    "epoch": 1540,
+    "Discriminator_loss": 0.693381263363746,
+    "Mapping_loss": 0.6952129179431547,
+    "loss_change": 0.03097876599959789,
+    "loss_cluster": 0.002288367603004219,
+    "G_loss": 0.8707020551927628
+  },
+  {
+    "epoch": 1545,
+    "Discriminator_loss": 0.6910256781885701,
+    "Mapping_loss": 0.6990349984938099,
+    "loss_change": 0.03145991812550252,
+    "loss_cluster": 0.0022542787257642033,
+    "G_loss": 0.8766230940818787
+  },
+  {
+    "epoch": 1550,
+    "Discriminator_loss": 0.6930447509211879,
+    "Mapping_loss": 0.6962046123320057,
+    "loss_change": 0.03157311383514635,
+    "loss_cluster": 0.003924684490137283,
+    "G_loss": 0.8893923394141658
+  },
+  {
+    "epoch": 1555,
+    "Discriminator_loss": 0.6851984570103307,
+    "Mapping_loss": 0.7060696348067252,
+    "loss_change": 0.0316353278054345,
+    "loss_cluster": 0.004418522465012727,
+    "G_loss": 0.9040129761542043
+  },
+  {
+    "epoch": 1560,
+    "Discriminator_loss": 0.6857656951873533,
+    "Mapping_loss": 0.7015113369111092,
+    "loss_change": 0.03464262578035555,
+    "loss_cluster": 0.0020889894390899327,
+    "G_loss": 0.8935253716284229
+  },
+  {
+    "epoch": 1565,
+    "Discriminator_loss": 0.6907400777263026,
+    "Mapping_loss": 0.7020285764048176,
+    "loss_change": 0.03521750188402591,
+    "loss_cluster": 0.002782182610263267,
+    "G_loss": 0.9031557210030094
+  },
+  {
+    "epoch": 1570,
+    "Discriminator_loss": 0.69330039716536,
+    "Mapping_loss": 0.6994731157056747,
+    "loss_change": 0.03437130910254294,
+    "loss_cluster": 0.0035255923003499065,
+    "G_loss": 0.9030599920980392
+  },
+  {
+    "epoch": 1575,
+    "Discriminator_loss": 0.6893131463758407,
+    "Mapping_loss": 0.7020523798081183,
+    "loss_change": 0.031795996631826126,
+    "loss_cluster": 0.0064801724267102056,
+    "G_loss": 0.9193539119535877
+  },
+  {
+    "epoch": 1580,
+    "Discriminator_loss": 0.6940496563911438,
+    "Mapping_loss": 0.6991596260378438,
+    "loss_change": 0.033675793918871114,
+    "loss_cluster": 0.0022128258583947054,
+    "G_loss": 0.8874540290524883
+  },
+  {
+    "epoch": 1585,
+    "Discriminator_loss": 0.6887245082086132,
+    "Mapping_loss": 0.6992976953906398,
+    "loss_change": 0.0316750957600532,
+    "loss_cluster": 0.0019147721900334281,
+    "G_loss": 0.8749061169162873
+  },
+  {
+    "epoch": 1590,
+    "Discriminator_loss": 0.6893886462334664,
+    "Mapping_loss": 0.698486739589322,
+    "loss_change": 0.03187420117037912,
+    "loss_cluster": 0.002106322745432056,
+    "G_loss": 0.8768146537965343
+  },
+  {
+    "epoch": 1595,
+    "Discriminator_loss": 0.6886035857662078,
+    "Mapping_loss": 0.7007672056075065,
+    "loss_change": 0.03130630499893619,
+    "loss_cluster": 0.0024853871249022985,
+    "G_loss": 0.8796672167316559
+  },
+  {
+    "epoch": 1600,
+    "Discriminator_loss": 0.6920303760036346,
+    "Mapping_loss": 0.698392839201035,
+    "loss_change": 0.031932592031455806,
+    "loss_cluster": 0.002390640483598315,
+    "G_loss": 0.8795715685813658
+  },
+  {
+    "epoch": 1605,
+    "Discriminator_loss": 0.6900827807764853,
+    "Mapping_loss": 0.7031362287459835,
+    "loss_change": 0.032524484059503,
+    "loss_cluster": 0.005193440405081117,
+    "G_loss": 0.9124996066093445
+  },
+  {
+    "epoch": 1610,
+    "Discriminator_loss": 0.6907814395043158,
+    "Mapping_loss": 0.6978855459920822,
+    "loss_change": 0.03285245441140667,
+    "loss_cluster": 0.0020672104494165507,
+    "G_loss": 0.8807527096040787
+  },
+  {
+    "epoch": 1615,
+    "Discriminator_loss": 0.6896060609048412,
+    "Mapping_loss": 0.7012953950512794,
+    "loss_change": 0.03007307606599023,
+    "loss_cluster": 0.0020901958360486934,
+    "G_loss": 0.870472538855768
+  },
+  {
+    "epoch": 1620,
+    "Discriminator_loss": 0.6866144845562596,
+    "Mapping_loss": 0.7004163726683585,
+    "loss_change": 0.035991623637176326,
+    "loss_cluster": 0.002227666780292507,
+    "G_loss": 0.9004234940774979
+  },
+  {
+    "epoch": 1625,
+    "Discriminator_loss": 0.6905077080572805,
+    "Mapping_loss": 0.7026543098111306,
+    "loss_change": 0.03748987753304743,
+    "loss_cluster": 0.002629761340006465,
+    "G_loss": 0.913771548578816
+  },
+  {
+    "epoch": 1630,
+    "Discriminator_loss": 0.6875281853060569,
+    "Mapping_loss": 0.7019812772350926,
+    "loss_change": 0.03201360694102703,
+    "loss_cluster": 0.0029417907090617283,
+    "G_loss": 0.8885254321559783
+  },
+  {
+    "epoch": 1635,
+    "Discriminator_loss": 0.6906507438228976,
+    "Mapping_loss": 0.6998153713441664,
+    "loss_change": 0.0325210387668302,
+    "loss_cluster": 0.004752711903664374,
+    "G_loss": 0.9051949708692489
+  },
+  {
+    "epoch": 1640,
+    "Discriminator_loss": 0.6893379938217902,
+    "Mapping_loss": 0.7040449611602291,
+    "loss_change": 0.033136302064503395,
+    "loss_cluster": 0.0029237334871844898,
+    "G_loss": 0.8960400781323833
+  },
+  {
+    "epoch": 1645,
+    "Discriminator_loss": 0.6873968570463119,
+    "Mapping_loss": 0.7010957637140828,
+    "loss_change": 0.03114807377419164,
+    "loss_cluster": 0.002372311908871897,
+    "G_loss": 0.8781869411468506
+  },
+  {
+    "epoch": 1650,
+    "Discriminator_loss": 0.6941782389917681,
+    "Mapping_loss": 0.6974222640837392,
+    "loss_change": 0.03212477104558099,
+    "loss_cluster": 0.00459429039619863,
+    "G_loss": 0.899394735213249
+  },
+  {
+    "epoch": 1655,
+    "Discriminator_loss": 0.6894380450248718,
+    "Mapping_loss": 0.6998962721517009,
+    "loss_change": 0.031320313051823645,
+    "loss_cluster": 0.0027246221809858278,
+    "G_loss": 0.8810194384667182
+  },
+  {
+    "epoch": 1660,
+    "Discriminator_loss": 0.6859344090184858,
+    "Mapping_loss": 0.6993587074741241,
+    "loss_change": 0.031314756240575545,
+    "loss_cluster": 0.002120407688761911,
+    "G_loss": 0.875016160549656
+  },
+  {
+    "epoch": 1665,
+    "Discriminator_loss": 0.6876538665063919,
+    "Mapping_loss": 0.7020809823466886,
+    "loss_change": 0.033049531761677034,
+    "loss_cluster": 0.003141014872404236,
+    "G_loss": 0.8955977770590013
+  },
+  {
+    "epoch": 1670,
+    "Discriminator_loss": 0.6872007443058875,
+    "Mapping_loss": 0.701098290181929,
+    "loss_change": 0.030529283708141695,
+    "loss_cluster": 0.0028575823469568166,
+    "G_loss": 0.8794629458458193
+  },
+  {
+    "epoch": 1675,
+    "Discriminator_loss": 0.6916776030294357,
+    "Mapping_loss": 0.6990167306315515,
+    "loss_change": 0.03131353752988,
+    "loss_cluster": 0.0028784213016831107,
+    "G_loss": 0.881490211332998
+  },
+  {
+    "epoch": 1680,
+    "Discriminator_loss": 0.6868704922737614,
+    "Mapping_loss": 0.701483218900619,
+    "loss_change": 0.03015793805881854,
+    "loss_cluster": 0.002098243563405929,
+    "G_loss": 0.8711571058919353
+  },
+  {
+    "epoch": 1685,
+    "Discriminator_loss": 0.6870805813420203,
+    "Mapping_loss": 0.704213684605014,
+    "loss_change": 0.03061421906515475,
+    "loss_cluster": 0.0030284768304667405,
+    "G_loss": 0.8845410673849045
+  },
+  {
+    "epoch": 1690,
+    "Discriminator_loss": 0.6852728051524009,
+    "Mapping_loss": 0.7037812875163171,
+    "loss_change": 0.030940286875251802,
+    "loss_cluster": 0.0020503182782821597,
+    "G_loss": 0.8769355858525922
+  },
+  {
+    "epoch": 1695,
+    "Discriminator_loss": 0.6854426476263231,
+    "Mapping_loss": 0.7045851253694103,
+    "loss_change": 0.030525728279063778,
+    "loss_cluster": 0.0018817027091919895,
+    "G_loss": 0.874149093704839
+  },
+  {
+    "epoch": 1700,
+    "Discriminator_loss": 0.6874294723233869,
+    "Mapping_loss": 0.7001679481998566,
+    "loss_change": 0.02988506204658939,
+    "loss_cluster": 0.002127907706439615,
+    "G_loss": 0.8687444213897951
+  },
+  {
+    "epoch": 1705,
+    "Discriminator_loss": 0.6832831021278135,
+    "Mapping_loss": 0.707142335753287,
+    "loss_change": 0.03278412766033603,
+    "loss_cluster": 0.0020859994110651314,
+    "G_loss": 0.8898369708368855
+  },
+  {
+    "epoch": 1710,
+    "Discriminator_loss": 0.6862566451872548,
+    "Mapping_loss": 0.7046979665756226,
+    "loss_change": 0.033406974988118295,
+    "loss_cluster": 0.001956115097498461,
+    "G_loss": 0.8893378876870678
+  },
+  {
+    "epoch": 1715,
+    "Discriminator_loss": 0.6833178631721004,
+    "Mapping_loss": 0.7032640191816515,
+    "loss_change": 0.030260644732944427,
+    "loss_cluster": 0.001858838741862846,
+    "G_loss": 0.8712967903383316
+  },
+  {
+    "epoch": 1720,
+    "Discriminator_loss": 0.6860466003417969,
+    "Mapping_loss": 0.7062887857037206,
+    "loss_change": 0.030713882657789415,
+    "loss_cluster": 0.0029644650808956113,
+    "G_loss": 0.8865383805767182
+  },
+  {
+    "epoch": 1725,
+    "Discriminator_loss": 0.6854662933657246,
+    "Mapping_loss": 0.7028446159055156,
+    "loss_change": 0.031792876941542474,
+    "loss_cluster": 0.0030272095013530024,
+    "G_loss": 0.889053886936557
+  },
+  {
+    "epoch": 1730,
+    "Discriminator_loss": 0.6783187408601085,
+    "Mapping_loss": 0.7142847334184954,
+    "loss_change": 0.03804985710209416,
+    "loss_cluster": 0.002282907525377889,
+    "G_loss": 0.9250801917045347
+  },
+  {
+    "epoch": 1735,
+    "Discriminator_loss": 0.687027883145117,
+    "Mapping_loss": 0.7043647381567186,
+    "loss_change": 0.03617315084463166,
+    "loss_cluster": 0.0017785470774998107,
+    "G_loss": 0.9012374089610192
+  },
+  {
+    "epoch": 1740,
+    "Discriminator_loss": 0.6920316065511396,
+    "Mapping_loss": 0.6989422978893403,
+    "loss_change": 0.035638755187392235,
+    "loss_cluster": 0.002045160426097291,
+    "G_loss": 0.8955425139396421
+  },
+  {
+    "epoch": 1745,
+    "Discriminator_loss": 0.686722913096028,
+    "Mapping_loss": 0.7036979467638077,
+    "loss_change": 0.03533985087227437,
+    "loss_cluster": 0.0026097239010156163,
+    "G_loss": 0.9038847108041087
+  },
+  {
+    "epoch": 1750,
+    "Discriminator_loss": 0.6880617987725043,
+    "Mapping_loss": 0.7033221952376827,
+    "loss_change": 0.03635247328108357,
+    "loss_cluster": 0.002762055891986576,
+    "G_loss": 0.9099430595674822
+  },
+  {
+    "epoch": 1755,
+    "Discriminator_loss": 0.6860741299967612,
+    "Mapping_loss": 0.7036665197341673,
+    "loss_change": 0.03251941640290522,
+    "loss_cluster": 0.004411849305934964,
+    "G_loss": 0.90597023887019
+  },
+  {
+    "epoch": 1760,
+    "Discriminator_loss": 0.685873971831414,
+    "Mapping_loss": 0.7025019584163543,
+    "loss_change": 0.031187059177506353,
+    "loss_cluster": 0.0019670869674413435,
+    "G_loss": 0.876141038633162
+  },
+  {
+    "epoch": 1765,
+    "Discriminator_loss": 0.6881093209789645,
+    "Mapping_loss": 0.7035641247226346,
+    "loss_change": 0.03354407354227958,
+    "loss_cluster": 0.0028484327936424843,
+    "G_loss": 0.8969203848992625
+  },
+  {
+    "epoch": 1770,
+    "Discriminator_loss": 0.6855880233549303,
+    "Mapping_loss": 0.7013592989214005,
+    "loss_change": 0.030163491625458963,
+    "loss_cluster": 0.0020988790258284536,
+    "G_loss": 0.8710666683412367
+  },
+  {
+    "epoch": 1775,
+    "Discriminator_loss": 0.6869506720573672,
+    "Mapping_loss": 0.7066949144486459,
+    "loss_change": 0.03088458122745637,
+    "loss_cluster": 0.0019035046664817679,
+    "G_loss": 0.8782493587463133
+  },
+  {
+    "epoch": 1780,
+    "Discriminator_loss": 0.6835531034777241,
+    "Mapping_loss": 0.7074465886239083,
+    "loss_change": 0.029981832710965987,
+    "loss_cluster": 0.0021202921446773315,
+    "G_loss": 0.8764383850559112
+  },
+  {
+    "epoch": 1785,
+    "Discriminator_loss": 0.6879666255366418,
+    "Mapping_loss": 0.7055206894874573,
+    "loss_change": 0.03212089482094011,
+    "loss_cluster": 0.0020909191169325384,
+    "G_loss": 0.8849434314235565
+  },
+  {
+    "epoch": 1790,
+    "Discriminator_loss": 0.686129048947365,
+    "Mapping_loss": 0.7032373989782026,
+    "loss_change": 0.03225008260098196,
+    "loss_cluster": 0.005862418847579149,
+    "G_loss": 0.9172495853516364
+  },
+  {
+    "epoch": 1795,
+    "Discriminator_loss": 0.6817544910215563,
+    "Mapping_loss": 0.7081074964615607,
+    "loss_change": 0.032927226936144215,
+    "loss_cluster": 0.0019044201640832808,
+    "G_loss": 0.8898834182370093
+  },
+  {
+    "epoch": 1800,
+    "Discriminator_loss": 0.6866940509888434,
+    "Mapping_loss": 0.7039906805561434,
+    "loss_change": 0.03298308027367438,
+    "loss_cluster": 0.001592690748493037,
+    "G_loss": 0.8832402998401273
+  },
+  {
+    "epoch": 1805,
+    "Discriminator_loss": 0.683967851823376,
+    "Mapping_loss": 0.7061772731042677,
+    "loss_change": 0.03108377388167766,
+    "loss_cluster": 0.0017714112013157818,
+    "G_loss": 0.877538840616903
+  },
+  {
+    "epoch": 1810,
+    "Discriminator_loss": 0.6844857431227162,
+    "Mapping_loss": 0.7075674803026261,
+    "loss_change": 0.030211605732479403,
+    "loss_cluster": 0.003408996546040139,
+    "G_loss": 0.8893064779620017
+  },
+  {
+    "epoch": 1815,
+    "Discriminator_loss": 0.6861631043495671,
+    "Mapping_loss": 0.7052712709672989,
+    "loss_change": 0.029935897778599493,
+    "loss_cluster": 0.002359387130596705,
+    "G_loss": 0.8761852441295501
+  },
+  {
+    "epoch": 1820,
+    "Discriminator_loss": 0.6887407668175236,
+    "Mapping_loss": 0.7048176546250621,
+    "loss_change": 0.030174608132050883,
+    "loss_cluster": 0.002010603698210851,
+    "G_loss": 0.8737861264136529
+  },
+  {
+    "epoch": 1825,
+    "Discriminator_loss": 0.6900274849707081,
+    "Mapping_loss": 0.7045055339413304,
+    "loss_change": 0.03095168127648292,
+    "loss_cluster": 0.0024345972342416644,
+    "G_loss": 0.8811753180719191
+  },
+  {
+    "epoch": 1830,
+    "Discriminator_loss": 0.6838476215639422,
+    "Mapping_loss": 0.7067481817737702,
+    "loss_change": 0.031417936507251956,
+    "loss_cluster": 0.0017782806647911428,
+    "G_loss": 0.8798423909371899
+  },
+  {
+    "epoch": 1835,
+    "Discriminator_loss": 0.679606153118995,
+    "Mapping_loss": 0.7104978753674415,
+    "loss_change": 0.03517800353227123,
+    "loss_cluster": 0.004257979513626666,
+    "G_loss": 0.9247097103826462
+  },
+  {
+    "epoch": 1840,
+    "Discriminator_loss": 0.6883609006481786,
+    "Mapping_loss": 0.7033699462490697,
+    "loss_change": 0.03290088378613995,
+    "loss_cluster": 0.001942008989112031,
+    "G_loss": 0.8853524404187356
+  },
+  {
+    "epoch": 1845,
+    "Discriminator_loss": 0.6858995056921436,
+    "Mapping_loss": 0.7070105114290791,
+    "loss_change": 0.034528495743870735,
+    "loss_cluster": 0.004400034416316738,
+    "G_loss": 0.9192533070041288
+  },
+  {
+    "epoch": 1850,
+    "Discriminator_loss": 0.6878161622631934,
+    "Mapping_loss": 0.7020769388444962,
+    "loss_change": 0.032599171683672934,
+    "loss_cluster": 0.0038379093955060646,
+    "G_loss": 0.8996139764785767
+  },
+  {
+    "epoch": 1855,
+    "Discriminator_loss": 0.6838261869645887,
+    "Mapping_loss": 0.7081443782775633,
+    "loss_change": 0.03101158039944787,
+    "loss_cluster": 0.0020802956930692155,
+    "G_loss": 0.8819249387710325
+  },
+  {
+    "epoch": 1860,
+    "Discriminator_loss": 0.6847213775880875,
+    "Mapping_loss": 0.7077568980955309,
+    "loss_change": 0.03233073417457842,
+    "loss_cluster": 0.002005087889565696,
+    "G_loss": 0.887456359401826
+  },
+  {
+    "epoch": 1865,
+    "Discriminator_loss": 0.6886237898180562,
+    "Mapping_loss": 0.7051397658163502,
+    "loss_change": 0.03367658734561935,
+    "loss_cluster": 0.001871650770021182,
+    "G_loss": 0.8903675598482932
+  },
+  {
+    "epoch": 1870,
+    "Discriminator_loss": 0.6837230670836664,
+    "Mapping_loss": 0.7087843783440129,
+    "loss_change": 0.033551363454711054,
+    "loss_cluster": 0.0037639590239362613,
+    "G_loss": 0.9104168242023837
+  },
+  {
+    "epoch": 1875,
+    "Discriminator_loss": 0.6847799170401788,
+    "Mapping_loss": 0.7030844246187518,
+    "loss_change": 0.032056286450355284,
+    "loss_cluster": 0.0032930157406465903,
+    "G_loss": 0.8930029984443418
+  },
+  {
+    "epoch": 1880,
+    "Discriminator_loss": 0.6861961830046869,
+    "Mapping_loss": 0.7020541621792701,
+    "loss_change": 0.030955684701761892,
+    "loss_cluster": 0.001789135182456624,
+    "G_loss": 0.872934797117787
+  },
+  {
+    "epoch": 1885,
+    "Discriminator_loss": 0.6852263692886599,
+    "Mapping_loss": 0.7047893270369499,
+    "loss_change": 0.030623336052221638,
+    "loss_cluster": 0.002158802440164671,
+    "G_loss": 0.8773352349958112
+  },
+  {
+    "epoch": 1890,
+    "Discriminator_loss": 0.6863526798063709,
+    "Mapping_loss": 0.7057134970541923,
+    "loss_change": 0.03383233704634251,
+    "loss_cluster": 0.004631209510168241,
+    "G_loss": 0.9165560526232566
+  },
+  {
+    "epoch": 1895,
+    "Discriminator_loss": 0.6928366211152845,
+    "Mapping_loss": 0.6956275663068218,
+    "loss_change": 0.032551248107225664,
+    "loss_cluster": 0.0019269465288567927,
+    "G_loss": 0.8757263172057367
+  },
+  {
+    "epoch": 1900,
+    "Discriminator_loss": 0.6859224400212688,
+    "Mapping_loss": 0.7074081051734186,
+    "loss_change": 0.03188003984189803,
+    "loss_cluster": 0.0019186006599826919,
+    "G_loss": 0.8840757089276468
+  },
+  {
+    "epoch": 1905,
+    "Discriminator_loss": 0.6874467595931022,
+    "Mapping_loss": 0.7063740626458199,
+    "loss_change": 0.03278447327113921,
+    "loss_cluster": 0.003399400502413271,
+    "G_loss": 0.900891036756577
+  },
+  {
+    "epoch": 1910,
+    "Discriminator_loss": 0.6854791910417618,
+    "Mapping_loss": 0.7022955879088371,
+    "loss_change": 0.03103894530044448,
+    "loss_cluster": 0.003431932491836168,
+    "G_loss": 0.8883777068507287
+  },
+  {
+    "epoch": 1915,
+    "Discriminator_loss": 0.6883871843737941,
+    "Mapping_loss": 0.7071397535262569,
+    "loss_change": 0.030046704195199475,
+    "loss_cluster": 0.0018593803153283174,
+    "G_loss": 0.8741076992404077
+  },
+  {
+    "epoch": 1920,
+    "Discriminator_loss": 0.6870486390206122,
+    "Mapping_loss": 0.6997961075075211,
+    "loss_change": 0.03181306080472085,
+    "loss_cluster": 0.001823402015537384,
+    "G_loss": 0.8752720317532939
+  },
+  {
+    "epoch": 1925,
+    "Discriminator_loss": 0.680617340149418,
+    "Mapping_loss": 0.7122331819226665,
+    "loss_change": 0.029691542769151348,
+    "loss_cluster": 0.001760784181721148,
+    "G_loss": 0.8765379536536432
+  },
+  {
+    "epoch": 1930,
+    "Discriminator_loss": 0.6849457871529364,
+    "Mapping_loss": 0.7054843383450662,
+    "loss_change": 0.03161421400164404,
+    "loss_cluster": 0.0017107536851037894,
+    "G_loss": 0.8789521917220084
+  },
+  {
+    "epoch": 1935,
+    "Discriminator_loss": 0.6807731101589818,
+    "Mapping_loss": 0.711169715850584,
+    "loss_change": 0.030315590601774953,
+    "loss_cluster": 0.0021645995044720268,
+    "G_loss": 0.8822290589732509
+  },
+  {
+    "epoch": 1940,
+    "Discriminator_loss": 0.6901554253793531,
+    "Mapping_loss": 0.7010816931724548,
+    "loss_change": 0.03420621366991151,
+    "loss_cluster": 0.0014970868435357847,
+    "G_loss": 0.8855865443906477
+  },
+  {
+    "epoch": 1945,
+    "Discriminator_loss": 0.6814107260396404,
+    "Mapping_loss": 0.7060329087318913,
+    "loss_change": 0.03015240468084812,
+    "loss_cluster": 0.0017684707662180786,
+    "G_loss": 0.8727111739497031
+  },
+  {
+    "epoch": 1950,
+    "Discriminator_loss": 0.6885179627326227,
+    "Mapping_loss": 0.7048864210805585,
+    "loss_change": 0.03312198469235051,
+    "loss_cluster": 0.0015103770175858612,
+    "G_loss": 0.8840897467828566
+  },
+  {
+    "epoch": 1955,
+    "Discriminator_loss": 0.677763948517461,
+    "Mapping_loss": 0.7118829084980872,
+    "loss_change": 0.030241837064104694,
+    "loss_cluster": 0.0020393219367120293,
+    "G_loss": 0.8814460000684184
+  },
+  {
+    "epoch": 1960,
+    "Discriminator_loss": 0.6939398184899361,
+    "Mapping_loss": 0.7024774974392306,
+    "loss_change": 0.03285884616836425,
+    "loss_cluster": 0.0019710718225988168,
+    "G_loss": 0.8845113727354235
+  },
+  {
+    "epoch": 1965,
+    "Discriminator_loss": 0.6854287847395866,
+    "Mapping_loss": 0.7050426448545148,
+    "loss_change": 0.031650120332356424,
+    "loss_cluster": 0.0028030894764308487,
+    "G_loss": 0.8885210444850307
+  },
+  {
+    "epoch": 1970,
+    "Discriminator_loss": 0.6833337718440641,
+    "Mapping_loss": 0.7056613949037367,
+    "loss_change": 0.029916808670086247,
+    "loss_cluster": 0.0018932790638157917,
+    "G_loss": 0.8722849430576447
+  },
+  {
+    "epoch": 1975,
+    "Discriminator_loss": 0.6859748824950187,
+    "Mapping_loss": 0.7067387238625558,
+    "loss_change": 0.030944488522025845,
+    "loss_cluster": 0.003940380666585219,
+    "G_loss": 0.8969245937562758
+  },
+  {
+    "epoch": 1980,
+    "Discriminator_loss": 0.6849549124317784,
+    "Mapping_loss": 0.7018791398694438,
+    "loss_change": 0.030546593449769482,
+    "loss_cluster": 0.0017352070482898384,
+    "G_loss": 0.8702289712044501
+  },
+  {
+    "epoch": 1985,
+    "Discriminator_loss": 0.6818501583991512,
+    "Mapping_loss": 0.7060130257760325,
+    "loss_change": 0.03195915773751274,
+    "loss_cluster": 0.002034623697850733,
+    "G_loss": 0.884120435483994
+  },
+  {
+    "epoch": 1990,
+    "Discriminator_loss": 0.6804159975820973,
+    "Mapping_loss": 0.7111844535796873,
+    "loss_change": 0.031083695530410734,
+    "loss_cluster": 0.003907389120168744,
+    "G_loss": 0.9017694361748234
+  },
+  {
+    "epoch": 1995,
+    "Discriminator_loss": 0.6892296864140418,
+    "Mapping_loss": 0.7018074047180914,
+    "loss_change": 0.031889380166126836,
+    "loss_cluster": 0.0017649099764023577,
+    "G_loss": 0.877138497367982
+  },
+  {
+    "epoch": 2000,
+    "Discriminator_loss": 0.6854202285889657,
+    "Mapping_loss": 0.704788779058764,
+    "loss_change": 0.03005361827390809,
+    "loss_cluster": 0.003162962790097921,
+    "G_loss": 0.8835235391893694
+  },
+  {
+    "epoch": 2005,
+    "Discriminator_loss": 0.6878511982579385,
+    "Mapping_loss": 0.7074517376961247,
+    "loss_change": 0.030198419166188085,
+    "loss_cluster": 0.0017160657988560776,
+    "G_loss": 0.8738884291341228
+  },
+  {
+    "epoch": 2010,
+    "Discriminator_loss": 0.6890762044537452,
+    "Mapping_loss": 0.7012329428426681,
+    "loss_change": 0.0310674503205284,
+    "loss_cluster": 0.0019417781994918422,
+    "G_loss": 0.8740461968606518
+  },
+  {
+    "epoch": 2015,
+    "Discriminator_loss": 0.6897450858546842,
+    "Mapping_loss": 0.7027208035992037,
+    "loss_change": 0.029018474802855524,
+    "loss_cluster": 0.002438300942641593,
+    "G_loss": 0.8697578810876415
+  },
+  {
+    "epoch": 2020,
+    "Discriminator_loss": 0.6820626604941583,
+    "Mapping_loss": 0.7075320712981685,
+    "loss_change": 0.02866228922240196,
+    "loss_cluster": 0.0017804357546171354,
+    "G_loss": 0.8668674403621305
+  },
+  {
+    "epoch": 2025,
+    "Discriminator_loss": 0.6839672115541273,
+    "Mapping_loss": 0.7067409080843772,
+    "loss_change": 0.030026864861288378,
+    "loss_cluster": 0.0043804022002845045,
+    "G_loss": 0.896298844968119
+  },
+  {
+    "epoch": 2030,
+    "Discriminator_loss": 0.6788239094518846,
+    "Mapping_loss": 0.7154041701747526,
+    "loss_change": 0.03281017302745773,
+    "loss_cluster": 1.7138948306185944,
+    "G_loss": 16.304508957170672
+  },
+  {
+    "epoch": 2035,
+    "Discriminator_loss": 0.6826735023529299,
+    "Mapping_loss": 0.7097701930230663,
+    "loss_change": 0.034923366361087366,
+    "loss_cluster": 0.002423082433280445,
+    "G_loss": 0.9061947695670589
+  },
+  {
+    "epoch": 2040,
+    "Discriminator_loss": 0.6833492190607132,
+    "Mapping_loss": 0.7084584832191467,
+    "loss_change": 0.03380716646150235,
+    "loss_cluster": 0.0021215301765609654,
+    "G_loss": 0.8965880851591786
+  },
+  {
+    "epoch": 2045,
+    "Discriminator_loss": 0.6808272234855159,
+    "Mapping_loss": 0.7114260215913096,
+    "loss_change": 0.031711160235347285,
+    "loss_cluster": 0.0029761228567710325,
+    "G_loss": 0.8967669260117316
+  },
+  {
+    "epoch": 2050,
+    "Discriminator_loss": 0.6849075382755648,
+    "Mapping_loss": 0.711799931141638,
+    "loss_change": 0.03271182530349301,
+    "loss_cluster": 0.0023060458254129173,
+    "G_loss": 0.8961134687546761
+  },
+  {
+    "epoch": 2055,
+    "Discriminator_loss": 0.6863092453249039,
+    "Mapping_loss": 0.7053520833292315,
+    "loss_change": 0.030951661147898244,
+    "loss_cluster": 0.0027962957223456714,
+    "G_loss": 0.8852770540022081
+  },
+  {
+    "epoch": 2060,
+    "Discriminator_loss": 0.6779709977488364,
+    "Mapping_loss": 0.7127728269946191,
+    "loss_change": 0.03187191618546363,
+    "loss_cluster": 0.003226005464732166,
+    "G_loss": 0.9011664563609708
+  },
+  {
+    "epoch": 2065,
+    "Discriminator_loss": 0.6840563743345199,
+    "Mapping_loss": 0.7065091844527952,
+    "loss_change": 0.0315727919580475,
+    "loss_cluster": 0.001894023532288209,
+    "G_loss": 0.8814193471785514
+  },
+  {
+    "epoch": 2070,
+    "Discriminator_loss": 0.685661212090523,
+    "Mapping_loss": 0.7047503571356496,
+    "loss_change": 0.03146916303423143,
+    "loss_cluster": 0.003138791754721634,
+    "G_loss": 0.8903452888611825
+  },
+  {
+    "epoch": 2075,
+    "Discriminator_loss": 0.6870584045687029,
+    "Mapping_loss": 0.7052885659279362,
+    "loss_change": 0.0327822498736843,
+    "loss_cluster": 0.0017639241921114585,
+    "G_loss": 0.8850751326930139
+  },
+  {
+    "epoch": 2080,
+    "Discriminator_loss": 0.6874208661817736,
+    "Mapping_loss": 0.7041532762588993,
+    "loss_change": 0.03394041000114333,
+    "loss_cluster": 0.0020922655840554544,
+    "G_loss": 0.8926857152292805
+  },
+  {
+    "epoch": 2085,
+    "Discriminator_loss": 0.6888784939242948,
+    "Mapping_loss": 0.700573165570536,
+    "loss_change": 0.03251008707429132,
+    "loss_cluster": 0.0022387606478596646,
+    "G_loss": 0.8832724478936964
+  },
+  {
+    "epoch": 2090,
+    "Discriminator_loss": 0.6866662675334562,
+    "Mapping_loss": 0.7054212420217453,
+    "loss_change": 0.030737198108146267,
+    "loss_cluster": 0.002042405318558937,
+    "G_loss": 0.8774888803881984
+  },
+  {
+    "epoch": 2095,
+    "Discriminator_loss": 0.6853208580324727,
+    "Mapping_loss": 0.7051036607834601,
+    "loss_change": 0.032280759405224554,
+    "loss_cluster": 0.0020509992421965206,
+    "G_loss": 0.8849664484300921
+  },
+  {
+    "epoch": 2100,
+    "Discriminator_loss": 0.687208765937436,
+    "Mapping_loss": 0.7042991403610476,
+    "loss_change": 0.031600381938680526,
+    "loss_cluster": 0.0017632718832652655,
+    "G_loss": 0.8781704979558145
+  },
+  {
+    "epoch": 2105,
+    "Discriminator_loss": 0.6805007169323583,
+    "Mapping_loss": 0.7114535954690748,
+    "loss_change": 0.03292268027942027,
+    "loss_cluster": 0.0038591090161653775,
+    "G_loss": 0.9107989841891874
+  },
+  {
+    "epoch": 2110,
+    "Discriminator_loss": 0.6840289408160795,
+    "Mapping_loss": 0.7031775482239262,
+    "loss_change": 0.029573205678213026,
+    "loss_cluster": 0.0018314465264519376,
+    "G_loss": 0.8675265908241272
+  },
+  {
+    "epoch": 2115,
+    "Discriminator_loss": 0.6883220076560974,
+    "Mapping_loss": 0.7066706822764489,
+    "loss_change": 0.0302493282924256,
+    "loss_cluster": 0.0016369718059356655,
+    "G_loss": 0.8726500753433474
+  },
+  {
+    "epoch": 2120,
+    "Discriminator_loss": 0.6847834125641854,
+    "Mapping_loss": 0.7058070609646458,
+    "loss_change": 0.031124731645949425,
+    "loss_cluster": 0.0016883890418666265,
+    "G_loss": 0.8766262242870946
+  },
+  {
+    "epoch": 2125,
+    "Discriminator_loss": 0.6813672723308686,
+    "Mapping_loss": 0.709319616517713,
+    "loss_change": 0.030934091597314802,
+    "loss_cluster": 0.0018826725483391314,
+    "G_loss": 0.8809341249927398
+  },
+  {
+    "epoch": 2130,
+    "Discriminator_loss": 0.686728915860576,
+    "Mapping_loss": 0.7038078615742345,
+    "loss_change": 0.03125507955349261,
+    "loss_cluster": 0.0022556703150903266,
+    "G_loss": 0.8803842875265306
+  },
+  {
+    "epoch": 2135,
+    "Discriminator_loss": 0.6850684746619193,
+    "Mapping_loss": 0.7097519597699565,
+    "loss_change": 0.03099685648996984,
+    "loss_cluster": 0.002005182991495296,
+    "G_loss": 0.8827828880279295
+  },
+  {
+    "epoch": 2140,
+    "Discriminator_loss": 0.686972197025053,
+    "Mapping_loss": 0.7056554844302516,
+    "loss_change": 0.03472702800025863,
+    "loss_cluster": 0.0021442605535529793,
+    "G_loss": 0.8985889630932962
+  },
+  {
+    "epoch": 2145,
+    "Discriminator_loss": 0.6882573827620475,
+    "Mapping_loss": 0.7075529559966056,
+    "loss_change": 0.036171817250790134,
+    "loss_cluster": 0.002217740289896967,
+    "G_loss": 0.9083717042399991
+  },
+  {
+    "epoch": 2150,
+    "Discriminator_loss": 0.6847161093065816,
+    "Mapping_loss": 0.7058785115518877,
+    "loss_change": 0.030948076277009903,
+    "loss_cluster": 0.002230893013127629,
+    "G_loss": 0.8806969311929518
+  },
+  {
+    "epoch": 2155,
+    "Discriminator_loss": 0.6885953353297326,
+    "Mapping_loss": 0.7088435215334739,
+    "loss_change": 0.03266095009542281,
+    "loss_cluster": 0.0033688217611803164,
+    "G_loss": 0.9024676738246795
+  },
+  {
+    "epoch": 2160,
+    "Discriminator_loss": 0.6835360142492479,
+    "Mapping_loss": 0.7084220686266499,
+    "loss_change": 0.03158593538307374,
+    "loss_cluster": 0.0018452893484443907,
+    "G_loss": 0.8829593523856132
+  },
+  {
+    "epoch": 2165,
+    "Discriminator_loss": 0.6844859065548066,
+    "Mapping_loss": 0.705540212892717,
+    "loss_change": 0.030187839101399144,
+    "loss_cluster": 0.003439086249038096,
+    "G_loss": 0.8874311812462345
+  },
+  {
+    "epoch": 2170,
+    "Discriminator_loss": 0.6856310136856572,
+    "Mapping_loss": 0.7046284598688926,
+    "loss_change": 0.03149597418885077,
+    "loss_cluster": 0.0016636722308072832,
+    "G_loss": 0.8770813884273652
+  },
+  {
+    "epoch": 2175,
+    "Discriminator_loss": 0.6872250572327645,
+    "Mapping_loss": 0.7011239105655301,
+    "loss_change": 0.03157775332370112,
+    "loss_cluster": 0.0019043847099847852,
+    "G_loss": 0.876152140478934
+  },
+  {
+    "epoch": 2180,
+    "Discriminator_loss": 0.6832241435204783,
+    "Mapping_loss": 0.7128103913799408,
+    "loss_change": 0.03008753788327017,
+    "loss_cluster": 0.0024692059002606377,
+    "G_loss": 0.8854709306070881
+  },
+  {
+    "epoch": 2185,
+    "Discriminator_loss": 0.6826207830059913,
+    "Mapping_loss": 0.7092435321500224,
+    "loss_change": 0.032594186043547045,
+    "loss_cluster": 0.002525383991474706,
+    "G_loss": 0.8949429181314283
+  },
+  {
+    "epoch": 2190,
+    "Discriminator_loss": 0.6844562292098999,
+    "Mapping_loss": 0.7084813041071738,
+    "loss_change": 0.03223339510300467,
+    "loss_cluster": 0.0033309130700335146,
+    "G_loss": 0.89962649537671
+  },
+  {
+    "epoch": 2195,
+    "Discriminator_loss": 0.6812314468045388,
+    "Mapping_loss": 0.7104078319764906,
+    "loss_change": 0.02918470074092188,
+    "loss_cluster": 0.0019004920444961998,
+    "G_loss": 0.873435753007089
+  },
+  {
+    "epoch": 2200,
+    "Discriminator_loss": 0.6826571495302262,
+    "Mapping_loss": 0.7076202457950961,
+    "loss_change": 0.032172619935966304,
+    "loss_cluster": 0.0032939503134618844,
+    "G_loss": 0.8981288979130406
+  },
+  {
+    "epoch": 2205,
+    "Discriminator_loss": 0.67991473790138,
+    "Mapping_loss": 0.7109399303313224,
+    "loss_change": 0.033313339335783836,
+    "loss_cluster": 0.0016905455343094805,
+    "G_loss": 0.8927215395435211
+  },
+  {
+    "epoch": 2210,
+    "Discriminator_loss": 0.6851191559145527,
+    "Mapping_loss": 0.708473841990194,
+    "loss_change": 0.0320157692917893,
+    "loss_cluster": 0.0016584268174014024,
+    "G_loss": 0.8834785319143726
+  },
+  {
+    "epoch": 2215,
+    "Discriminator_loss": 0.6845146975209636,
+    "Mapping_loss": 0.7060166289729457,
+    "loss_change": 0.03138143142625209,
+    "loss_cluster": 0.0022817487385304223,
+    "G_loss": 0.8834595276463416
+  },
+  {
+    "epoch": 2220,
+    "Discriminator_loss": 0.6912412085840779,
+    "Mapping_loss": 0.7051208423029992,
+    "loss_change": 0.031070261412570552,
+    "loss_cluster": 0.0017273167482457093,
+    "G_loss": 0.8760180031099627
+  },
+  {
+    "epoch": 2225,
+    "Discriminator_loss": 0.6871687750662526,
+    "Mapping_loss": 0.7082951511106184,
+    "loss_change": 0.030210999832037958,
+    "loss_cluster": 0.0018092950021157102,
+    "G_loss": 0.8756337992606624
+  },
+  {
+    "epoch": 2230,
+    "Discriminator_loss": 0.6812315044864532,
+    "Mapping_loss": 0.7134300547261392,
+    "loss_change": 0.03302030607817635,
+    "loss_cluster": 0.0144421893825394,
+    "G_loss": 1.0085112913962333
+  },
+  {
+    "epoch": 2235,
+    "Discriminator_loss": 0.6844427566374501,
+    "Mapping_loss": 0.7049028085124108,
+    "loss_change": 0.034659085014174064,
+    "loss_cluster": 0.002121775596958375,
+    "G_loss": 0.8972942117721804
+  },
+  {
+    "epoch": 2240,
+    "Discriminator_loss": 0.6860649989497277,
+    "Mapping_loss": 0.7090820343263687,
+    "loss_change": 0.031550090219224655,
+    "loss_cluster": 0.0017807276885686142,
+    "G_loss": 0.8828590262320734
+  },
+  {
+    "epoch": 2245,
+    "Discriminator_loss": 0.6835890931467856,
+    "Mapping_loss": 0.7074612821302106,
+    "loss_change": 0.033104772228867776,
+    "loss_cluster": 0.0026099004673831644,
+    "G_loss": 0.896474253746771
+  },
+  {
+    "epoch": 2250,
+    "Discriminator_loss": 0.6866733470270711,
+    "Mapping_loss": 0.7036564926947316,
+    "loss_change": 0.03404730372130871,
+    "loss_cluster": 0.0018841238606030182,
+    "G_loss": 0.8908501325115081
+  },
+  {
+    "epoch": 2255,
+    "Discriminator_loss": 0.6867376142932523,
+    "Mapping_loss": 0.7040980035258878,
+    "loss_change": 0.03150444567924546,
+    "loss_cluster": 0.002126738526708176,
+    "G_loss": 0.8807608754404129
+  },
+  {
+    "epoch": 2260,
+    "Discriminator_loss": 0.6833949569732912,
+    "Mapping_loss": 0.7106106800417746,
+    "loss_change": 0.030722569854509447,
+    "loss_cluster": 0.004155356020125891,
+    "G_loss": 0.9016217300968785
+  },
+  {
+    "epoch": 2265,
+    "Discriminator_loss": 0.6837844694814375,
+    "Mapping_loss": 0.706056131470588,
+    "loss_change": 0.031674101528140805,
+    "loss_cluster": 0.0016072275654052295,
+    "G_loss": 0.8788916891621005
+  },
+  {
+    "epoch": 2270,
+    "Discriminator_loss": 0.6866887865527984,
+    "Mapping_loss": 0.7030478792805825,
+    "loss_change": 0.03136012492881667,
+    "loss_cluster": 0.0018273089081048965,
+    "G_loss": 0.8762942783294185
+  },
+  {
+    "epoch": 2275,
+    "Discriminator_loss": 0.6860966182524159,
+    "Mapping_loss": 0.7031469229728945,
+    "loss_change": 0.031249938112112782,
+    "loss_cluster": 0.002487406104562744,
+    "G_loss": 0.8817832681440538
+  },
+  {
+    "epoch": 2280,
+    "Discriminator_loss": 0.6828357135095904,
+    "Mapping_loss": 0.7082726724686161,
+    "loss_change": 0.030663397643835313,
+    "loss_cluster": 0.0017801701662040527,
+    "G_loss": 0.8776111987329298
+  },
+  {
+    "epoch": 2285,
+    "Discriminator_loss": 0.6843908775237298,
+    "Mapping_loss": 0.7068262619356955,
+    "loss_change": 0.03026740763696932,
+    "loss_cluster": 0.001973527817866735,
+    "G_loss": 0.8759250563959922
+  },
+  {
+    "epoch": 2290,
+    "Discriminator_loss": 0.68567935305257,
+    "Mapping_loss": 0.7095187402540638,
+    "loss_change": 0.030473231428092527,
+    "loss_cluster": 0.0017589057472744776,
+    "G_loss": 0.8777150530968943
+  },
+  {
+    "epoch": 2295,
+    "Discriminator_loss": 0.6825371250029533,
+    "Mapping_loss": 0.7104343348933805,
+    "loss_change": 0.03158937917361336,
+    "loss_cluster": 0.004389503533245936,
+    "G_loss": 0.9078867550819151
+  },
+  {
+    "epoch": 2300,
+    "Discriminator_loss": 0.6856602545707456,
+    "Mapping_loss": 0.7053937065985895,
+    "loss_change": 0.031083002806671204,
+    "loss_cluster": 0.0014687985944141064,
+    "G_loss": 0.8740279097710887
+  },
+  {
+    "epoch": 2305,
+    "Discriminator_loss": 0.6848552034747216,
+    "Mapping_loss": 0.7049430339567123,
+    "loss_change": 0.030283662760930675,
+    "loss_cluster": 0.0023935348107179087,
+    "G_loss": 0.877903155742153
+  },
+  {
+    "epoch": 2310,
+    "Discriminator_loss": 0.6868868220236993,
+    "Mapping_loss": 0.7079959838621078,
+    "loss_change": 0.03337779532997839,
+    "loss_cluster": 0.0014523635393068675,
+    "G_loss": 0.8879562327938695
+  },
+  {
+    "epoch": 2315,
+    "Discriminator_loss": 0.6867819774535394,
+    "Mapping_loss": 0.7060088553736287,
+    "loss_change": 0.030946931951949672,
+    "loss_cluster": 0.0017603348936855554,
+    "G_loss": 0.8765865295164047
+  },
+  {
+    "epoch": 2320,
+    "Discriminator_loss": 0.6795074882045868,
+    "Mapping_loss": 0.709287005086099,
+    "loss_change": 0.029506970497388995,
+    "loss_cluster": 0.0017130058202441901,
+    "G_loss": 0.8722389090445734
+  },
+  {
+    "epoch": 2325,
+    "Discriminator_loss": 0.682378149801685,
+    "Mapping_loss": 0.7118729083768783,
+    "loss_change": 0.032999228565923626,
+    "loss_cluster": 0.0031848198531435864,
+    "G_loss": 0.9055324331406625
+  },
+  {
+    "epoch": 2330,
+    "Discriminator_loss": 0.6860541585953005,
+    "Mapping_loss": 0.7074639777983388,
+    "loss_change": 0.0313295942520903,
+    "loss_cluster": 0.0025812177543318078,
+    "G_loss": 0.8873429106127831
+  },
+  {
+    "epoch": 2335,
+    "Discriminator_loss": 0.6877171147254205,
+    "Mapping_loss": 0.7023075357560189,
+    "loss_change": 0.03262086675292061,
+    "loss_cluster": 0.0019340145104985323,
+    "G_loss": 0.8828180028546241
+  },
+  {
+    "epoch": 2340,
+    "Discriminator_loss": 0.6852917671203613,
+    "Mapping_loss": 0.7079155598917315,
+    "loss_change": 0.031703052801951286,
+    "loss_cluster": 0.003112742159095022,
+    "G_loss": 0.8944455077571254
+  },
+  {
+    "epoch": 2345,
+    "Discriminator_loss": 0.6847783192511527,
+    "Mapping_loss": 0.7106506843720714,
+    "loss_change": 0.031076724971494368,
+    "loss_cluster": 0.002105613051342868,
+    "G_loss": 0.8849848181970658
+  },
+  {
+    "epoch": 2350,
+    "Discriminator_loss": 0.6845326289053886,
+    "Mapping_loss": 0.7109057441834481,
+    "loss_change": 0.03226904745303815,
+    "loss_cluster": 0.002213752552521445,
+    "G_loss": 0.8921747515278478
+  },
+  {
+    "epoch": 2355,
+    "Discriminator_loss": 0.6830834823269998,
+    "Mapping_loss": 0.7083068067027677,
+    "loss_change": 0.03175642731929979,
+    "loss_cluster": 0.002180768616287218,
+    "G_loss": 0.8867158620588241
+  },
+  {
+    "epoch": 2360,
+    "Discriminator_loss": 0.684197477756008,
+    "Mapping_loss": 0.7101223122689032,
+    "loss_change": 0.031752934739474326,
+    "loss_cluster": 0.0018589211714213653,
+    "G_loss": 0.8856172792373165
+  },
+  {
+    "epoch": 2365,
+    "Discriminator_loss": 0.6890051672535558,
+    "Mapping_loss": 0.7106086207974341,
+    "loss_change": 0.03268709376214012,
+    "loss_cluster": 0.002636614734412081,
+    "G_loss": 0.8977736292346832
+  },
+  {
+    "epoch": 2370,
+    "Discriminator_loss": 0.6823151111602783,
+    "Mapping_loss": 0.7106295362595589,
+    "loss_change": 0.031728474483374625,
+    "loss_cluster": 0.0017180217677847513,
+    "G_loss": 0.8847341056792967
+  },
+  {
+    "epoch": 2375,
+    "Discriminator_loss": 0.6825280170286855,
+    "Mapping_loss": 0.7089811371218774,
+    "loss_change": 0.0318324931807095,
+    "loss_cluster": 0.0032758493457109698,
+    "G_loss": 0.8976262500209193
+  },
+  {
+    "epoch": 2380,
+    "Discriminator_loss": 0.685801875206732,
+    "Mapping_loss": 0.7096726106059167,
+    "loss_change": 0.032873101352203275,
+    "loss_cluster": 0.0015429295580683938,
+    "G_loss": 0.8879244885137004
+  },
+  {
+    "epoch": 2385,
+    "Discriminator_loss": 0.6838247391485399,
+    "Mapping_loss": 0.7110883362831608,
+    "loss_change": 0.030870667268191616,
+    "loss_cluster": 0.002976927093245209,
+    "G_loss": 0.8922340273857117
+  },
+  {
+    "epoch": 2390,
+    "Discriminator_loss": 0.6849379520262441,
+    "Mapping_loss": 0.7084113897815827,
+    "loss_change": 0.032377221651615634,
+    "loss_cluster": 0.0015006364030282825,
+    "G_loss": 0.8838032330236127
+  },
+  {
+    "epoch": 2395,
+    "Discriminator_loss": 0.6844798884084148,
+    "Mapping_loss": 0.7072760366624401,
+    "loss_change": 0.030816641425894152,
+    "loss_cluster": 0.002387593729391454,
+    "G_loss": 0.882847587908468
+  },
+  {
+    "epoch": 2400,
+    "Discriminator_loss": 0.6837041435703155,
+    "Mapping_loss": 0.7118325079641035,
+    "loss_change": 0.030470588995564367,
+    "loss_cluster": 0.0020300193648454886,
+    "G_loss": 0.8824556200735031
+  },
+  {
+    "epoch": 2405,
+    "Discriminator_loss": 0.6844649507153419,
+    "Mapping_loss": 0.7089371988850255,
+    "loss_change": 0.030949320944566882,
+    "loss_cluster": 0.0021124714403413236,
+    "G_loss": 0.8826960536741442
+  },
+  {
+    "epoch": 2410,
+    "Discriminator_loss": 0.6861145015685789,
+    "Mapping_loss": 0.7059916969268553,
+    "loss_change": 0.030434948963023,
+    "loss_cluster": 0.0014899716742577092,
+    "G_loss": 0.8715761861493511
+  },
+  {
+    "epoch": 2415,
+    "Discriminator_loss": 0.6834147303335129,
+    "Mapping_loss": 0.7097673743001877,
+    "loss_change": 0.02968038816846186,
+    "loss_cluster": 0.001821547476274352,
+    "G_loss": 0.8745632383131212
+  },
+  {
+    "epoch": 2420,
+    "Discriminator_loss": 0.6897280139307822,
+    "Mapping_loss": 0.7038664817810059,
+    "loss_change": 0.031500138222209866,
+    "loss_cluster": 0.0015546536456132608,
+    "G_loss": 0.875359058380127
+  },
+  {
+    "epoch": 2425,
+    "Discriminator_loss": 0.6848547958558605,
+    "Mapping_loss": 0.7069211352256036,
+    "loss_change": 0.03132262519530712,
+    "loss_cluster": 0.002014734975678185,
+    "G_loss": 0.8816668833455732
+  },
+  {
+    "epoch": 2430,
+    "Discriminator_loss": 0.6842271743282196,
+    "Mapping_loss": 0.7106304111019257,
+    "loss_change": 0.027900731431380395,
+    "loss_cluster": 0.0016285815283716206,
+    "G_loss": 0.8647913009889664
+  },
+  {
+    "epoch": 2435,
+    "Discriminator_loss": 0.6807705202410298,
+    "Mapping_loss": 0.7122146198826451,
+    "loss_change": 0.03167396861939661,
+    "loss_cluster": 0.0014815450582142558,
+    "G_loss": 0.8839183584336312
+  },
+  {
+    "epoch": 2440,
+    "Discriminator_loss": 0.6877307180435427,
+    "Mapping_loss": 0.712993727576348,
+    "loss_change": 0.031190007564521605,
+    "loss_cluster": 0.0013164944717690588,
+    "G_loss": 0.8807922217153734
+  },
+  {
+    "epoch": 2445,
+    "Discriminator_loss": 0.6874935453937899,
+    "Mapping_loss": 0.7169419257871567,
+    "loss_change": 0.04151643656434551,
+    "loss_cluster": 0.0017973491771807594,
+    "G_loss": 0.9407002464417489
+  },
+  {
+    "epoch": 2450,
+    "Discriminator_loss": 0.695609534940412,
+    "Mapping_loss": 0.7001575077733686,
+    "loss_change": 0.03220460419693301,
+    "loss_cluster": 0.0015344402918051328,
+    "G_loss": 0.8749904844068712
+  },
+  {
+    "epoch": 2455,
+    "Discriminator_loss": 0.6838005800401011,
+    "Mapping_loss": 0.7073829789315501,
+    "loss_change": 0.029553837172927394,
+    "loss_cluster": 0.0024846152819302534,
+    "G_loss": 0.8775137105295735
+  },
+  {
+    "epoch": 2460,
+    "Discriminator_loss": 0.6810505255576103,
+    "Mapping_loss": 0.7222975338658979,
+    "loss_change": 0.03291700077393363,
+    "loss_cluster": 0.014348600617414642,
+    "G_loss": 1.016019949989934
+  },
+  {
+    "epoch": 2465,
+    "Discriminator_loss": 0.6794498831995072,
+    "Mapping_loss": 0.7132284756629698,
+    "loss_change": 0.029960613697767258,
+    "loss_cluster": 0.0013437084553222503,
+    "G_loss": 0.8751249217217968
+  },
+  {
+    "epoch": 2470,
+    "Discriminator_loss": 0.6803679177837987,
+    "Mapping_loss": 0.7095998717892554,
+    "loss_change": 0.028878458805622592,
+    "loss_cluster": 0.002327458296466859,
+    "G_loss": 0.8749392878624701
+  },
+  {
+    "epoch": 2475,
+    "Discriminator_loss": 0.6838102763698947,
+    "Mapping_loss": 0.7110949620123832,
+    "loss_change": 0.03231226088058564,
+    "loss_cluster": 0.0015843731553984745,
+    "G_loss": 0.8869156241416931
+  },
+  {
+    "epoch": 2480,
+    "Discriminator_loss": 0.6831073760986328,
+    "Mapping_loss": 0.7134340501600697,
+    "loss_change": 0.029303699431400144,
+    "loss_cluster": 0.001987515473663206,
+    "G_loss": 0.8778401843963131
+  },
+  {
+    "epoch": 2485,
+    "Discriminator_loss": 0.686700617113421,
+    "Mapping_loss": 0.7068730746546099,
+    "loss_change": 0.03205736534249398,
+    "loss_cluster": 0.0015827903539062508,
+    "G_loss": 0.8814050113001177
+  },
+  {
+    "epoch": 2490,
+    "Discriminator_loss": 0.6836322046095326,
+    "Mapping_loss": 0.7077028405281806,
+    "loss_change": 0.030293274009900707,
+    "loss_cluster": 0.002302178010840209,
+    "G_loss": 0.8798888133418176
+  },
+  {
+    "epoch": 2495,
+    "Discriminator_loss": 0.6833177612673852,
+    "Mapping_loss": 0.7106768104337877,
+    "loss_change": 0.03157416683050894,
+    "loss_cluster": 0.0017692066950633402,
+    "G_loss": 0.8844705050991427
+  },
+  {
+    "epoch": 2500,
+    "Discriminator_loss": 0.6883206636674942,
+    "Mapping_loss": 0.70841601779384,
+    "loss_change": 0.03082254222564159,
+    "loss_cluster": 0.0015714757703995752,
+    "G_loss": 0.8766720025770126
+  },
+  {
+    "epoch": 2505,
+    "Discriminator_loss": 0.6896447154783434,
+    "Mapping_loss": 0.7087818653352799,
+    "loss_change": 0.034128103525407856,
+    "loss_cluster": 0.0016433844613211771,
+    "G_loss": 0.894212834296688
+  },
+  {
+    "epoch": 2510,
+    "Discriminator_loss": 0.6856059239756677,
+    "Mapping_loss": 0.7111174887226474,
+    "loss_change": 0.03129660512410825,
+    "loss_cluster": 0.001739000886558525,
+    "G_loss": 0.8832515228179193
+  },
+  {
+    "epoch": 2515,
+    "Discriminator_loss": 0.6869808339303539,
+    "Mapping_loss": 0.7060618112164159,
+    "loss_change": 0.031060453324067976,
+    "loss_cluster": 0.001581272050257652,
+    "G_loss": 0.8755955215423338
+  },
+  {
+    "epoch": 2520,
+    "Discriminator_loss": 0.6879945608877367,
+    "Mapping_loss": 0.7101388323691583,
+    "loss_change": 0.0315169240798681,
+    "loss_cluster": 0.0015869988335086213,
+    "G_loss": 0.8820064452386671
+  },
+  {
+    "epoch": 2525,
+    "Discriminator_loss": 0.6831457441852938,
+    "Mapping_loss": 0.7115615933172165,
+    "loss_change": 0.03175629981823506,
+    "loss_cluster": 0.0014280901391870312,
+    "G_loss": 0.8831959097616134
+  },
+  {
+    "epoch": 2530,
+    "Discriminator_loss": 0.6814274403356737,
+    "Mapping_loss": 0.7103435377920827,
+    "loss_change": 0.028304319528322065,
+    "loss_cluster": 0.0016467549740487048,
+    "G_loss": 0.8666859173005627
+  },
+  {
+    "epoch": 2535,
+    "Discriminator_loss": 0.681112979688952,
+    "Mapping_loss": 0.7156227057979953,
+    "loss_change": 0.030785612822059664,
+    "loss_cluster": 0.0019386459156991013,
+    "G_loss": 0.886998584193568
+  },
+  {
+    "epoch": 2540,
+    "Discriminator_loss": 0.6856198733852755,
+    "Mapping_loss": 0.7064045859921363,
+    "loss_change": 0.028934875262841102,
+    "loss_cluster": 0.0013610354433166644,
+    "G_loss": 0.8633282761419973
+  },
+  {
+    "epoch": 2545,
+    "Discriminator_loss": 0.683087658497595,
+    "Mapping_loss": 0.709571615342171,
+    "loss_change": 0.031238794086440917,
+    "loss_cluster": 0.0020534249450710994,
+    "G_loss": 0.8842464127848225
+  },
+  {
+    "epoch": 2550,
+    "Discriminator_loss": 0.684840859905366,
+    "Mapping_loss": 0.7111706464521347,
+    "loss_change": 0.030646237875184706,
+    "loss_cluster": 0.001453284328172524,
+    "G_loss": 0.8774814009666443
+  },
+  {
+    "epoch": 2555,
+    "Discriminator_loss": 0.6809431256786469,
+    "Mapping_loss": 0.7106736494648841,
+    "loss_change": 0.03009895097103811,
+    "loss_cluster": 0.0016053385240206075,
+    "G_loss": 0.8756164543090328
+  },
+  {
+    "epoch": 2560,
+    "Discriminator_loss": 0.6808777182332931,
+    "Mapping_loss": 0.7158998654734704,
+    "loss_change": 0.032738402906444766,
+    "loss_cluster": 0.003632882125525465,
+    "G_loss": 0.9122878216928051
+  },
+  {
+    "epoch": 2565,
+    "Discriminator_loss": 0.6821965152217496,
+    "Mapping_loss": 0.7136390747562531,
+    "loss_change": 0.03115557194236786,
+    "loss_cluster": 0.0018149723614295644,
+    "G_loss": 0.8857516800203631
+  },
+  {
+    "epoch": 2570,
+    "Discriminator_loss": 0.6890654140903104,
+    "Mapping_loss": 0.7123251384304415,
+    "loss_change": 0.034157126901611205,
+    "loss_cluster": 0.001795048926836781,
+    "G_loss": 0.8992662141399999
+  },
+  {
+    "epoch": 2575,
+    "Discriminator_loss": 0.6857600577415959,
+    "Mapping_loss": 0.7110252399598399,
+    "loss_change": 0.0332953445012531,
+    "loss_cluster": 0.001559917631018306,
+    "G_loss": 0.891541221449452
+  },
+  {
+    "epoch": 2580,
+    "Discriminator_loss": 0.689132196287955,
+    "Mapping_loss": 0.7070218093933598,
+    "loss_change": 0.030218197333235896,
+    "loss_cluster": 0.001847564892452811,
+    "G_loss": 0.8747408697682042
+  },
+  {
+    "epoch": 2585,
+    "Discriminator_loss": 0.6796620238211847,
+    "Mapping_loss": 0.7140725293467122,
+    "loss_change": 0.02994485698159664,
+    "loss_cluster": 0.0017358334885249215,
+    "G_loss": 0.8794193114003828
+  },
+  {
+    "epoch": 2590,
+    "Discriminator_loss": 0.6816944518396931,
+    "Mapping_loss": 0.7131205931786568,
+    "loss_change": 0.030657607821687576,
+    "loss_cluster": 0.0016739082845648931,
+    "G_loss": 0.8814738085193019
+  },
+  {
+    "epoch": 2595,
+    "Discriminator_loss": 0.6837682166407185,
+    "Mapping_loss": 0.7123901190296296,
+    "loss_change": 0.0301531845883977,
+    "loss_cluster": 0.0027772088369895373,
+    "G_loss": 0.8881509111773583
+  },
+  {
+    "epoch": 2600,
+    "Discriminator_loss": 0.6791379759388585,
+    "Mapping_loss": 0.7150169668659088,
+    "loss_change": 0.029933582570764325,
+    "loss_cluster": 0.0036796858297630905,
+    "G_loss": 0.8978020471911277
+  },
+  {
+    "epoch": 2605,
+    "Discriminator_loss": 0.684269953158594,
+    "Mapping_loss": 0.7156987843974945,
+    "loss_change": 0.030103713574428714,
+    "loss_cluster": 0.0015966920313545533,
+    "G_loss": 0.8805875778198242
+  },
+  {
+    "epoch": 2610,
+    "Discriminator_loss": 0.6808661664685896,
+    "Mapping_loss": 0.715243274165738,
+    "loss_change": 0.031767209991812706,
+    "loss_cluster": 0.005000164559591682,
+    "G_loss": 0.9190808092394183
+  },
+  {
+    "epoch": 2615,
+    "Discriminator_loss": 0.680176156182443,
+    "Mapping_loss": 0.713855508835085,
+    "loss_change": 0.03151648713936729,
+    "loss_cluster": 0.003904209598042672,
+    "G_loss": 0.9065758278292995
+  },
+  {
+    "epoch": 2620,
+    "Discriminator_loss": 0.6832545861121146,
+    "Mapping_loss": 0.7114073345738072,
+    "loss_change": 0.02987977243479221,
+    "loss_cluster": 0.002567819351585762,
+    "G_loss": 0.8839165722170184
+  },
+  {
+    "epoch": 2625,
+    "Discriminator_loss": 0.6871505129721857,
+    "Mapping_loss": 0.7119594177892131,
+    "loss_change": 0.031149865338398565,
+    "loss_cluster": 0.0017425022726397842,
+    "G_loss": 0.8833912726371519
+  },
+  {
+    "epoch": 2630,
+    "Discriminator_loss": 0.6787461599996013,
+    "Mapping_loss": 0.7165972475082644,
+    "loss_change": 0.029643494695905718,
+    "loss_cluster": 0.0026420353585103105,
+    "G_loss": 0.8885930392049974
+  },
+  {
+    "epoch": 2635,
+    "Discriminator_loss": 0.6834108425724891,
+    "Mapping_loss": 0.7101850971098869,
+    "loss_change": 0.02847028391495828,
+    "loss_cluster": 0.001511951561100901,
+    "G_loss": 0.8661440803158668
+  },
+  {
+    "epoch": 2640,
+    "Discriminator_loss": 0.6807386932834503,
+    "Mapping_loss": 0.7127424939986198,
+    "loss_change": 0.0314513006878476,
+    "loss_cluster": 0.001579312359794013,
+    "G_loss": 0.8842128092242826
+  },
+  {
+    "epoch": 2645,
+    "Discriminator_loss": 0.6827059465069925,
+    "Mapping_loss": 0.7128944166244999,
+    "loss_change": 0.03058487994055594,
+    "loss_cluster": 0.0015316955959274164,
+    "G_loss": 0.879604076185534
+  },
+  {
+    "epoch": 2650,
+    "Discriminator_loss": 0.681572098885813,
+    "Mapping_loss": 0.7113923238169763,
+    "loss_change": 0.029917441789181,
+    "loss_cluster": 0.0017836989267849394,
+    "G_loss": 0.8770328260237171
+  },
+  {
+    "epoch": 2655,
+    "Discriminator_loss": 0.6808879663867335,
+    "Mapping_loss": 0.7147396129946555,
+    "loss_change": 0.030849151493560885,
+    "loss_cluster": 0.0018642053379857493,
+    "G_loss": 0.8857632183259533
+  },
+  {
+    "epoch": 2660,
+    "Discriminator_loss": 0.6809703938422664,
+    "Mapping_loss": 0.7163177824789478,
+    "loss_change": 0.030119585293915965,
+    "loss_cluster": 0.0016233732007564076,
+    "G_loss": 0.8815260683336565
+  },
+  {
+    "epoch": 2665,
+    "Discriminator_loss": 0.6856485470648734,
+    "Mapping_loss": 0.710066601153343,
+    "loss_change": 0.02868101337263661,
+    "loss_cluster": 0.0015414604981009278,
+    "G_loss": 0.8673448081939451
+  },
+  {
+    "epoch": 2670,
+    "Discriminator_loss": 0.6842673440133372,
+    "Mapping_loss": 0.7132108442244991,
+    "loss_change": 0.031360524976926464,
+    "loss_cluster": 0.0014730555328330206,
+    "G_loss": 0.8832709789276123
+  },
+  {
+    "epoch": 2675,
+    "Discriminator_loss": 0.6816453106941716,
+    "Mapping_loss": 0.71424812270749,
+    "loss_change": 0.030548514557942268,
+    "loss_cluster": 0.0022865329876602175,
+    "G_loss": 0.887569494785801
+  },
+  {
+    "epoch": 2680,
+    "Discriminator_loss": 0.6796845082313784,
+    "Mapping_loss": 0.7153761752190129,
+    "loss_change": 0.02998466369125151,
+    "loss_cluster": 0.0016977969170247594,
+    "G_loss": 0.8805796657839129
+  },
+  {
+    "epoch": 2685,
+    "Discriminator_loss": 0.6800491117661999,
+    "Mapping_loss": 0.7125998004790275,
+    "loss_change": 0.029398353409863288,
+    "loss_cluster": 0.001482631774589179,
+    "G_loss": 0.8729352547276404
+  },
+  {
+    "epoch": 2690,
+    "Discriminator_loss": 0.6794014419278791,
+    "Mapping_loss": 0.7131143769910259,
+    "loss_change": 0.02990098201459454,
+    "loss_cluster": 0.0014614380479249503,
+    "G_loss": 0.8757722320095185
+  },
+  {
+    "epoch": 2695,
+    "Discriminator_loss": 0.6819451432074269,
+    "Mapping_loss": 0.7117043310596097,
+    "loss_change": 0.030185465430540424,
+    "loss_cluster": 0.001999948795268973,
+    "G_loss": 0.880631193037956
+  },
+  {
+    "epoch": 2700,
+    "Discriminator_loss": 0.6873116781634669,
+    "Mapping_loss": 0.7123694746725021,
+    "loss_change": 0.03348363359128275,
+    "loss_cluster": 0.001223006434062676,
+    "G_loss": 0.8907947021145974
+  },
+  {
+    "epoch": 2705,
+    "Discriminator_loss": 0.6840285735745584,
+    "Mapping_loss": 0.715014555761891,
+    "loss_change": 0.03383617325415535,
+    "loss_cluster": 0.0012844972549036385,
+    "G_loss": 0.8957558947224771
+  },
+  {
+    "epoch": 2710,
+    "Discriminator_loss": 0.6904764733006877,
+    "Mapping_loss": 0.7062800315118605,
+    "loss_change": 0.03302807282776602,
+    "loss_cluster": 0.001635435658822497,
+    "G_loss": 0.8861393140208337
+  },
+  {
+    "epoch": 2715,
+    "Discriminator_loss": 0.684066237941865,
+    "Mapping_loss": 0.7103115358660298,
+    "loss_change": 0.03171140706587222,
+    "loss_cluster": 0.0027015896630473435,
+    "G_loss": 0.893182881416813
+  },
+  {
+    "epoch": 2720,
+    "Discriminator_loss": 0.6815882728945825,
+    "Mapping_loss": 0.7156777843352287,
+    "loss_change": 0.031084319816962365,
+    "loss_cluster": 0.0027159181547411265,
+    "G_loss": 0.8955426485307755
+  },
+  {
+    "epoch": 2725,
+    "Discriminator_loss": 0.6804947007086969,
+    "Mapping_loss": 0.7204219660451335,
+    "loss_change": 0.03179077077056131,
+    "loss_cluster": 0.0017452763708969278,
+    "G_loss": 0.8950833082199097
+  },
+  {
+    "epoch": 2730,
+    "Discriminator_loss": 0.6807872364597936,
+    "Mapping_loss": 0.7129004424618136,
+    "loss_change": 0.030197856046499744,
+    "loss_cluster": 0.0016003297191233405,
+    "G_loss": 0.8782926894003346
+  },
+  {
+    "epoch": 2735,
+    "Discriminator_loss": 0.6800824596035865,
+    "Mapping_loss": 0.711866315334074,
+    "loss_change": 0.030027844792892857,
+    "loss_cluster": 0.002040644148139343,
+    "G_loss": 0.8803713417822315
+  },
+  {
+    "epoch": 2740,
+    "Discriminator_loss": 0.6860348524585846,
+    "Mapping_loss": 0.7131199009956852,
+    "loss_change": 0.030303752230059718,
+    "loss_cluster": 0.001907332490513762,
+    "G_loss": 0.8818046546751453
+  },
+  {
+    "epoch": 2745,
+    "Discriminator_loss": 0.6823991114093412,
+    "Mapping_loss": 0.7119074848390394,
+    "loss_change": 0.028278485541382143,
+    "loss_cluster": 0.0018375358514247401,
+    "G_loss": 0.8698377359297967
+  },
+  {
+    "epoch": 2750,
+    "Discriminator_loss": 0.6802883302011797,
+    "Mapping_loss": 0.7105986937399833,
+    "loss_change": 0.03049480987171973,
+    "loss_cluster": 0.007475336161141675,
+    "G_loss": 0.9303507670279472
+  },
+  {
+    "epoch": 2755,
+    "Discriminator_loss": 0.6827841901010082,
+    "Mapping_loss": 0.713100706377337,
+    "loss_change": 0.030397068168367108,
+    "loss_cluster": 0.002229447331985519,
+    "G_loss": 0.8851510728559187
+  },
+  {
+    "epoch": 2760,
+    "Discriminator_loss": 0.6819624554726386,
+    "Mapping_loss": 0.7102636541089704,
+    "loss_change": 0.02966891811980355,
+    "loss_cluster": 0.001657203224773008,
+    "G_loss": 0.8735230815026068
+  },
+  {
+    "epoch": 2765,
+    "Discriminator_loss": 0.6873478293418884,
+    "Mapping_loss": 0.7047260826633822,
+    "loss_change": 0.02970777752418672,
+    "loss_cluster": 0.0017979133896709931,
+    "G_loss": 0.8694461872500758
+  },
+  {
+    "epoch": 2770,
+    "Discriminator_loss": 0.6891063817085759,
+    "Mapping_loss": 0.7077246077599064,
+    "loss_change": 0.03365045515519957,
+    "loss_cluster": 0.0016613753715289696,
+    "G_loss": 0.8909292528706212
+  },
+  {
+    "epoch": 2775,
+    "Discriminator_loss": 0.6879875563806103,
+    "Mapping_loss": 0.708630584901379,
+    "loss_change": 0.032872657862401775,
+    "loss_cluster": 0.0017747135866703766,
+    "G_loss": 0.8889663007951552
+  },
+  {
+    "epoch": 2780,
+    "Discriminator_loss": 0.6922518034135142,
+    "Mapping_loss": 0.7059693278804902,
+    "loss_change": 0.03294737132326249,
+    "loss_cluster": 0.0020495736070217626,
+    "G_loss": 0.889152349964265
+  },
+  {
+    "epoch": 2785,
+    "Discriminator_loss": 0.6905804949422036,
+    "Mapping_loss": 0.7060182690620422,
+    "loss_change": 0.03331176828472845,
+    "loss_cluster": 0.00184561834002154,
+    "G_loss": 0.889187672445851
+  },
+  {
+    "epoch": 2790,
+    "Discriminator_loss": 0.6920532641872283,
+    "Mapping_loss": 0.703017528980009,
+    "loss_change": 0.030984073937419924,
+    "loss_cluster": 0.0020145258881271847,
+    "G_loss": 0.8760686401397951
+  },
+  {
+    "epoch": 2795,
+    "Discriminator_loss": 0.6887962702781923,
+    "Mapping_loss": 0.7060669679795543,
+    "loss_change": 0.031865792108639594,
+    "loss_cluster": 0.004448914911688095,
+    "G_loss": 0.9054361581802368
+  },
+  {
+    "epoch": 2800,
+    "Discriminator_loss": 0.6900310708630469,
+    "Mapping_loss": 0.7087762874941672,
+    "loss_change": 0.0322821143293573,
+    "loss_cluster": 0.0024374663799760802,
+    "G_loss": 0.8921240568161011
+  },
+  {
+    "epoch": 2805,
+    "Discriminator_loss": 0.6858775961783624,
+    "Mapping_loss": 0.7122283001099864,
+    "loss_change": 0.029756251962915543,
+    "loss_cluster": 0.0018867536695794233,
+    "G_loss": 0.8779903361874242
+  },
+  {
+    "epoch": 2810,
+    "Discriminator_loss": 0.6845570475824417,
+    "Mapping_loss": 0.7081562376791432,
+    "loss_change": 0.03043585504976011,
+    "loss_cluster": 0.0027116462569533577,
+    "G_loss": 0.884740327635119
+  },
+  {
+    "epoch": 2815,
+    "Discriminator_loss": 0.6843942903703258,
+    "Mapping_loss": 0.7109418338344943,
+    "loss_change": 0.030968729767107194,
+    "loss_cluster": 0.0015446793366854469,
+    "G_loss": 0.8796875957519777
+  },
+  {
+    "epoch": 2820,
+    "Discriminator_loss": 0.6861875364857335,
+    "Mapping_loss": 0.7074196011789383,
+    "loss_change": 0.030337582192113324,
+    "loss_cluster": 0.0015560073323637967,
+    "G_loss": 0.8731115787259994
+  },
+  {
+    "epoch": 2825,
+    "Discriminator_loss": 0.6887066537334073,
+    "Mapping_loss": 0.7105046760651373,
+    "loss_change": 0.03278198303474534,
+    "loss_cluster": 0.00745693369272856,
+    "G_loss": 0.9415269917057406
+  },
+  {
+    "epoch": 2830,
+    "Discriminator_loss": 0.6884529340651727,
+    "Mapping_loss": 0.712312884869114,
+    "loss_change": 0.032114391545614886,
+    "loss_cluster": 0.0016967506324421734,
+    "G_loss": 0.888155593026069
+  },
+  {
+    "epoch": 2835,
+    "Discriminator_loss": 0.6890505302336908,
+    "Mapping_loss": 0.7119212496665216,
+    "loss_change": 0.03153747656653004,
+    "loss_cluster": 0.0023123307018390587,
+    "G_loss": 0.8904196139304869
+  },
+  {
+    "epoch": 2840,
+    "Discriminator_loss": 0.6882576557897753,
+    "Mapping_loss": 0.707645587382778,
+    "loss_change": 0.030826641547103083,
+    "loss_cluster": 0.0027987757273348827,
+    "G_loss": 0.8869677724376801
+  },
+  {
+    "epoch": 2845,
+    "Discriminator_loss": 0.6889392022163637,
+    "Mapping_loss": 0.7043976706843222,
+    "loss_change": 0.03097624253601797,
+    "loss_cluster": 0.0028777014926045894,
+    "G_loss": 0.8851782006602134
+  },
+  {
+    "epoch": 2850,
+    "Discriminator_loss": 0.6917549429401275,
+    "Mapping_loss": 0.707449488101467,
+    "loss_change": 0.030983286399033763,
+    "loss_cluster": 0.0017618924706062722,
+    "G_loss": 0.8782229654250606
+  },
+  {
+    "epoch": 2855,
+    "Discriminator_loss": 0.6899813663574957,
+    "Mapping_loss": 0.7041635744033321,
+    "loss_change": 0.03040547176234184,
+    "loss_cluster": 0.001843086287056306,
+    "G_loss": 0.872778707934964
+  },
+  {
+    "epoch": 2860,
+    "Discriminator_loss": 0.6900641437499754,
+    "Mapping_loss": 0.7024405887050014,
+    "loss_change": 0.028733581424720826,
+    "loss_cluster": 0.0012309523937743037,
+    "G_loss": 0.8571870711541945
+  },
+  {
+    "epoch": 2865,
+    "Discriminator_loss": 0.6825138426596119,
+    "Mapping_loss": 0.7114947784331537,
+    "loss_change": 0.03059460817565841,
+    "loss_cluster": 0.0049715076024914465,
+    "G_loss": 0.9092113817891767
+  },
+  {
+    "epoch": 2870,
+    "Discriminator_loss": 0.6944194878301313,
+    "Mapping_loss": 0.7100695871537731,
+    "loss_change": 0.03161872556853679,
+    "loss_cluster": 0.013524061904454062,
+    "G_loss": 0.9898797735091178
+  },
+  {
+    "epoch": 2875,
+    "Discriminator_loss": 0.6870775242005626,
+    "Mapping_loss": 0.7076723441000907,
+    "loss_change": 0.029729290655063044,
+    "loss_cluster": 0.0020237366909221293,
+    "G_loss": 0.8745324284799637
+  },
+  {
+    "epoch": 2880,
+    "Discriminator_loss": 0.6879297475661,
+    "Mapping_loss": 0.7096815532253634,
+    "loss_change": 0.030435999795313803,
+    "loss_cluster": 0.002816571803357933,
+    "G_loss": 0.8872107036652104
+  },
+  {
+    "epoch": 2885,
+    "Discriminator_loss": 0.6833707805602781,
+    "Mapping_loss": 0.7133563583897006,
+    "loss_change": 0.0296394361122962,
+    "loss_cluster": 0.0026607686492253935,
+    "G_loss": 0.8855004618244786
+  },
+  {
+    "epoch": 2890,
+    "Discriminator_loss": 0.6881429495350007,
+    "Mapping_loss": 0.7093435314393812,
+    "loss_change": 0.028909755990870537,
+    "loss_cluster": 0.0017986887157143605,
+    "G_loss": 0.8700805094934279
+  },
+  {
+    "epoch": 2895,
+    "Discriminator_loss": 0.6867055892944336,
+    "Mapping_loss": 0.7113512523712651,
+    "loss_change": 0.029436404245995706,
+    "loss_cluster": 0.0023384693570645348,
+    "G_loss": 0.8795794998445818
+  },
+  {
+    "epoch": 2900,
+    "Discriminator_loss": 0.686579163997404,
+    "Mapping_loss": 0.7128662293957125,
+    "loss_change": 0.03034309189646475,
+    "loss_cluster": 0.00177714527930103,
+    "G_loss": 0.8805760010596244
+  },
+  {
+    "epoch": 2905,
+    "Discriminator_loss": 0.6861483166294713,
+    "Mapping_loss": 0.7102309734590592,
+    "loss_change": 0.029045840965644006,
+    "loss_cluster": 0.0015918590586572405,
+    "G_loss": 0.8697868989359948
+  },
+  {
+    "epoch": 2910,
+    "Discriminator_loss": 0.6838615305962101,
+    "Mapping_loss": 0.7089844653683324,
+    "loss_change": 0.030909591444557714,
+    "loss_cluster": 0.0031455425722073885,
+    "G_loss": 0.8918423037375173
+  },
+  {
+    "epoch": 2915,
+    "Discriminator_loss": 0.6858560904379813,
+    "Mapping_loss": 0.7097399138635204,
+    "loss_change": 0.029659598164500728,
+    "loss_cluster": 0.001532113940019401,
+    "G_loss": 0.8718269332762687
+  },
+  {
+    "epoch": 2920,
+    "Discriminator_loss": 0.6858630814859944,
+    "Mapping_loss": 0.7126057705571575,
+    "loss_change": 0.03114843080120702,
+    "loss_cluster": 0.0017359238474689905,
+    "G_loss": 0.8839712392899298
+  },
+  {
+    "epoch": 2925,
+    "Discriminator_loss": 0.6905021648253163,
+    "Mapping_loss": 0.711902508812566,
+    "loss_change": 0.030254756911627708,
+    "loss_cluster": 0.001361583254390186,
+    "G_loss": 0.8754305435765174
+  },
+  {
+    "epoch": 2930,
+    "Discriminator_loss": 0.6893901844178477,
+    "Mapping_loss": 0.7045164935050472,
+    "loss_change": 0.03004344757045469,
+    "loss_cluster": 0.001773511318700208,
+    "G_loss": 0.870695335249747
+  },
+  {
+    "epoch": 2935,
+    "Discriminator_loss": 0.6850205640639028,
+    "Mapping_loss": 0.712901932577933,
+    "loss_change": 0.029887577638991417,
+    "loss_cluster": 0.0014411570192615112,
+    "G_loss": 0.8753102421760559
+  },
+  {
+    "epoch": 2940,
+    "Discriminator_loss": 0.6848469780337426,
+    "Mapping_loss": 0.711701350827371,
+    "loss_change": 0.027770950729327816,
+    "loss_cluster": 0.0013998379450171224,
+    "G_loss": 0.8631546439663056
+  },
+  {
+    "epoch": 2945,
+    "Discriminator_loss": 0.6858654156807931,
+    "Mapping_loss": 0.711819387251331,
+    "loss_change": 0.027051312187986988,
+    "loss_cluster": 0.0017021835909315174,
+    "G_loss": 0.8623956038105872
+  },
+  {
+    "epoch": 2950,
+    "Discriminator_loss": 0.6819365678295013,
+    "Mapping_loss": 0.7161393030997245,
+    "loss_change": 0.028339294716715813,
+    "loss_cluster": 0.002047594221714403,
+    "G_loss": 0.8762641164564318
+  },
+  {
+    "epoch": 2955,
+    "Discriminator_loss": 0.6826879362906179,
+    "Mapping_loss": 0.7186399294484046,
+    "loss_change": 0.02979959613613544,
+    "loss_cluster": 0.0032770495613916747,
+    "G_loss": 0.8971313545780797
+  },
+  {
+    "epoch": 2960,
+    "Discriminator_loss": 0.6845323808731572,
+    "Mapping_loss": 0.7173862188093124,
+    "loss_change": 0.02842925494957355,
+    "loss_cluster": 0.0019998407073979897,
+    "G_loss": 0.8775310612493946
+  },
+  {
+    "epoch": 2965,
+    "Discriminator_loss": 0.6899968385696411,
+    "Mapping_loss": 0.7093946260790671,
+    "loss_change": 0.028687060420070926,
+    "loss_cluster": 0.001972596348834134,
+    "G_loss": 0.8705832977448741
+  },
+  {
+    "epoch": 2970,
+    "Discriminator_loss": 0.6885971734600682,
+    "Mapping_loss": 0.7127012937299667,
+    "loss_change": 0.02892882382917789,
+    "loss_cluster": 0.00203687762804029,
+    "G_loss": 0.8756773068058875
+  },
+  {
+    "epoch": 2975,
+    "Discriminator_loss": 0.6856641884773008,
+    "Mapping_loss": 0.7093398724832842,
+    "loss_change": 0.02697471379032058,
+    "loss_cluster": 0.001794792779330765,
+    "G_loss": 0.8603665751795615
+  },
+  {
+    "epoch": 2980,
+    "Discriminator_loss": 0.6819445221654831,
+    "Mapping_loss": 0.7208876052210408,
+    "loss_change": 0.02917411376632029,
+    "loss_cluster": 0.001999544687644248,
+    "G_loss": 0.8847540828489489
+  },
+  {
+    "epoch": 2985,
+    "Discriminator_loss": 0.6851237685449661,
+    "Mapping_loss": 0.7124496083105764,
+    "loss_change": 0.029112411182253592,
+    "loss_cluster": 0.0016404111501610568,
+    "G_loss": 0.8727753604612043
+  },
+  {
+    "epoch": 2990,
+    "Discriminator_loss": 0.6857216838867434,
+    "Mapping_loss": 0.7094308291712115,
+    "loss_change": 0.027420874564878402,
+    "loss_cluster": 0.0016943790795912424,
+    "G_loss": 0.8617846081333775
+  },
+  {
+    "epoch": 2995,
+    "Discriminator_loss": 0.684919047740198,
+    "Mapping_loss": 0.7070332400260433,
+    "loss_change": 0.02910338660642024,
+    "loss_cluster": 0.0018761646539543666,
+    "G_loss": 0.8694356545325248
+  },
+  {
+    "epoch": 3000,
+    "Discriminator_loss": 0.6891812662924489,
+    "Mapping_loss": 0.7071387306336434,
+    "loss_change": 0.02647257409989834,
+    "loss_cluster": 0.001827623313968821,
+    "G_loss": 0.8559502113249994
+  },
+  {
+    "epoch": 3005,
+    "Discriminator_loss": 0.6854875683784485,
+    "Mapping_loss": 0.7117064402949426,
+    "loss_change": 0.029993953543805307,
+    "loss_cluster": 0.0013427792601437578,
+    "G_loss": 0.8737612193630587
+  },
+  {
+    "epoch": 3010,
+    "Discriminator_loss": 0.6886792202149669,
+    "Mapping_loss": 0.7085693286311242,
+    "loss_change": 0.02833534458712224,
+    "loss_cluster": 0.0016975655584716269,
+    "G_loss": 0.8655241516328627
+  },
+  {
+    "epoch": 3015,
+    "Discriminator_loss": 0.6910738695052362,
+    "Mapping_loss": 0.714492097977669,
+    "loss_change": 0.027451894756767056,
+    "loss_cluster": 0.002732115703815174,
+    "G_loss": 0.8763406122884443
+  },
+  {
+    "epoch": 3020,
+    "Discriminator_loss": 0.6868427472729837,
+    "Mapping_loss": 0.7158655447344626,
+    "loss_change": 0.028342075946350253,
+    "loss_cluster": 0.0016050467759581102,
+    "G_loss": 0.8720213463229518
+  },
+  {
+    "epoch": 3025,
+    "Discriminator_loss": 0.6872403794719327,
+    "Mapping_loss": 0.7106536857543453,
+    "loss_change": 0.0282120720273064,
+    "loss_cluster": 0.0015182038318485983,
+    "G_loss": 0.865377874143662
+  },
+  {
+    "epoch": 3030,
+    "Discriminator_loss": 0.6898711073783136,
+    "Mapping_loss": 0.7112827166434257,
+    "loss_change": 0.029610652596719803,
+    "loss_cluster": 0.001491943725399793,
+    "G_loss": 0.8727634645277454
+  },
+  {
+    "epoch": 3035,
+    "Discriminator_loss": 0.6846641571291031,
+    "Mapping_loss": 0.7103114628022716,
+    "loss_change": 0.027032640492243153,
+    "loss_cluster": 0.0017699995566339743,
+    "G_loss": 0.8614046535184307
+  },
+  {
+    "epoch": 3040,
+    "Discriminator_loss": 0.6891264511692908,
+    "Mapping_loss": 0.7061372226284396,
+    "loss_change": 0.02791196264086231,
+    "loss_cluster": 0.0017968428024511423,
+    "G_loss": 0.8618686199188232
+  },
+  {
+    "epoch": 3045,
+    "Discriminator_loss": 0.6862442339620283,
+    "Mapping_loss": 0.7099765731442359,
+    "loss_change": 0.027260972006667043,
+    "loss_cluster": 0.001796465838373068,
+    "G_loss": 0.862449622923328
+  },
+  {
+    "epoch": 3050,
+    "Discriminator_loss": 0.6859679606653029,
+    "Mapping_loss": 0.7140029880308336,
+    "loss_change": 0.028261135302243695,
+    "loss_cluster": 0.0029768152650625954,
+    "G_loss": 0.8821000014581988
+  },
+  {
+    "epoch": 3055,
+    "Discriminator_loss": 0.6863963065608856,
+    "Mapping_loss": 0.7071654969646085,
+    "loss_change": 0.027602742215798746,
+    "loss_cluster": 0.0018483500105268772,
+    "G_loss": 0.8618143585420424
+  },
+  {
+    "epoch": 3060,
+    "Discriminator_loss": 0.6898303801013578,
+    "Mapping_loss": 0.7102862884921413,
+    "loss_change": 0.026735670564155423,
+    "loss_cluster": 0.00160512296227558,
+    "G_loss": 0.8584107525887028
+  },
+  {
+    "epoch": 3065,
+    "Discriminator_loss": 0.6839208737496407,
+    "Mapping_loss": 0.7136900636457628,
+    "loss_change": 0.028928123775028413,
+    "loss_cluster": 0.0017830305582573337,
+    "G_loss": 0.8743779524680106
+  },
+  {
+    "epoch": 3070,
+    "Discriminator_loss": 0.6866109294276084,
+    "Mapping_loss": 0.7065416555250844,
+    "loss_change": 0.02759107881255688,
+    "loss_cluster": 0.0013215431583023841,
+    "G_loss": 0.8563909472957734
+  },
+  {
+    "epoch": 3075,
+    "Discriminator_loss": 0.6885094815684903,
+    "Mapping_loss": 0.7099914819963516,
+    "loss_change": 0.028100515505479227,
+    "loss_cluster": 0.002177515303746106,
+    "G_loss": 0.8700916997848018
+  },
+  {
+    "epoch": 3080,
+    "Discriminator_loss": 0.6877224349206493,
+    "Mapping_loss": 0.7115946200586134,
+    "loss_change": 0.02825539955689061,
+    "loss_cluster": 0.0013589329037424778,
+    "G_loss": 0.8651020238476415
+  },
+  {
+    "epoch": 3085,
+    "Discriminator_loss": 0.6848850461744493,
+    "Mapping_loss": 0.7171241256498522,
+    "loss_change": 0.027820437725993893,
+    "loss_cluster": 0.0018782816440497915,
+    "G_loss": 0.8731308483308361
+  },
+  {
+    "epoch": 3090,
+    "Discriminator_loss": 0.6943824214320029,
+    "Mapping_loss": 0.6978538228619483,
+    "loss_change": 0.02717199651223998,
+    "loss_cluster": 0.0011892205877830425,
+    "G_loss": 0.8444167913929108
+  },
+  {
+    "epoch": 3095,
+    "Discriminator_loss": 0.688508395225771,
+    "Mapping_loss": 0.711283145412322,
+    "loss_change": 0.028762801640456723,
+    "loss_cluster": 0.0013193251854259401,
+    "G_loss": 0.8669710774575511
+  },
+  {
+    "epoch": 3100,
+    "Discriminator_loss": 0.6871593652233001,
+    "Mapping_loss": 0.7073052006383096,
+    "loss_change": 0.028423103533925548,
+    "loss_cluster": 0.002411634623703937,
+    "G_loss": 0.8711254269846024
+  },
+  {
+    "epoch": 3105,
+    "Discriminator_loss": 0.6910039628705671,
+    "Mapping_loss": 0.7097524827526461,
+    "loss_change": 0.027493010966047164,
+    "loss_cluster": 0.001674010457786461,
+    "G_loss": 0.8622836336012809
+  },
+  {
+    "epoch": 3110,
+    "Discriminator_loss": 0.6889425785310807,
+    "Mapping_loss": 0.707476177523213,
+    "loss_change": 0.026912753320028706,
+    "loss_cluster": 0.0014816994512183291,
+    "G_loss": 0.8553752283896169
+  },
+  {
+    "epoch": 3115,
+    "Discriminator_loss": 0.6933674139361228,
+    "Mapping_loss": 0.7027170062065125,
+    "loss_change": 0.028469510196197416,
+    "loss_cluster": 0.0014324381575739431,
+    "G_loss": 0.8579565055908696
+  },
+  {
+    "epoch": 3120,
+    "Discriminator_loss": 0.6906397458045713,
+    "Mapping_loss": 0.7075578301183639,
+    "loss_change": 0.02916134148836136,
+    "loss_cluster": 0.0029800073619210914,
+    "G_loss": 0.8801845965846893
+  },
+  {
+    "epoch": 3125,
+    "Discriminator_loss": 0.6946069136742623,
+    "Mapping_loss": 0.7031651273850472,
+    "loss_change": 0.02890294772242346,
+    "loss_cluster": 0.002608981381561006,
+    "G_loss": 0.8711606956297352
+  },
+  {
+    "epoch": 3130,
+    "Discriminator_loss": 0.6905182369293705,
+    "Mapping_loss": 0.7083701606719724,
+    "loss_change": 0.030695439286289677,
+    "loss_cluster": 0.0019516444750010005,
+    "G_loss": 0.8794121626884707
+  },
+  {
+    "epoch": 3135,
+    "Discriminator_loss": 0.6910037667520584,
+    "Mapping_loss": 0.7075706585761039,
+    "loss_change": 0.029011369292293827,
+    "loss_cluster": 0.001740703269118263,
+    "G_loss": 0.8682938314253285
+  },
+  {
+    "epoch": 3140,
+    "Discriminator_loss": 0.6932308654631337,
+    "Mapping_loss": 0.7059521771246388,
+    "loss_change": 0.028698799771166617,
+    "loss_cluster": 0.001891606239481799,
+    "G_loss": 0.8664706310918254
+  },
+  {
+    "epoch": 3145,
+    "Discriminator_loss": 0.6884004281413171,
+    "Mapping_loss": 0.7042753869487394,
+    "loss_change": 0.02932848432852376,
+    "loss_cluster": 0.0015289480741616458,
+    "G_loss": 0.8646783386507342
+  },
+  {
+    "epoch": 3150,
+    "Discriminator_loss": 0.6927163350966669,
+    "Mapping_loss": 0.7083019787265409,
+    "loss_change": 0.026613951750820684,
+    "loss_cluster": 0.001451902262370793,
+    "G_loss": 0.8544388605702308
+  },
+  {
+    "epoch": 3155,
+    "Discriminator_loss": 0.692245444943828,
+    "Mapping_loss": 0.7096204180871287,
+    "loss_change": 0.027764022830993898,
+    "loss_cluster": 0.0027193438013895384,
+    "G_loss": 0.8729146257523568
+  },
+  {
+    "epoch": 3160,
+    "Discriminator_loss": 0.6880247054561492,
+    "Mapping_loss": 0.7110029708954596,
+    "loss_change": 0.028207419079638297,
+    "loss_cluster": 0.0021343590868186327,
+    "G_loss": 0.8712492950500981
+  },
+  {
+    "epoch": 3165,
+    "Discriminator_loss": 0.6870639151142489,
+    "Mapping_loss": 0.710098393501774,
+    "loss_change": 0.028706406994212057,
+    "loss_cluster": 0.00150306282692679,
+    "G_loss": 0.8671579918553752
+  },
+  {
+    "epoch": 3170,
+    "Discriminator_loss": 0.6877746005212108,
+    "Mapping_loss": 0.7126063954445624,
+    "loss_change": 0.028889604573768955,
+    "loss_cluster": 0.0018835296561460822,
+    "G_loss": 0.8740061886848942
+  },
+  {
+    "epoch": 3175,
+    "Discriminator_loss": 0.6903092034401432,
+    "Mapping_loss": 0.7083768729240664,
+    "loss_change": 0.02825801032445123,
+    "loss_cluster": 0.0013852675066089197,
+    "G_loss": 0.8621343355025014
+  },
+  {
+    "epoch": 3180,
+    "Discriminator_loss": 0.6943003304543034,
+    "Mapping_loss": 0.7101296071083315,
+    "loss_change": 0.032052542713861314,
+    "loss_cluster": 0.0016035056624170993,
+    "G_loss": 0.8848238721970589
+  },
+  {
+    "epoch": 3185,
+    "Discriminator_loss": 0.6873281636545735,
+    "Mapping_loss": 0.7080777075982863,
+    "loss_change": 0.030234231883960384,
+    "loss_cluster": 0.002087415625987154,
+    "G_loss": 0.8780356049537659
+  },
+  {
+    "epoch": 3190,
+    "Discriminator_loss": 0.6879726821376432,
+    "Mapping_loss": 0.7089518520139879,
+    "loss_change": 0.029201251544779348,
+    "loss_cluster": 0.003179741392452871,
+    "G_loss": 0.8835757913128022
+  },
+  {
+    "epoch": 3195,
+    "Discriminator_loss": 0.6944686289756529,
+    "Mapping_loss": 0.698859699310795,
+    "loss_change": 0.027985466764338555,
+    "loss_cluster": 0.005353660328358772,
+    "G_loss": 0.8869699758868064
+  },
+  {
+    "epoch": 3200,
+    "Discriminator_loss": 0.6864510659248598,
+    "Mapping_loss": 0.7151153818253548,
+    "loss_change": 0.02907247979554438,
+    "loss_cluster": 0.002556416759973452,
+    "G_loss": 0.8834855402669599
+  },
+  {
+    "epoch": 3205,
+    "Discriminator_loss": 0.6912151555861196,
+    "Mapping_loss": 0.7045701242262318,
+    "loss_change": 0.027161306971984524,
+    "loss_cluster": 0.0012083855033251307,
+    "G_loss": 0.8512521251555412
+  },
+  {
+    "epoch": 3210,
+    "Discriminator_loss": 0.688667397345266,
+    "Mapping_loss": 0.7133667007569344,
+    "loss_change": 0.028423950917297793,
+    "loss_cluster": 0.0017802272003234153,
+    "G_loss": 0.8715084925774605
+  },
+  {
+    "epoch": 3215,
+    "Discriminator_loss": 0.6875609082560385,
+    "Mapping_loss": 0.7103873837378717,
+    "loss_change": 0.027232957703451955,
+    "loss_cluster": 0.001480287504232218,
+    "G_loss": 0.8598747599509454
+  },
+  {
+    "epoch": 3220,
+    "Discriminator_loss": 0.6902655209264448,
+    "Mapping_loss": 0.7126546982795962,
+    "loss_change": 0.027549992826196454,
+    "loss_cluster": 0.0014172276151516745,
+    "G_loss": 0.8631597142065724
+  },
+  {
+    "epoch": 3225,
+    "Discriminator_loss": 0.6987560718290268,
+    "Mapping_loss": 0.7033334989701548,
+    "loss_change": 0.02956804494944311,
+    "loss_cluster": 0.001347892382557714,
+    "G_loss": 0.8633047515346158
+  },
+  {
+    "epoch": 3230,
+    "Discriminator_loss": 0.6945816259230336,
+    "Mapping_loss": 0.7093598208119792,
+    "loss_change": 0.0319607462733984,
+    "loss_cluster": 0.0012203343221992855,
+    "G_loss": 0.8801465611304006
+  },
+  {
+    "epoch": 3235,
+    "Discriminator_loss": 0.6975897935128981,
+    "Mapping_loss": 0.6975717025418435,
+    "loss_change": 0.02676934352324855,
+    "loss_cluster": 0.001326640284875588,
+    "G_loss": 0.8433581802152819
+  },
+  {
+    "epoch": 3240,
+    "Discriminator_loss": 0.689222720361525,
+    "Mapping_loss": 0.7043824522725998,
+    "loss_change": 0.028216295725395604,
+    "loss_cluster": 0.0014804203810560848,
+    "G_loss": 0.8587877154350281
+  },
+  {
+    "epoch": 3245,
+    "Discriminator_loss": 0.6909332486890978,
+    "Mapping_loss": 0.7064646117148861,
+    "loss_change": 0.029801383434284116,
+    "loss_cluster": 0.0023740208595089854,
+    "G_loss": 0.876837715025871
+  },
+  {
+    "epoch": 3250,
+    "Discriminator_loss": 0.6889500675662872,
+    "Mapping_loss": 0.7055118929955267,
+    "loss_change": 0.027704742286474474,
+    "loss_cluster": 0.0014066435866087914,
+    "G_loss": 0.8566954097440166
+  },
+  {
+    "epoch": 3255,
+    "Discriminator_loss": 0.6906041714452928,
+    "Mapping_loss": 0.7049799946046644,
+    "loss_change": 0.02986065063986086,
+    "loss_cluster": 0.0010428945834357892,
+    "G_loss": 0.8636692973875231
+  },
+  {
+    "epoch": 3260,
+    "Discriminator_loss": 0.6930390346434808,
+    "Mapping_loss": 0.697726224699328,
+    "loss_change": 0.025390214557128567,
+    "loss_cluster": 0.0013483268858474349,
+    "G_loss": 0.8368122366166884
+  },
+  {
+    "epoch": 3265,
+    "Discriminator_loss": 0.6909607129712259,
+    "Mapping_loss": 0.7020556292226238,
+    "loss_change": 0.02788247017850799,
+    "loss_cluster": 0.0015177946395030426,
+    "G_loss": 0.8551281286824134
+  },
+  {
+    "epoch": 3270,
+    "Discriminator_loss": 0.6956443921212228,
+    "Mapping_loss": 0.7050296125873443,
+    "loss_change": 0.028230333340264136,
+    "loss_cluster": 0.0016286331116251887,
+    "G_loss": 0.8608389842894769
+  },
+  {
+    "epoch": 3275,
+    "Discriminator_loss": 0.6902678801167396,
+    "Mapping_loss": 0.7094489220649965,
+    "loss_change": 0.026789805942004728,
+    "loss_cluster": 0.0015414653218261177,
+    "G_loss": 0.8572711463897459
+  },
+  {
+    "epoch": 3280,
+    "Discriminator_loss": 0.6936256885528564,
+    "Mapping_loss": 0.7030377772546583,
+    "loss_change": 0.028153727612187786,
+    "loss_cluster": 0.0014206777615923315,
+    "G_loss": 0.856592510977099
+  },
+  {
+    "epoch": 3285,
+    "Discriminator_loss": 0.6905594775753636,
+    "Mapping_loss": 0.7128338410008338,
+    "loss_change": 0.028815645844705643,
+    "loss_cluster": 0.9275737281836148,
+    "G_loss": 9.20507522167698
+  },
+  {
+    "epoch": 3290,
+    "Discriminator_loss": 0.6948471492336642,
+    "Mapping_loss": 0.693504431555348,
+    "loss_change": 0.02934469985625436,
+    "loss_cluster": 0.0013639939077679188,
+    "G_loss": 0.8525038823004691
+  },
+  {
+    "epoch": 3295,
+    "Discriminator_loss": 0.6875050683175364,
+    "Mapping_loss": 0.7066563137115971,
+    "loss_change": 0.02661876572716621,
+    "loss_cluster": 0.0015011592148502747,
+    "G_loss": 0.8532605786477366
+  },
+  {
+    "epoch": 3300,
+    "Discriminator_loss": 0.6948861498986522,
+    "Mapping_loss": 0.7021307310750408,
+    "loss_change": 0.02843549577218871,
+    "loss_cluster": 0.0017100222100834212,
+    "G_loss": 0.8596984128798207
+  },
+  {
+    "epoch": 3305,
+    "Discriminator_loss": 0.6897485525377335,
+    "Mapping_loss": 0.702303453799217,
+    "loss_change": 0.02720464675897552,
+    "loss_cluster": 0.0014422415350113184,
+    "G_loss": 0.8513068576012889
+  },
+  {
+    "epoch": 3310,
+    "Discriminator_loss": 0.6805516327581098,
+    "Mapping_loss": 0.7077845161960971,
+    "loss_change": 0.02778475329039558,
+    "loss_cluster": 0.0021514930901297877,
+    "G_loss": 0.8660717164316485
+  },
+  {
+    "epoch": 3315,
+    "Discriminator_loss": 0.6971910115211241,
+    "Mapping_loss": 0.7038210572734955,
+    "loss_change": 0.02794153375491019,
+    "loss_cluster": 0.0014205523391043948,
+    "G_loss": 0.8563136958306835
+  },
+  {
+    "epoch": 3320,
+    "Discriminator_loss": 0.6922187247583943,
+    "Mapping_loss": 0.698622130578564,
+    "loss_change": 0.027095728944386204,
+    "loss_cluster": 0.0014297863047930501,
+    "G_loss": 0.8469688507818407
+  },
+  {
+    "epoch": 3325,
+    "Discriminator_loss": 0.6869061646922943,
+    "Mapping_loss": 0.7028700728570262,
+    "loss_change": 0.027024862987379872,
+    "loss_cluster": 0.0016306870355976806,
+    "G_loss": 0.8526705638054879
+  },
+  {
+    "epoch": 3330,
+    "Discriminator_loss": 0.6997403540918904,
+    "Mapping_loss": 0.7056277798068139,
+    "loss_change": 0.030273788518482638,
+    "loss_cluster": 0.00247095569014369,
+    "G_loss": 0.8792353176301525
+  },
+  {
+    "epoch": 3335,
+    "Discriminator_loss": 0.6861041784286499,
+    "Mapping_loss": 0.7115289338173405,
+    "loss_change": 0.029844127715595307,
+    "loss_cluster": 0.0023437884726351305,
+    "G_loss": 0.8818436726447074
+  },
+  {
+    "epoch": 3340,
+    "Discriminator_loss": 0.6898277075059952,
+    "Mapping_loss": 0.7045801320383626,
+    "loss_change": 0.02651376397378983,
+    "loss_cluster": 0.0013769358666914126,
+    "G_loss": 0.8495413737912332
+  },
+  {
+    "epoch": 3345,
+    "Discriminator_loss": 0.6903462890655764,
+    "Mapping_loss": 0.7021403601092677,
+    "loss_change": 0.02560863385517751,
+    "loss_cluster": 0.0015538573103596367,
+    "G_loss": 0.844168241946928
+  },
+  {
+    "epoch": 3350,
+    "Discriminator_loss": 0.6889280830660174,
+    "Mapping_loss": 0.7023105044518748,
+    "loss_change": 0.02538774030343179,
+    "loss_cluster": 0.0015103002923781113,
+    "G_loss": 0.8428419117004641
+  },
+  {
+    "epoch": 3355,
+    "Discriminator_loss": 0.6934962234189433,
+    "Mapping_loss": 0.7027241068501626,
+    "loss_change": 0.02806363086546621,
+    "loss_cluster": 0.002034130514666979,
+    "G_loss": 0.8613494365446029
+  },
+  {
+    "epoch": 3360,
+    "Discriminator_loss": 0.6951110824461906,
+    "Mapping_loss": 0.6967158509838965,
+    "loss_change": 0.026791044120346347,
+    "loss_cluster": 0.0015024059309413837,
+    "G_loss": 0.8441927298422782
+  },
+  {
+    "epoch": 3365,
+    "Discriminator_loss": 0.6747452847419246,
+    "Mapping_loss": 0.7233110743184243,
+    "loss_change": 0.03203436071353574,
+    "loss_cluster": 0.0030765575807421438,
+    "G_loss": 0.9111718977651289
+  },
+  {
+    "epoch": 3370,
+    "Discriminator_loss": 0.6923003004443261,
+    "Mapping_loss": 0.7051959672281819,
+    "loss_change": 0.031561196751652226,
+    "loss_cluster": 0.0016577728806183704,
+    "G_loss": 0.8779219158234135
+  },
+  {
+    "epoch": 3375,
+    "Discriminator_loss": 0.6911677679707927,
+    "Mapping_loss": 0.7041423378452178,
+    "loss_change": 0.02973468072952763,
+    "loss_cluster": 0.0014649257739825594,
+    "G_loss": 0.8660000716486285
+  },
+  {
+    "epoch": 3380,
+    "Discriminator_loss": 0.6953916876546798,
+    "Mapping_loss": 0.7041023469740345,
+    "loss_change": 0.03134616608581235,
+    "loss_cluster": 0.003440426433488967,
+    "G_loss": 0.8917970138211404
+  },
+  {
+    "epoch": 3385,
+    "Discriminator_loss": 0.6894455802056098,
+    "Mapping_loss": 0.7057162138723558,
+    "loss_change": 0.029295656349389784,
+    "loss_cluster": 0.0023287656405309755,
+    "G_loss": 0.8731533942684051
+  },
+  {
+    "epoch": 3390,
+    "Discriminator_loss": 0.6911907061453788,
+    "Mapping_loss": 0.7092909889836465,
+    "loss_change": 0.026101184948798147,
+    "loss_cluster": 0.001861197586667033,
+    "G_loss": 0.8565476978978803
+  },
+  {
+    "epoch": 3395,
+    "Discriminator_loss": 0.6861441692998332,
+    "Mapping_loss": 0.7113073333617179,
+    "loss_change": 0.0277087370594663,
+    "loss_cluster": 0.0015968642415358654,
+    "G_loss": 0.8642228034234816
+  },
+  {
+    "epoch": 3400,
+    "Discriminator_loss": 0.6905511944524704,
+    "Mapping_loss": 0.7017283670363887,
+    "loss_change": 0.026498675766971805,
+    "loss_cluster": 0.0019081883834704996,
+    "G_loss": 0.851395437794347
+  },
+  {
+    "epoch": 3405,
+    "Discriminator_loss": 0.6910236400942649,
+    "Mapping_loss": 0.705178435771696,
+    "loss_change": 0.025813354840201717,
+    "loss_cluster": 0.0014176465957725962,
+    "G_loss": 0.8470040232904495
+  },
+  {
+    "epoch": 3410,
+    "Discriminator_loss": 0.690280439392213,
+    "Mapping_loss": 0.705305858965843,
+    "loss_change": 0.02556165457973557,
+    "loss_cluster": 0.0014490572164856618,
+    "G_loss": 0.8461556376949433
+  },
+  {
+    "epoch": 3415,
+    "Discriminator_loss": 0.6932188137885062,
+    "Mapping_loss": 0.706062005412194,
+    "loss_change": 0.026461365602670178,
+    "loss_cluster": 0.0016401251721676559,
+    "G_loss": 0.8531299714119204
+  },
+  {
+    "epoch": 3420,
+    "Discriminator_loss": 0.6898251252789651,
+    "Mapping_loss": 0.7038890200276529,
+    "loss_change": 0.02666219005421285,
+    "loss_cluster": 0.0015586299592659117,
+    "G_loss": 0.8512276391829213
+  },
+  {
+    "epoch": 3425,
+    "Discriminator_loss": 0.6877652560510943,
+    "Mapping_loss": 0.7065396693445021,
+    "loss_change": 0.02634040752966558,
+    "loss_cluster": 0.0022245032577625206,
+    "G_loss": 0.8582622370412273
+  },
+  {
+    "epoch": 3430,
+    "Discriminator_loss": 0.6938728401737828,
+    "Mapping_loss": 0.7034057359541616,
+    "loss_change": 0.026678763870750705,
+    "loss_cluster": 0.0013716656211463193,
+    "G_loss": 0.8491445510618149
+  },
+  {
+    "epoch": 3435,
+    "Discriminator_loss": 0.6878144606467216,
+    "Mapping_loss": 0.7018344210040185,
+    "loss_change": 0.02827917099479706,
+    "loss_cluster": 0.0016247722369077946,
+    "G_loss": 0.857853231891509
+  },
+  {
+    "epoch": 3440,
+    "Discriminator_loss": 0.6872488183359946,
+    "Mapping_loss": 0.7015835469768893,
+    "loss_change": 0.026844956882057652,
+    "loss_cluster": 0.0014841998044791962,
+    "G_loss": 0.8491661202523016
+  },
+  {
+    "epoch": 3445,
+    "Discriminator_loss": 0.6891090985267393,
+    "Mapping_loss": 0.7034986730544798,
+    "loss_change": 0.02543912443422502,
+    "loss_cluster": 0.0016360011162056076,
+    "G_loss": 0.845418309011767
+  },
+  {
+    "epoch": 3450,
+    "Discriminator_loss": 0.691201921432249,
+    "Mapping_loss": 0.7141639167262662,
+    "loss_change": 0.029123806785191258,
+    "loss_cluster": 1.1103356753122964,
+    "G_loss": 10.852803968614147
+  },
+  {
+    "epoch": 3455,
+    "Discriminator_loss": 0.692954582552756,
+    "Mapping_loss": 0.7010299947953993,
+    "loss_change": 0.02969580840679907,
+    "loss_cluster": 0.002220033014553689,
+    "G_loss": 0.8694893294765104
+  },
+  {
+    "epoch": 3460,
+    "Discriminator_loss": 0.6886169372066375,
+    "Mapping_loss": 0.7092715367194145,
+    "loss_change": 0.02606916331475781,
+    "loss_cluster": 0.0016437248709881979,
+    "G_loss": 0.8544108829190654
+  },
+  {
+    "epoch": 3465,
+    "Discriminator_loss": 0.6897967880772006,
+    "Mapping_loss": 0.7085231811769547,
+    "loss_change": 0.02695012621341213,
+    "loss_cluster": 0.0018238022063498296,
+    "G_loss": 0.8596880320579775
+  },
+  {
+    "epoch": 3470,
+    "Discriminator_loss": 0.6868460505239425,
+    "Mapping_loss": 0.706514387361465,
+    "loss_change": 0.025718405842781067,
+    "loss_cluster": 0.0018129354350328926,
+    "G_loss": 0.8514228290127169
+  },
+  {
+    "epoch": 3475,
+    "Discriminator_loss": 0.6864122325374235,
+    "Mapping_loss": 0.7100377948053421,
+    "loss_change": 0.02667127225187517,
+    "loss_cluster": 0.0020174100908691124,
+    "G_loss": 0.8615508560211428
+  },
+  {
+    "epoch": 3480,
+    "Discriminator_loss": 0.6864649095842915,
+    "Mapping_loss": 0.7137066510415846,
+    "loss_change": 0.026729388402835015,
+    "loss_cluster": 0.0057464811496526725,
+    "G_loss": 0.8990719299162587
+  },
+  {
+    "epoch": 3485,
+    "Discriminator_loss": 0.6848029071284879,
+    "Mapping_loss": 0.7120145597765523,
+    "loss_change": 0.028436779014525876,
+    "loss_cluster": 0.0017579993357010667,
+    "G_loss": 0.870020458775182
+  },
+  {
+    "epoch": 3490,
+    "Discriminator_loss": 0.6863115295287101,
+    "Mapping_loss": 0.7102976883611372,
+    "loss_change": 0.026448246992884145,
+    "loss_cluster": 0.0022478926787903955,
+    "G_loss": 0.8627699555889252
+  },
+  {
+    "epoch": 3495,
+    "Discriminator_loss": 0.6873471583089521,
+    "Mapping_loss": 0.7047352771605214,
+    "loss_change": 0.02606085910191459,
+    "loss_cluster": 0.0018897137093928553,
+    "G_loss": 0.8520469953936916
+  },
+  {
+    "epoch": 3500,
+    "Discriminator_loss": 0.6906852491440312,
+    "Mapping_loss": 0.705672433299403,
+    "loss_change": 0.024655354719969533,
+    "loss_cluster": 0.001575697513837968,
+    "G_loss": 0.843130478935857
+  },
+  {
+    "epoch": 3505,
+    "Discriminator_loss": 0.6853712797164917,
+    "Mapping_loss": 0.7102707509071596,
+    "loss_change": 0.02542052478078873,
+    "loss_cluster": 0.0017344048434507944,
+    "G_loss": 0.8529830248125138
+  },
+  {
+    "epoch": 3510,
+    "Discriminator_loss": 0.6883842195233991,
+    "Mapping_loss": 0.7076016991369186,
+    "loss_change": 0.026512336827093554,
+    "loss_cluster": 0.001872491821902053,
+    "G_loss": 0.8570158097051805
+  },
+  {
+    "epoch": 3515,
+    "Discriminator_loss": 0.6885641198004445,
+    "Mapping_loss": 0.7064358592033386,
+    "loss_change": 0.025773688189445004,
+    "loss_cluster": 0.0030441859646910623,
+    "G_loss": 0.8627019659165414
+  }
+]
